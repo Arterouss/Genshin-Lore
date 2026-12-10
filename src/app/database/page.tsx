@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect } from "react";
 import Link from "next/link";
 import {
   Sparkles,
@@ -13,25 +13,40 @@ import {
   X,
   BookOpen,
   Utensils,
-  ChevronDown
+  ChevronDown,
+  Crown,
+  Loader2,
 } from "lucide-react";
 import charactersData from "@/data/database/characters.json";
-import weaponsData from "@/data/database/weapons.json";
-import foodsData from "@/data/database/foods.json";
-import worldItemsData from "@/data/database/world-items.json";
-import materialsData from "@/data/database/materials.json";
-import questItemsData from "@/data/database/quest-items.json";
 import type {
   CharacterInfo,
   WeaponInfo,
+  ArtifactSetInfo,
   FoodInfo,
   WorldItemInfo,
   MaterialInfo,
-  QuestItemInfo
+  QuestItemInfo,
 } from "@/types/database";
 import ElementBadge from "@/components/ElementBadge";
 
-type TabKey = "characters" | "weapons" | "foods" | "world-items" | "materials" | "quest-items";
+type TabKey =
+  | "characters"
+  | "weapons"
+  | "artifacts"
+  | "foods"
+  | "world-items"
+  | "materials"
+  | "quest-items";
+
+const TAB_DEFAULT_COUNTS: Record<TabKey, number> = {
+  characters: charactersData.length,
+  weapons: 256,
+  artifacts: 63,
+  foods: 409,
+  "world-items": 315,
+  materials: 591,
+  "quest-items": 8,
+};
 
 const RARITY_BG_GRADIENTS: Record<number, string> = {
   5: "from-amber-500/20 via-amber-400/10 to-transparent border-gold-400/40 text-gold-300",
@@ -54,11 +69,22 @@ export default function DatabasePage() {
   const [search, setSearch] = useState("");
   const [visibleCount, setVisibleCount] = useState<number>(36);
 
-  // Filters: Characters
+  // Dynamic Lazy-Loaded Datasets per Tab (Menghemat beban JS & parsing awal di HP)
+  const [weaponsList, setWeaponsList] = useState<WeaponInfo[] | null>(null);
+  const [artifactsList, setArtifactsList] = useState<ArtifactSetInfo[] | null>(null);
+  const [foodsList, setFoodsList] = useState<FoodInfo[] | null>(null);
+  const [worldItemsList, setWorldItemsList] = useState<WorldItemInfo[] | null>(null);
+  const [materialsList, setMaterialsList] = useState<MaterialInfo[] | null>(null);
+  const [questItemsList, setQuestItemsList] = useState<QuestItemInfo[] | null>(null);
+  const [tabLoading, setTabLoading] = useState(false);
+
+  // Filters: Characters & Weapons & Artifacts
   const [selectedRarity, setSelectedRarity] = useState<string>("all");
   const [selectedElement, setSelectedElement] = useState<string>("all");
   const [selectedRegion, setSelectedRegion] = useState<string>("all");
   const [selectedWeaponType, setSelectedWeaponType] = useState<string>("all");
+  const [selectedArtifactRarity, setSelectedArtifactRarity] = useState<string>("all");
+  const [activeArtifactPieceIdx, setActiveArtifactPieceIdx] = useState<number>(0);
 
   // Filters: Foods
   const [selectedFoodCategory, setSelectedFoodCategory] = useState<string>("all");
@@ -78,6 +104,80 @@ export default function DatabasePage() {
     data: any;
   } | null>(null);
 
+  // Baca query ?tab=...&q=... untuk cross-linking dari Global Search / StoryReader
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    const tabParam = params.get("tab") as TabKey | null;
+    const qParam = params.get("q");
+    const validTabs: TabKey[] = [
+      "characters",
+      "weapons",
+      "artifacts",
+      "foods",
+      "world-items",
+      "materials",
+      "quest-items",
+    ];
+    if (tabParam && validTabs.includes(tabParam)) {
+      setActiveTab(tabParam);
+    }
+    if (qParam) {
+      setSearch(qParam);
+    }
+  }, []);
+
+  // Muat JSON tab secara dinamis (Lazy Loading) hanya saat tab dibuka
+  useEffect(() => {
+    let cancelled = false;
+    async function loadTabData() {
+      if (activeTab === "characters") return;
+      if (activeTab === "weapons" && weaponsList) return;
+      if (activeTab === "artifacts" && artifactsList) return;
+      if (activeTab === "foods" && foodsList) return;
+      if (activeTab === "world-items" && worldItemsList) return;
+      if (activeTab === "materials" && materialsList) return;
+      if (activeTab === "quest-items" && questItemsList) return;
+
+      setTabLoading(true);
+      try {
+        if (activeTab === "weapons") {
+          const mod = await import("@/data/database/weapons.json");
+          if (!cancelled) setWeaponsList(mod.default as WeaponInfo[]);
+        } else if (activeTab === "artifacts") {
+          const mod = await import("@/data/database/artifacts.json");
+          if (!cancelled) setArtifactsList(mod.default as ArtifactSetInfo[]);
+        } else if (activeTab === "foods") {
+          const mod = await import("@/data/database/foods.json");
+          if (!cancelled) setFoodsList(mod.default as FoodInfo[]);
+        } else if (activeTab === "world-items") {
+          const mod = await import("@/data/database/world-items.json");
+          if (!cancelled) setWorldItemsList(mod.default as WorldItemInfo[]);
+        } else if (activeTab === "materials") {
+          const mod = await import("@/data/database/materials.json");
+          if (!cancelled) setMaterialsList(mod.default as MaterialInfo[]);
+        } else if (activeTab === "quest-items") {
+          const mod = await import("@/data/database/quest-items.json");
+          if (!cancelled) setQuestItemsList(mod.default as QuestItemInfo[]);
+        }
+      } finally {
+        if (!cancelled) setTabLoading(false);
+      }
+    }
+    loadTabData();
+    return () => {
+      cancelled = true;
+    };
+  }, [
+    activeTab,
+    weaponsList,
+    artifactsList,
+    foodsList,
+    worldItemsList,
+    materialsList,
+    questItemsList,
+  ]);
+
   // Filtered Characters
   const filteredCharacters = useMemo(() => {
     return (charactersData as CharacterInfo[]).filter((c) => {
@@ -96,7 +196,7 @@ export default function DatabasePage() {
 
   // Filtered Weapons
   const filteredWeapons = useMemo(() => {
-    return (weaponsData as WeaponInfo[]).filter((w) => {
+    return (weaponsList || []).filter((w) => {
       const matchSearch =
         w.name.toLowerCase().includes(search.toLowerCase()) ||
         w.passiveName.toLowerCase().includes(search.toLowerCase()) ||
@@ -105,11 +205,34 @@ export default function DatabasePage() {
       const matchType = selectedWeaponType === "all" || w.type === selectedWeaponType;
       return matchSearch && matchRarity && matchType;
     });
-  }, [search, selectedRarity, selectedWeaponType]);
+  }, [weaponsList, search, selectedRarity, selectedWeaponType]);
+
+  // Filtered Artifacts (63 Set Artefak beserta Lore 5 Bagian)
+  const filteredArtifacts = useMemo(() => {
+    const q = search.toLowerCase();
+    return (artifactsList || []).filter((a) => {
+      const matchSearch =
+        !q ||
+        a.name.toLowerCase().includes(q) ||
+        a.nameEn.toLowerCase().includes(q) ||
+        (a.effect2Pc || "").toLowerCase().includes(q) ||
+        (a.effect4Pc || "").toLowerCase().includes(q) ||
+        a.pieces.some(
+          (p) =>
+            p.name.toLowerCase().includes(q) ||
+            p.description.toLowerCase().includes(q) ||
+            p.story.toLowerCase().includes(q)
+        );
+      const matchRarity =
+        selectedArtifactRarity === "all" ||
+        a.maxRarity.toString() === selectedArtifactRarity;
+      return matchSearch && matchRarity;
+    });
+  }, [artifactsList, search, selectedArtifactRarity]);
 
   // Filtered Foods
   const filteredFoods = useMemo(() => {
-    return (foodsData as FoodInfo[]).filter((f) => {
+    return (foodsList || []).filter((f) => {
       const matchSearch =
         f.name.toLowerCase().includes(search.toLowerCase()) ||
         f.nameEn.toLowerCase().includes(search.toLowerCase()) ||
@@ -121,11 +244,11 @@ export default function DatabasePage() {
         selectedFoodRarity === "all" || f.rarity.toString() === selectedFoodRarity;
       return matchSearch && matchCategory && matchRarity;
     });
-  }, [search, selectedFoodCategory, selectedFoodRarity]);
+  }, [foodsList, search, selectedFoodCategory, selectedFoodRarity]);
 
   // Filtered World Items (Batu Tambang, Flora, Kayu, Ikan, Eksplorasi)
   const filteredWorldItems = useMemo(() => {
-    return (worldItemsData as WorldItemInfo[]).filter((w) => {
+    return (worldItemsList || []).filter((w) => {
       const matchSearch =
         w.name.toLowerCase().includes(search.toLowerCase()) ||
         w.nameEn.toLowerCase().includes(search.toLowerCase()) ||
@@ -137,11 +260,11 @@ export default function DatabasePage() {
         selectedWorldRegion === "all" || w.region === selectedWorldRegion;
       return matchSearch && matchSubCategory && matchRegion;
     });
-  }, [search, selectedWorldSubCategory, selectedWorldRegion]);
+  }, [worldItemsList, search, selectedWorldSubCategory, selectedWorldRegion]);
 
   // Filtered Materials (Material Penguatan)
   const filteredMaterials = useMemo(() => {
-    return (materialsData as MaterialInfo[]).filter((m) => {
+    return (materialsList || []).filter((m) => {
       const matchSearch =
         m.name.toLowerCase().includes(search.toLowerCase()) ||
         m.nameEn.toLowerCase().includes(search.toLowerCase()) ||
@@ -153,11 +276,11 @@ export default function DatabasePage() {
         selectedMaterialRarity === "all" || m.rarity.toString() === selectedMaterialRarity;
       return matchSearch && matchSubCategory && matchRarity;
     });
-  }, [search, selectedMaterialSubCategory, selectedMaterialRarity]);
+  }, [materialsList, search, selectedMaterialSubCategory, selectedMaterialRarity]);
 
   // Filtered Quest Items
   const filteredQuestItems = useMemo(() => {
-    return (questItemsData as QuestItemInfo[]).filter((q) => {
+    return (questItemsList || []).filter((q) => {
       return (
         q.name.toLowerCase().includes(search.toLowerCase()) ||
         q.questName.toLowerCase().includes(search.toLowerCase()) ||
@@ -165,7 +288,7 @@ export default function DatabasePage() {
         q.description.toLowerCase().includes(search.toLowerCase())
       );
     });
-  }, [search]);
+  }, [questItemsList, search]);
 
   // Handle Tab Change
   const handleTabChange = (key: TabKey) => {
@@ -186,7 +309,13 @@ export default function DatabasePage() {
     }
     if (!step) {
       target.setAttribute("data-fallback-step", "1");
-      if (target.src.includes("gi.yatta.moe")) {
+      if (target.src.includes("gi.yatta.moe/assets/UI/reliquary/")) {
+        target.src = target.src.replace(
+          "https://gi.yatta.moe/assets/UI/reliquary/",
+          "https://enka.network/ui/"
+        );
+        return;
+      } else if (target.src.includes("gi.yatta.moe")) {
         target.src = target.src.replace("https://gi.yatta.moe/assets/UI/", "https://enka.network/ui/");
         return;
       } else if (target.src.includes("enka.network")) {
@@ -195,7 +324,11 @@ export default function DatabasePage() {
       }
     }
     target.setAttribute("data-fallback-step", "2");
-    target.src = `https://gi.yatta.moe/assets/UI/${fallbackIcon}.png`;
+    if (fallbackIcon.startsWith("UI_RelicIcon")) {
+      target.src = `https://gi.yatta.moe/assets/UI/reliquary/${fallbackIcon}.png`;
+    } else {
+      target.src = `https://gi.yatta.moe/assets/UI/${fallbackIcon}.png`;
+    }
   };
 
   return (
@@ -221,12 +354,13 @@ export default function DatabasePage() {
       {/* ── Tab Navigation (Dipisahkan secara Rapi & Lengkap) ── */}
       <div className="flex flex-wrap items-center justify-center gap-2 mb-8 border-b border-gold-300/15 pb-4">
         {[
-          { key: "characters", label: "Karakter", icon: <Shield size={15} />, count: charactersData.length },
-          { key: "weapons", label: "Senjata", icon: <Swords size={15} />, count: weaponsData.length },
-          { key: "foods", label: "Makanan & Kuliner", icon: <Utensils size={15} />, count: foodsData.length },
-          { key: "world-items", label: "Batu & Bahan Alam Dunia", icon: <Gem size={15} />, count: worldItemsData.length },
-          { key: "materials", label: "Material Penguatan", icon: <Sparkles size={15} />, count: materialsData.length },
-          { key: "quest-items", label: "Item Quest & Relik", icon: <Scroll size={15} />, count: questItemsData.length },
+          { key: "characters", label: "Karakter", icon: <Shield size={15} />, count: TAB_DEFAULT_COUNTS.characters },
+          { key: "weapons", label: "Senjata", icon: <Swords size={15} />, count: weaponsList?.length ?? TAB_DEFAULT_COUNTS.weapons },
+          { key: "artifacts", label: "Set Artefak", icon: <Crown size={15} />, count: artifactsList?.length ?? TAB_DEFAULT_COUNTS.artifacts },
+          { key: "foods", label: "Makanan & Kuliner", icon: <Utensils size={15} />, count: foodsList?.length ?? TAB_DEFAULT_COUNTS.foods },
+          { key: "world-items", label: "Batu & Bahan Alam", icon: <Gem size={15} />, count: worldItemsList?.length ?? TAB_DEFAULT_COUNTS["world-items"] },
+          { key: "materials", label: "Material Penguatan", icon: <Sparkles size={15} />, count: materialsList?.length ?? TAB_DEFAULT_COUNTS.materials },
+          { key: "quest-items", label: "Item Quest & Relik", icon: <Scroll size={15} />, count: questItemsList?.length ?? TAB_DEFAULT_COUNTS["quest-items"] },
         ].map((tab) => (
           <button
             key={tab.key}
@@ -459,6 +593,29 @@ export default function DatabasePage() {
               </>
             )}
 
+            {/* 2B. FILTER ARTEFAK */}
+            {activeTab === "artifacts" && (
+              <div className="flex items-center gap-1.5 bg-celestia-950 px-2.5 py-1 rounded-xl border border-gold-300/10 text-xs">
+                <span className="text-parchment-muted">Bintang Maks:</span>
+                {["all", "5", "4", "3"].map((r) => (
+                  <button
+                    key={r}
+                    onClick={() => {
+                      setSelectedArtifactRarity(r);
+                      setVisibleCount(36);
+                    }}
+                    className={`px-2 py-0.5 rounded-lg font-bold transition-colors ${
+                      selectedArtifactRarity === r
+                        ? "bg-gold-400 text-celestia-950"
+                        : "text-parchment-dim hover:text-gold-200"
+                    }`}
+                  >
+                    {r === "all" ? "Semua" : `${r}★`}
+                  </button>
+                ))}
+              </div>
+            )}
+
             {/* 5. FILTER MATERIAL PENGUATAN */}
             {activeTab === "materials" && (
               <>
@@ -504,6 +661,16 @@ export default function DatabasePage() {
       </div>
 
       {/* ── Content Grid ── */}
+
+      {/* Lazy Loading Indicator for Secondary Tabs */}
+      {tabLoading && (
+        <div className="flex flex-col items-center justify-center py-20 gap-3 text-gold-300">
+          <Loader2 size={28} className="animate-spin" />
+          <p className="text-xs sm:text-sm text-parchment-dim">
+            Memuat arsip dataset Teyvat...
+          </p>
+        </div>
+      )}
 
       {/* 1. TAB: CHARACTERS */}
       {activeTab === "characters" && (
@@ -658,6 +825,93 @@ export default function DatabasePage() {
 
               <div className="pt-3 border-t border-gold-300/10 flex items-center justify-between text-xs text-gold-300 font-semibold">
                 <span>Baca Lore &amp; Cerita Senjata</span>
+                <span className="text-parchment-muted group-hover:text-gold-300 transition-colors">→</span>
+              </div>
+            </article>
+          ))}
+        </div>
+      )}
+
+      {/* 2B. TAB: SET ARTEFAK & LORE 5 BAGIAN */}
+      {!tabLoading && activeTab === "artifacts" && (
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          {filteredArtifacts.slice(0, visibleCount).map((art) => (
+            <article
+              key={art.id}
+              onClick={() => {
+                setActiveArtifactPieceIdx(0);
+                setModalItem({ type: "artifacts", data: art });
+              }}
+              className="primogem-corner group cursor-pointer relative flex flex-col bg-scroll-800 border border-gold-300/15 rounded-xl p-5 hover:border-gold-300/40 transition-all duration-300 hover:glow-gold"
+            >
+              <div
+                className={`absolute top-0 left-0 right-0 h-1 rounded-t-xl ${
+                  art.maxRarity === 5
+                    ? "bg-gradient-to-r from-amber-500 via-amber-300 to-amber-500"
+                    : art.maxRarity === 4
+                    ? "bg-gradient-to-r from-purple-500 via-purple-300 to-purple-500"
+                    : "bg-blue-400"
+                }`}
+              />
+
+              <div className="flex items-start gap-3.5 mb-3 mt-1">
+                <div
+                  className={`w-14 h-14 rounded-xl bg-celestia-950/90 border p-1 flex-shrink-0 overflow-hidden shadow-inner flex items-center justify-center ${
+                    RARITY_BORDER_COLORS[art.maxRarity] || "border-gold-300/20"
+                  }`}
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={art.iconUrl}
+                    alt={art.name}
+                    className="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300"
+                    loading="lazy"
+                    onError={(e) => handleItemImageError(e, "UI_RelicIcon_15006_4")}
+                  />
+                </div>
+                <div className="flex-1 min-w-0">
+                  <div className="flex items-center justify-between gap-1 mb-1">
+                    <span
+                      className={`inline-flex items-center gap-1 text-[10px] font-extrabold px-1.5 py-0.5 rounded border shadow-sm ${
+                        RARITY_BG_GRADIENTS[art.maxRarity] || ""
+                      }`}
+                    >
+                      {"★".repeat(art.maxRarity)}
+                    </span>
+                    <span className="text-[10px] text-parchment-muted bg-celestia-950 px-2 py-0.5 rounded-full border border-celestia-700">
+                      {art.pieces.length} Bagian Lore
+                    </span>
+                  </div>
+                  <h3
+                    className="text-parchment font-bold text-base group-hover:text-gold-200 transition-colors line-clamp-1"
+                    style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                  >
+                    {art.name}
+                  </h3>
+                  <p className="text-[11px] text-parchment-muted truncate">{art.nameEn}</p>
+                </div>
+              </div>
+
+              <div className="space-y-2 mb-4 flex-1 text-xs">
+                {art.effect2Pc && (
+                  <div className="p-2.5 rounded-lg bg-celestia-950/70 border border-gold-300/10 text-parchment-dim">
+                    <strong className="text-gold-300">2-Piece:</strong> {art.effect2Pc}
+                  </div>
+                )}
+                {art.effect4Pc && (
+                  <div className="p-2.5 rounded-lg bg-celestia-950/50 border border-gold-300/10 text-parchment-dim line-clamp-3">
+                    <strong className="text-emerald-300">4-Piece:</strong> {art.effect4Pc}
+                  </div>
+                )}
+                {art.effect1Pc && !art.effect2Pc && (
+                  <div className="p-2.5 rounded-lg bg-celestia-950/70 border border-gold-300/10 text-parchment-dim">
+                    <strong className="text-gold-300">1-Piece:</strong> {art.effect1Pc}
+                  </div>
+                )}
+              </div>
+
+              <div className="pt-3 border-t border-gold-300/10 flex items-center justify-between text-xs text-gold-300 font-semibold">
+                <span>Baca Kisah {art.pieces.length} Bagian Artefak</span>
                 <span className="text-parchment-muted group-hover:text-gold-300 transition-colors">→</span>
               </div>
             </article>
@@ -956,11 +1210,13 @@ export default function DatabasePage() {
       )}
 
       {/* ── Tombol Load More (Tampilkan Lebih Banyak) ── */}
-      {((activeTab === "characters" && filteredCharacters.length > visibleCount) ||
-        (activeTab === "weapons" && filteredWeapons.length > visibleCount) ||
-        (activeTab === "foods" && filteredFoods.length > visibleCount) ||
-        (activeTab === "world-items" && filteredWorldItems.length > visibleCount) ||
-        (activeTab === "materials" && filteredMaterials.length > visibleCount)) && (
+      {!tabLoading &&
+        ((activeTab === "characters" && filteredCharacters.length > visibleCount) ||
+          (activeTab === "weapons" && filteredWeapons.length > visibleCount) ||
+          (activeTab === "artifacts" && filteredArtifacts.length > visibleCount) ||
+          (activeTab === "foods" && filteredFoods.length > visibleCount) ||
+          (activeTab === "world-items" && filteredWorldItems.length > visibleCount) ||
+          (activeTab === "materials" && filteredMaterials.length > visibleCount)) && (
         <div className="flex justify-center mt-10">
           <button
             onClick={() => setVisibleCount((prev) => prev + 36)}
@@ -973,6 +1229,8 @@ export default function DatabasePage() {
                 ? filteredCharacters.length
                 : activeTab === "weapons"
                 ? filteredWeapons.length
+                : activeTab === "artifacts"
+                ? filteredArtifacts.length
                 : activeTab === "foods"
                 ? filteredFoods.length
                 : activeTab === "world-items"
@@ -985,12 +1243,14 @@ export default function DatabasePage() {
       )}
 
       {/* Empty State */}
-      {((activeTab === "characters" && filteredCharacters.length === 0) ||
-        (activeTab === "weapons" && filteredWeapons.length === 0) ||
-        (activeTab === "foods" && filteredFoods.length === 0) ||
-        (activeTab === "world-items" && filteredWorldItems.length === 0) ||
-        (activeTab === "materials" && filteredMaterials.length === 0) ||
-        (activeTab === "quest-items" && filteredQuestItems.length === 0)) && (
+      {!tabLoading &&
+        ((activeTab === "characters" && filteredCharacters.length === 0) ||
+          (activeTab === "weapons" && weaponsList !== null && filteredWeapons.length === 0) ||
+          (activeTab === "artifacts" && artifactsList !== null && filteredArtifacts.length === 0) ||
+          (activeTab === "foods" && foodsList !== null && filteredFoods.length === 0) ||
+          (activeTab === "world-items" && worldItemsList !== null && filteredWorldItems.length === 0) ||
+          (activeTab === "materials" && materialsList !== null && filteredMaterials.length === 0) ||
+          (activeTab === "quest-items" && questItemsList !== null && filteredQuestItems.length === 0)) && (
         <div className="text-center py-20 bg-celestia-900/40 border border-gold-300/10 rounded-2xl">
           <Search size={32} className="mx-auto text-parchment-muted mb-3 opacity-60" />
           <p className="text-parchment font-semibold text-lg mb-1">Tidak Ada Data Ditemukan</p>
@@ -1088,6 +1348,46 @@ export default function DatabasePage() {
                       <h4 className="text-xs uppercase font-bold text-gold-300 tracking-wider mb-1">Catatan Lore &amp; Sejarah</h4>
                       <p className="text-parchment-dim">{c.loreDescription}</p>
                     </div>
+                    {c.ascensionMaterials && c.ascensionMaterials.length > 0 && (
+                      <div>
+                        <h4 className="text-xs uppercase font-bold text-gold-300 tracking-wider mb-2">
+                          Material Ascension Utama
+                        </h4>
+                        <div className="grid grid-cols-2 gap-2">
+                          {c.ascensionMaterials.map((mat) => (
+                            <button
+                              key={mat.name}
+                              type="button"
+                              onClick={() => {
+                                const isWorld =
+                                  mat.category.toLowerCase().includes("khas") ||
+                                  mat.category.toLowerCase().includes("specialty");
+                                setModalItem(null);
+                                setActiveTab(isWorld ? "world-items" : "materials");
+                                setSearch(mat.name);
+                              }}
+                              className="flex items-center gap-2.5 p-2 rounded-xl bg-celestia-950 hover:bg-celestia-800 border border-gold-300/15 hover:border-gold-300/40 text-left transition-colors"
+                            >
+                              {/* eslint-disable-next-line @next/next/no-img-element */}
+                              <img
+                                src={mat.iconUrl}
+                                alt={mat.name}
+                                className="w-8 h-8 object-contain shrink-0"
+                                onError={(e) => handleItemImageError(e, "UI_ItemIcon_104104")}
+                              />
+                              <div className="min-w-0">
+                                <span className="block text-xs font-semibold text-parchment truncate">
+                                  {mat.name}
+                                </span>
+                                <span className="block text-[10px] text-parchment-muted truncate">
+                                  {mat.category}
+                                </span>
+                              </div>
+                            </button>
+                          ))}
+                        </div>
+                      </div>
+                    )}
                   </div>
 
                   <div className="flex flex-wrap items-center justify-end gap-3 pt-4 border-t border-gold-300/15">
@@ -1194,6 +1494,134 @@ export default function DatabasePage() {
                     <button
                       onClick={() => setModalItem(null)}
                       className="px-5 py-2 rounded-xl bg-gradient-to-r from-gold-500 to-gold-300 text-celestia-950 font-bold text-xs hover:from-gold-400 hover:to-gold-200 transition-all shadow-md"
+                    >
+                      Tutup
+                    </button>
+                  </div>
+                </div>
+              );
+            })()}
+
+            {/* Artifact Set 5-Piece Lore Modal */}
+            {modalItem.type === "artifacts" && (() => {
+              const art = modalItem.data as ArtifactSetInfo;
+              const currentPiece = art.pieces[activeArtifactPieceIdx] || art.pieces[0];
+              return (
+                <div>
+                  <div className="flex items-start gap-4 mb-4">
+                    <div
+                      className={`w-20 h-20 rounded-2xl bg-celestia-950 border p-1.5 flex-shrink-0 overflow-hidden shadow-xl flex items-center justify-center ${
+                        RARITY_BORDER_COLORS[art.maxRarity] || "border-gold-300/30"
+                      }`}
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={currentPiece?.iconUrl || art.iconUrl}
+                        alt={art.name}
+                        className="w-full h-full object-contain"
+                        onError={(e) => handleItemImageError(e, "UI_RelicIcon_15006_4")}
+                      />
+                    </div>
+                    <div className="flex-1 min-w-0 pr-6">
+                      <span
+                        className={`inline-flex items-center gap-1 text-xs font-bold px-2 py-0.5 rounded border mb-1.5 ${
+                          RARITY_BG_GRADIENTS[art.maxRarity] || ""
+                        }`}
+                      >
+                        {"★".repeat(art.maxRarity)} Maks {art.maxRarity}★
+                      </span>
+                      <h2
+                        className="text-2xl sm:text-3xl font-black text-gold-200 mb-0.5"
+                        style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                      >
+                        {art.name}
+                      </h2>
+                      <p className="text-xs text-parchment-muted italic">{art.nameEn}</p>
+                    </div>
+                  </div>
+
+                  {/* Bonus Set */}
+                  <div className="p-4 bg-celestia-950 rounded-xl border border-gold-300/15 space-y-2 text-xs sm:text-sm mb-5">
+                    {art.effect1Pc && (
+                      <p className="text-parchment-dim">
+                        <strong className="text-gold-300">Bonus 1-Bagian:</strong> {art.effect1Pc}
+                      </p>
+                    )}
+                    {art.effect2Pc && (
+                      <p className="text-parchment-dim">
+                        <strong className="text-gold-300">Bonus 2-Bagian:</strong> {art.effect2Pc}
+                      </p>
+                    )}
+                    {art.effect4Pc && (
+                      <p className="text-parchment-dim">
+                        <strong className="text-emerald-300">Bonus 4-Bagian:</strong> {art.effect4Pc}
+                      </p>
+                    )}
+                  </div>
+
+                  {/* Piece Selector Tabs (5 Bagian Artefak) */}
+                  {art.pieces.length > 0 && (
+                    <div className="mb-5">
+                      <h4 className="text-xs uppercase font-bold text-gold-300 tracking-wider mb-2.5">
+                        Pilih Bagian Artefak untuk Membaca Lore
+                      </h4>
+                      <div className="flex flex-wrap gap-2 mb-4">
+                        {art.pieces.map((piece, idx) => (
+                          <button
+                            key={piece.slot}
+                            onClick={() => setActiveArtifactPieceIdx(idx)}
+                            className={`flex items-center gap-2 px-3 py-1.5 rounded-xl text-xs font-bold border transition-all ${
+                              idx === activeArtifactPieceIdx
+                                ? "bg-gold-400/20 text-gold-200 border-gold-400/60 shadow-sm"
+                                : "bg-celestia-950 text-parchment-muted border-gold-300/15 hover:text-gold-200"
+                            }`}
+                          >
+                            {piece.iconUrl && (
+                              // eslint-disable-next-line @next/next/no-img-element
+                              <img
+                                src={piece.iconUrl}
+                                alt={piece.relicText}
+                                className="w-5 h-5 object-contain"
+                                onError={(e) => handleItemImageError(e, "UI_RelicIcon_15006_4")}
+                              />
+                            )}
+                            <span>{piece.relicText}</span>
+                          </button>
+                        ))}
+                      </div>
+
+                      {currentPiece && (
+                        <div className="p-4 sm:p-5 rounded-xl bg-celestia-950/80 border border-gold-300/20 space-y-3">
+                          <div>
+                            <span className="text-[11px] uppercase tracking-wider text-gold-300 font-bold">
+                              {currentPiece.relicText}
+                            </span>
+                            <h3
+                              className="text-lg font-bold text-parchment"
+                              style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                            >
+                              {currentPiece.name}
+                            </h3>
+                          </div>
+                          {currentPiece.description && (
+                            <p className="text-xs sm:text-sm italic text-gold-200/90 border-l-2 border-gold-400/60 pl-3">
+                              {currentPiece.description}
+                            </p>
+                          )}
+                          {currentPiece.story && (
+                            <div className="pt-2 border-t border-gold-300/10 text-xs sm:text-sm text-parchment-dim leading-relaxed whitespace-pre-line max-h-64 overflow-y-auto pr-1">
+                              {currentPiece.story}
+                            </div>
+                          )}
+                        </div>
+                      )}
+                    </div>
+                  )}
+
+                  <div className="flex justify-end pt-3 border-t border-gold-300/15">
+                    <button
+                      onClick={() => setModalItem(null)}
+                      className="px-5 py-2 rounded-xl bg-gold-400 text-celestia-950 font-bold text-xs hover:bg-gold-300 transition-colors"
                     >
                       Tutup
                     </button>

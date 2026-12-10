@@ -12,7 +12,24 @@
     "birthday": "1 Januari",
     "summary": "Seorang pengembara yang berasal dari dunia lain, saudara satu-satunya yang ia miliki dirampas dari hadapannya oleh sesosok dewa, dan kini ia mengembara untuk mencari The Seven.",
     "loreDescription": "Seorang pengembara yang berasal dari dunia lain, saudara satu-satunya yang ia miliki dirampas dari hadapannya oleh sesosok dewa, dan kini ia mengembara untuk mencari The Seven. Aether memegang kekuatan elemen NONE dengan senjata Sword. Berasal dari Teyvat dan berafiliasi dengan Teyvat, konstelasi Viator menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_PlayerBoy.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_PlayerBoy.png",
+    "ascensionMaterials": [
+      {
+        "name": "Brilliant Diamond Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104104.png"
+      },
+      {
+        "name": "Windwheel Aster",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100024.png"
+      },
+      {
+        "name": "Ominous Mask",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112007.png"
+      }
+    ]
   },
   {
     "id": "aino",
@@ -27,7 +44,29 @@
     "birthday": "21 September",
     "summary": "Mekanik Jenius Nod-Krai yang suka makanan manis dan mesin-mesin menarik.",
     "loreDescription": "Mekanik Jenius Nod-Krai yang suka makanan manis dan mesin-mesin menarik. Aino memegang kekuatan elemen HYDRO dengan senjata Claymore. Berasal dari Nod-Krai dan berafiliasi dengan Clink-Clank Krumkake Craftshop, konstelasi Cistellula Mira menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Aino.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Aino.png",
+    "ascensionMaterials": [
+      {
+        "name": "Varunada Lazurite Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104124.png"
+      },
+      {
+        "name": "Precision Kuuvahki Stamping Die",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113077.png"
+      },
+      {
+        "name": "Portable Bearing",
+        "category": "Produk khas Nod-Krai",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101257.png"
+      },
+      {
+        "name": "Precision Drive Shaft",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112124.png"
+      }
+    ]
   },
   {
     "id": "albedo",
@@ -42,7 +81,29 @@
     "birthday": "13 September",
     "summary": "Seorang jenius yang dikenal dengan julukan Kreideprinz, dia adalah Kepala Alkemis dan Kapten Tim Investigasi Knights of Favonius.",
     "loreDescription": "Seorang jenius yang dikenal dengan julukan Kreideprinz, dia adalah Kepala Alkemis dan Kapten Tim Investigasi Knights of Favonius. Albedo memegang kekuatan elemen GEO dengan senjata Sword. Berasal dari Mondstadt dan berafiliasi dengan Knights of Favonius, konstelasi Princeps Cretaceus menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Albedo.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Albedo.png",
+    "ascensionMaterials": [
+      {
+        "name": "Prithiva Topaz Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104174.png"
+      },
+      {
+        "name": "Basalt Pillar",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113009.png"
+      },
+      {
+        "name": "Cecilia",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100023.png"
+      },
+      {
+        "name": "Forbidden Curse Scroll",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112010.png"
+      }
+    ]
   },
   {
     "id": "alhaitham",
@@ -57,7 +118,29 @@
     "birthday": "11 Februari",
     "summary": "Panitera Akademiya Sumeru saat ini, memiliki kecerdasan dan bakat yang luar biasa. Dia seseorang yang mencintai kebebasan, dan tidak bisa ditemukan kecuali bila dia sendiri ingin ditemukan.",
     "loreDescription": "Panitera Akademiya Sumeru saat ini, memiliki kecerdasan dan bakat yang luar biasa. Dia seseorang yang mencintai kebebasan, dan tidak bisa ditemukan kecuali bila dia sendiri ingin ditemukan. Alhaitham memegang kekuatan elemen DENDRO dengan senjata Sword. Berasal dari Sumeru dan berafiliasi dengan Sumeru Akademiya, konstelasi Vultur Volans menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Alhatham.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Alhatham.png",
+    "ascensionMaterials": [
+      {
+        "name": "Nagadus Emerald Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104134.png"
+      },
+      {
+        "name": "Pseudo-Stamens",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113044.png"
+      },
+      {
+        "name": "Sand Grease Pupa",
+        "category": "Produk Khas Sumeru",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101222.png"
+      },
+      {
+        "name": "Rich Red Brocade",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112067.png"
+      }
+    ]
   },
   {
     "id": "aloy",
@@ -72,7 +155,29 @@
     "birthday": "4 April",
     "summary": "Dulunya dikucilkan oleh sukunya, kini menjadi pemburu dengan kemampuan tak tertandingi. Selalu siap membela yang benar dengan busurnya.",
     "loreDescription": "Dulunya dikucilkan oleh sukunya, kini menjadi pemburu dengan kemampuan tak tertandingi. Selalu siap membela yang benar dengan busurnya. Aloy memegang kekuatan elemen CRYO dengan senjata Bow. Berasal dari Teyvat dan berafiliasi dengan Wandering Heroine, konstelasi Nora Fortis menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Aloy.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Aloy.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "Crystalline Bloom",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113020.png"
+      },
+      {
+        "name": "Crystal Marrow",
+        "category": "Produk Khas Inazuma",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101203.png"
+      },
+      {
+        "name": "Specter Nucleus",
+        "category": "Material",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104104.png"
+      }
+    ]
   },
   {
     "id": "alyosha",
@@ -87,7 +192,29 @@
     "birthday": "9 Februari",
     "summary": "Seorang \"pemburu profesional\" yang mahir menjelajah hamparan salju Snezhnaya. Di balik sikapnya yang tenang, berkobar sebuah \"idealisme\" yang membara.",
     "loreDescription": "Seorang \"pemburu profesional\" yang mahir menjelajah hamparan salju Snezhnaya. Di balik sikapnya yang tenang, berkobar sebuah \"idealisme\" yang membara. Alyosha memegang kekuatan elemen ELECTRO dengan senjata Polearm. Berasal dari Snezhnaya dan berafiliasi dengan Snezhnaya, konstelasi Canis Borzoides menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Alyosha.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Alyosha.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Severed Tail of the Sky-Roamer",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113091.png"
+      },
+      {
+        "name": "Flockingweed",
+        "category": "Produk Khas Snezhnaya",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101276.png"
+      },
+      {
+        "name": "Prime Chimeric Nexus",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112151.png"
+      }
+    ]
   },
   {
     "id": "amber",
@@ -102,7 +229,29 @@
     "birthday": "10 Agustus",
     "summary": "Gadis periang yang selalu penuh semangat. Amber adalah Outrider terbaik (dan juga satu-satunya) di Knights of Favonius.",
     "loreDescription": "Gadis periang yang selalu penuh semangat. Amber adalah Outrider terbaik (dan juga satu-satunya) di Knights of Favonius. Amber memegang kekuatan elemen PYRO dengan senjata Bow. Berasal dari Mondstadt dan berafiliasi dengan Knights of Favonius, konstelasi Lepus menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ambor.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ambor.png",
+    "ascensionMaterials": [
+      {
+        "name": "Agnidus Agate Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104114.png"
+      },
+      {
+        "name": "Everflame Seed",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113011.png"
+      },
+      {
+        "name": "Small Lamp Grass",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100055.png"
+      },
+      {
+        "name": "Weathered Arrowhead",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112013.png"
+      }
+    ]
   },
   {
     "id": "arataki-itto",
@@ -117,7 +266,29 @@
     "birthday": "1 Juni",
     "summary": "Ketua Geng Arataki yang Pertama dan yang Terhebat, dan terkenal di Hanamizaka, Kota Inazuma ... Apa katamu? Belum pernah dengar? Mau cari ribut ya?",
     "loreDescription": "Ketua Geng Arataki yang Pertama dan yang Terhebat, dan terkenal di Hanamizaka, Kota Inazuma ... Apa katamu? Belum pernah dengar? Mau cari ribut ya? Arataki Itto memegang kekuatan elemen GEO dengan senjata Claymore. Berasal dari Inazuma dan berafiliasi dengan Arataki Gang, konstelasi Taurus Iracundus menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Itto.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Itto.png",
+    "ascensionMaterials": [
+      {
+        "name": "Prithiva Topaz Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104174.png"
+      },
+      {
+        "name": "Riftborn Regalia",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113030.png"
+      },
+      {
+        "name": "Onikabuto",
+        "category": "Produk Khas Inazuma",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101201.png"
+      },
+      {
+        "name": "Slime Concentrate",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112004.png"
+      }
+    ]
   },
   {
     "id": "arlecchino",
@@ -132,7 +303,29 @@
     "birthday": "22 Agustus",
     "summary": "Fatui Harbinger ke-4 \"The Knave\". Diplomat yang tenang dan kejam. Dikenal sebagai \"Ayah\" yang dihormati dan dapat diandalkan oleh anak-anak di House of the Hearth.",
     "loreDescription": "Fatui Harbinger ke-4 \"The Knave\". Diplomat yang tenang dan kejam. Dikenal sebagai \"Ayah\" yang dihormati dan dapat diandalkan oleh anak-anak di House of the Hearth. Arlecchino memegang kekuatan elemen PYRO dengan senjata Polearm. Berasal dari Snezhnaya dan berafiliasi dengan Fatui, konstelasi Ignis Purgatorius menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Arlecchino.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Arlecchino.png",
+    "ascensionMaterials": [
+      {
+        "name": "Agnidus Agate Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104114.png"
+      },
+      {
+        "name": "Fragment of a Golden Melody",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113059.png"
+      },
+      {
+        "name": "Rainbow Rose",
+        "category": "Produk khas Fontaine",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101236.png"
+      },
+      {
+        "name": "Lieutenant's Insignia",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112034.png"
+      }
+    ]
   },
   {
     "id": "baizhu",
@@ -147,7 +340,29 @@
     "birthday": "25 April",
     "summary": "Pemilik Bubu Pharmacy. Dia sering membawa ular putih bernama Changsheng di pundaknya. Dia adalah seorang dokter yang terampil dan cerdas.",
     "loreDescription": "Pemilik Bubu Pharmacy. Dia sering membawa ular putih bernama Changsheng di pundaknya. Dia adalah seorang dokter yang terampil dan cerdas. Baizhu memegang kekuatan elemen DENDRO dengan senjata Catalyst. Berasal dari Liyue dan berafiliasi dengan Bubu Pharmacy, konstelasi Lagenaria menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Baizhuer.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Baizhuer.png",
+    "ascensionMaterials": [
+      {
+        "name": "Nagadus Emerald Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104134.png"
+      },
+      {
+        "name": "Evergloom Ring",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113045.png"
+      },
+      {
+        "name": "Violetgrass",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100034.png"
+      },
+      {
+        "name": "Crystalline Cyst Dust",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112061.png"
+      }
+    ]
   },
   {
     "id": "barbara",
@@ -162,7 +377,29 @@
     "birthday": "5 Juli",
     "summary": "Setiap penduduk Mondstadt mendambakan Barbara. Tetapi kata \"idola\" yang melekat padanya, dia hanya melihatnya dari majalah.",
     "loreDescription": "Setiap penduduk Mondstadt mendambakan Barbara. Tetapi kata \"idola\" yang melekat padanya, dia hanya melihatnya dari majalah. Barbara memegang kekuatan elemen HYDRO dengan senjata Catalyst. Berasal dari Mondstadt dan berafiliasi dengan Church of Favonius, konstelasi Crater menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Barbara.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Barbara.png",
+    "ascensionMaterials": [
+      {
+        "name": "Varunada Lazurite Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104124.png"
+      },
+      {
+        "name": "Cleansing Heart",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113012.png"
+      },
+      {
+        "name": "Philanemo Mushroom",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100025.png"
+      },
+      {
+        "name": "Forbidden Curse Scroll",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112010.png"
+      }
+    ]
   },
   {
     "id": "beidou",
@@ -177,7 +414,29 @@
     "birthday": "14 Februari",
     "summary": "Pemimpin dari armada laut Crux Fleet. Bos wanita yang tegas dan berpendirian teguh.",
     "loreDescription": "Pemimpin dari armada laut Crux Fleet. Bos wanita yang tegas dan berpendirian teguh. Beidou memegang kekuatan elemen ELECTRO dengan senjata Claymore. Berasal dari Liyue dan berafiliasi dengan Crux Fleet, konstelasi Victor Mare menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Beidou.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Beidou.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Lightning Prism",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113002.png"
+      },
+      {
+        "name": "Noctilucous Jade",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100028.png"
+      },
+      {
+        "name": "Golden Raven Insignia",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112037.png"
+      }
+    ]
   },
   {
     "id": "bennett",
@@ -192,7 +451,29 @@
     "birthday": "29 Februari",
     "summary": "Seorang petualang yang berhati baik, tetapi kerap dihantui oleh nasib yang tidak mujur.",
     "loreDescription": "Seorang petualang yang berhati baik, tetapi kerap dihantui oleh nasib yang tidak mujur. Bennett memegang kekuatan elemen PYRO dengan senjata Sword. Berasal dari Mondstadt dan berafiliasi dengan Adventurers' Guild, konstelasi Rota Calamitas menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Bennett.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Bennett.png",
+    "ascensionMaterials": [
+      {
+        "name": "Agnidus Agate Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104114.png"
+      },
+      {
+        "name": "Everflame Seed",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113011.png"
+      },
+      {
+        "name": "Windwheel Aster",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100024.png"
+      },
+      {
+        "name": "Golden Raven Insignia",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112037.png"
+      }
+    ]
   },
   {
     "id": "candace",
@@ -207,7 +488,29 @@
     "birthday": "3 Mei",
     "summary": "Keturunan Raja Deshret yang memiliki mata kiri berwarna kuning keemasan. Pelindung Desa Aaru.",
     "loreDescription": "Keturunan Raja Deshret yang memiliki mata kiri berwarna kuning keemasan. Pelindung Desa Aaru. Candace memegang kekuatan elemen HYDRO dengan senjata Polearm. Berasal dari Sumeru dan berafiliasi dengan Aaru Village, konstelasi Sagitta Scutum menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Candace.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Candace.png",
+    "ascensionMaterials": [
+      {
+        "name": "Varunada Lazurite Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104124.png"
+      },
+      {
+        "name": "Light Guiding Tetrahedron",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113039.png"
+      },
+      {
+        "name": "Henna Berry",
+        "category": "Produk Khas Sumeru",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101220.png"
+      },
+      {
+        "name": "Rich Red Brocade",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112067.png"
+      }
+    ]
   },
   {
     "id": "charlotte",
@@ -222,7 +525,29 @@
     "birthday": "10 April",
     "summary": "Seorang reporter dari The Steambird yang selalu terlihat sangat bersemangat. Ia tidak pernah berhenti berlari ke sana kemari untuk mencari \"kebenaran\".",
     "loreDescription": "Seorang reporter dari The Steambird yang selalu terlihat sangat bersemangat. Ia tidak pernah berhenti berlari ke sana kemari untuk mencari \"kebenaran\". Charlotte memegang kekuatan elemen CRYO dengan senjata Catalyst. Berasal dari Fontaine dan berafiliasi dengan The Steambird, konstelasi Hualina Veritas menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Charlotte.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Charlotte.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "\"Tourbillon Device\"",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113052.png"
+      },
+      {
+        "name": "Beryl Conch",
+        "category": "Produk khas Fontaine",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101232.png"
+      },
+      {
+        "name": "Artificed Dynamic Gear",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112085.png"
+      }
+    ]
   },
   {
     "id": "chasca",
@@ -237,7 +562,29 @@
     "birthday": "10 Desember",
     "summary": "\"Penengah\" Tlalocan yang sudah berhasil mengakhiri perselisihan yang tak terhitung jumlahnya.",
     "loreDescription": "\"Penengah\" Tlalocan yang sudah berhasil mengakhiri perselisihan yang tak terhitung jumlahnya. Chasca memegang kekuatan elemen ANEMO dengan senjata Bow. Berasal dari Natlan dan berafiliasi dengan Tlalocan, konstelasi Vultur Gryphus menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chasca.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chasca.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vayuda Turquoise Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png"
+      },
+      {
+        "name": "Ensnaring Gaze",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113067.png"
+      },
+      {
+        "name": "Withering Purpurbloom",
+        "category": "Produk Khas Natlan",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101253.png"
+      },
+      {
+        "name": "Tyrant's Fang",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112103.png"
+      }
+    ]
   },
   {
     "id": "chevreuse",
@@ -252,7 +599,29 @@
     "birthday": "10 Januari",
     "summary": "Kapten Pasukan Patroli Khusus, yang telah mengukirkan \"keadilan\" di dalam lubuk hatinya. Senjata di tangannya hanya akan ditodongkan kepada orang yang bersalah.",
     "loreDescription": "Kapten Pasukan Patroli Khusus, yang telah mengukirkan \"keadilan\" di dalam lubuk hatinya. Senjata di tangannya hanya akan ditodongkan kepada orang yang bersalah. Chevreuse memegang kekuatan elemen PYRO dengan senjata Polearm. Berasal dari Fontaine dan berafiliasi dengan Special Security and Surveillance Patrol, konstelasi Sclopetum Ensiferum menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chevreuse.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chevreuse.png",
+    "ascensionMaterials": [
+      {
+        "name": "Agnidus Agate Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104114.png"
+      },
+      {
+        "name": "Fontemer Unihorn",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113053.png"
+      },
+      {
+        "name": "Lumidouce Bell",
+        "category": "Produk khas Fontaine",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101235.png"
+      },
+      {
+        "name": "Artificed Dynamic Gear",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112085.png"
+      }
+    ]
   },
   {
     "id": "chiori",
@@ -267,7 +636,29 @@
     "birthday": "17 Agustus",
     "summary": "Pemilik Chioriya Boutique. Penjahit yang namanya sangat terkenal di Fontaine.",
     "loreDescription": "Pemilik Chioriya Boutique. Penjahit yang namanya sangat terkenal di Fontaine. Chiori memegang kekuatan elemen GEO dengan senjata Sword. Berasal dari Inazuma dan berafiliasi dengan Court of Fontaine, konstelasi Cisoria menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chiori.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chiori.png",
+    "ascensionMaterials": [
+      {
+        "name": "Prithiva Topaz Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104174.png"
+      },
+      {
+        "name": "Artificed Spare Clockwork Component — Coppelia",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113049.png"
+      },
+      {
+        "name": "Dendrobium",
+        "category": "Produk Khas Inazuma",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101204.png"
+      },
+      {
+        "name": "Specter Nucleus",
+        "category": "Material",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104104.png"
+      }
+    ]
   },
   {
     "id": "chongyun",
@@ -282,7 +673,29 @@
     "birthday": "7 September",
     "summary": "Anak muda pewaris klan pembasmi iblis. Dia telah melakukan segalanya yang bisa dia lakukan untuk menahan \"Luapan Energi Yang\" yang ada dalam dirinya.",
     "loreDescription": "Anak muda pewaris klan pembasmi iblis. Dia telah melakukan segalanya yang bisa dia lakukan untuk menahan \"Luapan Energi Yang\" yang ada dalam dirinya. Chongyun memegang kekuatan elemen CRYO dengan senjata Claymore. Berasal dari Liyue dan berafiliasi dengan Tianheng Thaumaturges, konstelasi Nubis Caesor menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chongyun.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chongyun.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "Hoarfrost Core",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113010.png"
+      },
+      {
+        "name": "Cor Lapis",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100058.png"
+      },
+      {
+        "name": "Ominous Mask",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112007.png"
+      }
+    ]
   },
   {
     "id": "citlali",
@@ -297,7 +710,29 @@
     "birthday": "20 Januari",
     "summary": "Shaman Agung dari Penguasa Angin Malam, Nenek Itztli yang dihormati oleh orang dari semua suku.",
     "loreDescription": "Shaman Agung dari Penguasa Angin Malam, Nenek Itztli yang dihormati oleh orang dari semua suku. Citlali memegang kekuatan elemen CRYO dengan senjata Catalyst. Berasal dari Natlan dan berafiliasi dengan Mictlan, konstelasi Patina Anavatlaca menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Citlali.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Citlali.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "Talisman of the Enigmatic Land",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113071.png"
+      },
+      {
+        "name": "Quenepa Berry",
+        "category": "Produk Khas Natlan",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101249.png"
+      },
+      {
+        "name": "Tyrant's Fang",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112103.png"
+      }
+    ]
   },
   {
     "id": "clorinde",
@@ -312,7 +747,29 @@
     "birthday": "20 September",
     "summary": "Petarung Juara tak terkalahkan. Dengan pedang di tangannya, dia mempertahankan keadilan di Court of Fontaine.",
     "loreDescription": "Petarung Juara tak terkalahkan. Dengan pedang di tangannya, dia mempertahankan keadilan di Court of Fontaine. Clorinde memegang kekuatan elemen ELECTRO dengan senjata Sword. Berasal dari Fontaine dan berafiliasi dengan Trial Court, konstelasi Rapperia menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Clorinde.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Clorinde.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Fontemer Unihorn",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113053.png"
+      },
+      {
+        "name": "Lumitoile",
+        "category": "Produk khas Fontaine",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101237.png"
+      },
+      {
+        "name": "Xenochromatic Crystal",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112082.png"
+      }
+    ]
   },
   {
     "id": "collei",
@@ -327,7 +784,29 @@
     "birthday": "8 Mei",
     "summary": "Seorang Penjaga Hutan Pemula yang aktif di Hutan Avidya. Tutur kata dan perbuatannya sangat lembut, namun kepribadiannya sedikit tertutup.",
     "loreDescription": "Seorang Penjaga Hutan Pemula yang aktif di Hutan Avidya. Tutur kata dan perbuatannya sangat lembut, namun kepribadiannya sedikit tertutup. Collei memegang kekuatan elemen DENDRO dengan senjata Bow. Berasal dari Sumeru dan berafiliasi dengan Gandharva Ville, konstelasi Leptailurus Cervarius menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Collei.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Collei.png",
+    "ascensionMaterials": [
+      {
+        "name": "Nagadus Emerald Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104134.png"
+      },
+      {
+        "name": "Majestic Hooked Beak",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113036.png"
+      },
+      {
+        "name": "Rukkhashava Mushroom",
+        "category": "Produk Khas Sumeru",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101213.png"
+      },
+      {
+        "name": "Weathered Arrowhead",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112013.png"
+      }
+    ]
   },
   {
     "id": "columbina",
@@ -342,7 +821,29 @@
     "birthday": "14 Januari",
     "summary": "Gadis Bulan yang lahir di Nod-Krai, Bulan Hampa yang pulang ke kampung halamannya.",
     "loreDescription": "Gadis Bulan yang lahir di Nod-Krai, Bulan Hampa yang pulang ke kampung halamannya. Columbina memegang kekuatan elemen HYDRO dengan senjata Catalyst. Berasal dari Nod-Krai dan berafiliasi dengan Silvermoon Hall, konstelasi ??? menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Columbina.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Columbina.png",
+    "ascensionMaterials": [
+      {
+        "name": "Varunada Lazurite Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104124.png"
+      },
+      {
+        "name": "Radiant Antler",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113079.png"
+      },
+      {
+        "name": "Winter Icelea",
+        "category": "Produk khas Nod-Krai",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101266.png"
+      },
+      {
+        "name": "Slime Concentrate",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112004.png"
+      }
+    ]
   },
   {
     "id": "cyno",
@@ -357,7 +858,29 @@
     "birthday": "23 Juni",
     "summary": "\"Mahamatra Agung\" yang mengawasi para peneliti di Akademiya. Saat bekerja, lebih efisien daripada \"Vayuvyastra Agung\" buatan Kshahrewar.",
     "loreDescription": "\"Mahamatra Agung\" yang mengawasi para peneliti di Akademiya. Saat bekerja, lebih efisien daripada \"Vayuvyastra Agung\" buatan Kshahrewar. Cyno memegang kekuatan elemen ELECTRO dengan senjata Polearm. Berasal dari Sumeru dan berafiliasi dengan Temple of Silence, konstelasi Lupus Aureus menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Cyno.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Cyno.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Thunderclap Fruitcore",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113037.png"
+      },
+      {
+        "name": "Scarab",
+        "category": "Produk Khas Sumeru",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101225.png"
+      },
+      {
+        "name": "Forbidden Curse Scroll",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112010.png"
+      }
+    ]
   },
   {
     "id": "dahlia",
@@ -372,7 +895,29 @@
     "birthday": "25 Mei",
     "summary": "Diakon Church of Favonius dan perwakilan Archon Anemo di Gereja.",
     "loreDescription": "Diakon Church of Favonius dan perwakilan Archon Anemo di Gereja. Dahlia memegang kekuatan elemen HYDRO dengan senjata Sword. Berasal dari Mondstadt dan berafiliasi dengan Church of Favonius, konstelasi Cantus Choralis menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dahlia.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dahlia.png",
+    "ascensionMaterials": [
+      {
+        "name": "Varunada Lazurite Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104124.png"
+      },
+      {
+        "name": "Secret Source Airflow Accumulator",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113076.png"
+      },
+      {
+        "name": "Calla Lily",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100056.png"
+      },
+      {
+        "name": "Weathered Arrowhead",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112013.png"
+      }
+    ]
   },
   {
     "id": "dehya",
@@ -387,7 +932,29 @@
     "birthday": "7 April",
     "summary": "Seorang anggota Eremite - sebuah organisasi tentara bayaran di padang pasir Sumeru. Dia berani, kuat, dan sudah sangat terkenal di kalangan Eremite.",
     "loreDescription": "Seorang anggota Eremite - sebuah organisasi tentara bayaran di padang pasir Sumeru. Dia berani, kuat, dan sudah sangat terkenal di kalangan Eremite. Dehya memegang kekuatan elemen PYRO dengan senjata Claymore. Berasal dari Sumeru dan berafiliasi dengan Eremite, konstelasi Mantichora menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dehya.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dehya.png",
+    "ascensionMaterials": [
+      {
+        "name": "Agnidus Agate Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104114.png"
+      },
+      {
+        "name": "Light Guiding Tetrahedron",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113039.png"
+      },
+      {
+        "name": "Sand Grease Pupa",
+        "category": "Produk Khas Sumeru",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101222.png"
+      },
+      {
+        "name": "Rich Red Brocade",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112067.png"
+      }
+    ]
   },
   {
     "id": "diluc",
@@ -402,7 +969,29 @@
     "birthday": "30 April",
     "summary": "Pemilik dari kerajaan kilang anggur di Mondstadt, kekayaan, ketenaran, dan kekuatannya diakui oleh semua orang.",
     "loreDescription": "Pemilik dari kerajaan kilang anggur di Mondstadt, kekayaan, ketenaran, dan kekuatannya diakui oleh semua orang. Diluc memegang kekuatan elemen PYRO dengan senjata Claymore. Berasal dari Mondstadt dan berafiliasi dengan Dawn Winery, konstelasi Noctua menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Diluc.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Diluc.png",
+    "ascensionMaterials": [
+      {
+        "name": "Agnidus Agate Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104114.png"
+      },
+      {
+        "name": "Everflame Seed",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113011.png"
+      },
+      {
+        "name": "Small Lamp Grass",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100055.png"
+      },
+      {
+        "name": "Lieutenant's Insignia",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112034.png"
+      }
+    ]
   },
   {
     "id": "diona",
@@ -417,7 +1006,29 @@
     "birthday": "18 Januari",
     "summary": "Seorang wanita muda yang mewarisi darah yang bukan manusia. Dia adalah bartender terkenal di Cat's Tail.",
     "loreDescription": "Seorang wanita muda yang mewarisi darah yang bukan manusia. Dia adalah bartender terkenal di Cat's Tail. Diona memegang kekuatan elemen CRYO dengan senjata Bow. Berasal dari Mondstadt dan berafiliasi dengan Cat's Tail Tavern, konstelasi Feles menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Diona.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Diona.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "Hoarfrost Core",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113010.png"
+      },
+      {
+        "name": "Calla Lily",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100056.png"
+      },
+      {
+        "name": "Weathered Arrowhead",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112013.png"
+      }
+    ]
   },
   {
     "id": "dori",
@@ -432,7 +1043,29 @@
     "birthday": "21 Desember",
     "summary": "Pedagang keliling yang sulit dipahami dan paling suka dengan Mora yang berkilauan.",
     "loreDescription": "Pedagang keliling yang sulit dipahami dan paling suka dengan Mora yang berkilauan. Dori memegang kekuatan elemen ELECTRO dengan senjata Claymore. Berasal dari Sumeru dan berafiliasi dengan The Palace of Alcazarzaray, konstelasi Magicae Lucerna menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dori.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dori.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Thunderclap Fruitcore",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113037.png"
+      },
+      {
+        "name": "Kalpalata Lotus",
+        "category": "Produk Khas Sumeru",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101217.png"
+      },
+      {
+        "name": "Rich Red Brocade",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112067.png"
+      }
+    ]
   },
   {
     "id": "durin",
@@ -447,7 +1080,29 @@
     "birthday": "14 Maret",
     "summary": "Naga yang lahir dari pena milik \"M\" akhirnya tiba di dunia manusia. Dan \"kisah\"-nya masih terus berlanjut.",
     "loreDescription": "Naga yang lahir dari pena milik \"M\" akhirnya tiba di dunia manusia. Dan \"kisah\"-nya masih terus berlanjut. Durin memegang kekuatan elemen PYRO dengan senjata Sword. Berasal dari Mondstadt dan berafiliasi dengan Hexenzirkel, konstelasi Draco Rubedo menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Durin.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Durin.png",
+    "ascensionMaterials": [
+      {
+        "name": "Agnidus Agate Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104114.png"
+      },
+      {
+        "name": "Cyclic Military Kuuvahki Core",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113080.png"
+      },
+      {
+        "name": "Frostlamp Flower",
+        "category": "Produk khas Nod-Krai",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101261.png"
+      },
+      {
+        "name": "Frost-Etched Warrant",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112127.png"
+      }
+    ]
   },
   {
     "id": "emilie",
@@ -462,7 +1117,29 @@
     "birthday": "22 September",
     "summary": "Pembuat parfum dari Fontaine yang menyembunyikan rahasia di dalam botol parfumnya.",
     "loreDescription": "Pembuat parfum dari Fontaine yang menyembunyikan rahasia di dalam botol parfumnya. Emilie memegang kekuatan elemen DENDRO dengan senjata Polearm. Berasal dari Fontaine dan berafiliasi dengan Court of Fontaine, konstelasi Pomum de Ambra menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Emilie.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Emilie.png",
+    "ascensionMaterials": [
+      {
+        "name": "Nagadus Emerald Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104134.png"
+      },
+      {
+        "name": "Fragment of a Golden Melody",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113059.png"
+      },
+      {
+        "name": "Lakelight Lily",
+        "category": "Produk khas Fontaine",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101238.png"
+      },
+      {
+        "name": "Artificed Dynamic Gear",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112085.png"
+      }
+    ]
   },
   {
     "id": "escoffier",
@@ -477,7 +1154,29 @@
     "birthday": "8 Juni",
     "summary": "Mantan Koki Kepala di Hotel Debord, pelopor \"Gastronomi Presisi\" yang terkenal dan memiliki gelar Patissiere Supreme di Fontaine, memiliki standar memasak yang sangat ketat.",
     "loreDescription": "Mantan Koki Kepala di Hotel Debord, pelopor \"Gastronomi Presisi\" yang terkenal dan memiliki gelar Patissiere Supreme di Fontaine, memiliki standar memasak yang sangat ketat. Escoffier memegang kekuatan elemen CRYO dengan senjata Polearm. Berasal dari Fontaine dan berafiliasi dengan Fontaine, konstelasi Dulciaria Structura menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Escoffier.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Escoffier.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "Secret Source Airflow Accumulator",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113076.png"
+      },
+      {
+        "name": "Beryl Conch",
+        "category": "Produk khas Fontaine",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101232.png"
+      },
+      {
+        "name": "Artificed Dynamic Gear",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112085.png"
+      }
+    ]
   },
   {
     "id": "eula",
@@ -492,7 +1191,29 @@
     "birthday": "25 Oktober",
     "summary": "Sang Spindrift Knight, keturunan keluarga bangsawan dan Kapten dari Pasukan Gerilya Knights of Favonius. Alasan kenapa seorang keturunan bangsawan kuno ingin bergabung dengan para Knight masih menjadi misteri di Mondstadt sampai saat ini.",
     "loreDescription": "Sang Spindrift Knight, keturunan keluarga bangsawan dan Kapten dari Pasukan Gerilya Knights of Favonius. Alasan kenapa seorang keturunan bangsawan kuno ingin bergabung dengan para Knight masih menjadi misteri di Mondstadt sampai saat ini. Eula memegang kekuatan elemen CRYO dengan senjata Claymore. Berasal dari Mondstadt dan berafiliasi dengan Knights of Favonius, konstelasi Aphros Delos menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Eula.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Eula.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "Crystalline Bloom",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113020.png"
+      },
+      {
+        "name": "Dandelion Seed",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100057.png"
+      },
+      {
+        "name": "Ominous Mask",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112007.png"
+      }
+    ]
   },
   {
     "id": "faruzan",
@@ -507,7 +1228,29 @@
     "birthday": "20 Agustus",
     "summary": "Peneliti dari \"seratus tahun lalu\". Dia suka mengaku diri sebagai seniornya semua orang dan punya pengetahuan luas tentang berbagai naskah kuno dan segala jenis mesin.",
     "loreDescription": "Peneliti dari \"seratus tahun lalu\". Dia suka mengaku diri sebagai seniornya semua orang dan punya pengetahuan luas tentang berbagai naskah kuno dan segala jenis mesin. Faruzan memegang kekuatan elemen ANEMO dengan senjata Bow. Berasal dari Sumeru dan berafiliasi dengan Haravatat, konstelasi Flosculi Implexi menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Faruzan.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Faruzan.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vayuda Turquoise Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png"
+      },
+      {
+        "name": "Light Guiding Tetrahedron",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113039.png"
+      },
+      {
+        "name": "Henna Berry",
+        "category": "Produk Khas Sumeru",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101220.png"
+      },
+      {
+        "name": "Rich Red Brocade",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112067.png"
+      }
+    ]
   },
   {
     "id": "fischl",
@@ -522,7 +1265,29 @@
     "birthday": "27 Mei",
     "summary": "Seorang gadis misterius yang menyebut dirinya sendiri \"Prinzessin der Verurteilung\", dia selalu terlihat bersama dengan seekor gagak hitam yang bernama Oz.",
     "loreDescription": "Seorang gadis misterius yang menyebut dirinya sendiri \"Prinzessin der Verurteilung\", dia selalu terlihat bersama dengan seekor gagak hitam yang bernama Oz. Fischl memegang kekuatan elemen ELECTRO dengan senjata Bow. Berasal dari Mondstadt dan berafiliasi dengan Adventurers' Guild, konstelasi Corvus menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Fischl.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Fischl.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Lightning Prism",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113002.png"
+      },
+      {
+        "name": "Small Lamp Grass",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100055.png"
+      },
+      {
+        "name": "Weathered Arrowhead",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112013.png"
+      }
+    ]
   },
   {
     "id": "flins",
@@ -537,7 +1302,29 @@
     "birthday": "31 Oktober",
     "summary": "Lightkeeper dari Nod-Krai yang menjaga mercusuar dan kuburan di pulau kecil di utara. Seorang pria misterius dengan perilaku yang sangat sopan.",
     "loreDescription": "Lightkeeper dari Nod-Krai yang menjaga mercusuar dan kuburan di pulau kecil di utara. Seorang pria misterius dengan perilaku yang sangat sopan. Flins memegang kekuatan elemen ELECTRO dengan senjata Polearm. Berasal dari Nod-Krai dan berafiliasi dengan Lightkeeper, konstelasi Laterna Vigilis menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Flins.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Flins.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Precision Kuuvahki Stamping Die",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113077.png"
+      },
+      {
+        "name": "Frostlamp Flower",
+        "category": "Produk khas Nod-Krai",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101261.png"
+      },
+      {
+        "name": "Precision Drive Shaft",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112124.png"
+      }
+    ]
   },
   {
     "id": "freminet",
@@ -552,7 +1339,29 @@
     "birthday": "24 September",
     "summary": "Anak muda pendiam yang jago menyelam. Di balik pembawaannya yang dingin dan tidak ramah, tersembunyi hati yang murni penuh ketulusan.",
     "loreDescription": "Anak muda pendiam yang jago menyelam. Di balik pembawaannya yang dingin dan tidak ramah, tersembunyi hati yang murni penuh ketulusan. Freminet memegang kekuatan elemen CRYO dengan senjata Claymore. Berasal dari Fontaine dan berafiliasi dengan Hotel Bouffes d'ete, konstelasi Automaton menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Freminet.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Freminet.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "Artificed Spare Clockwork Component — Coppelius",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113050.png"
+      },
+      {
+        "name": "Romaritime Flower",
+        "category": "Produk khas Fontaine",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101233.png"
+      },
+      {
+        "name": "Xenochromatic Crystal",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112082.png"
+      }
+    ]
   },
   {
     "id": "furina",
@@ -567,7 +1376,29 @@
     "birthday": "13 Oktober",
     "summary": "Pusat perhatian utama panggung pengadilan, hingga tepuk-tangan di penghujung acara terdengar.",
     "loreDescription": "Pusat perhatian utama panggung pengadilan, hingga tepuk-tangan di penghujung acara terdengar. Furina memegang kekuatan elemen HYDRO dengan senjata Sword. Berasal dari Fontaine dan berafiliasi dengan Court of Fontaine, konstelasi Animula Choragi menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Furina.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Furina.png",
+    "ascensionMaterials": [
+      {
+        "name": "Varunada Lazurite Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104124.png"
+      },
+      {
+        "name": "Water That Failed To Transcend",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113057.png"
+      },
+      {
+        "name": "Lakelight Lily",
+        "category": "Produk khas Fontaine",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101238.png"
+      },
+      {
+        "name": "Energy Nectar",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112040.png"
+      }
+    ]
   },
   {
     "id": "gaming",
@@ -582,7 +1413,29 @@
     "birthday": "22 Desember",
     "summary": "Pengawal dari Kantor Pengawal \"Sword and Strongbox\", sekaligus ketua grup Wushou \"Wahana Dewata Kencana\".",
     "loreDescription": "Pengawal dari Kantor Pengawal \"Sword and Strongbox\", sekaligus ketua grup Wushou \"Wahana Dewata Kencana\". Gaming memegang kekuatan elemen PYRO dengan senjata Claymore. Berasal dari Liyue dan berafiliasi dengan Kantor Pengawal Sword and Strongbox, konstelasi Leo Expergiscens menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Gaming.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Gaming.png",
+    "ascensionMaterials": [
+      {
+        "name": "Agnidus Agate Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104114.png"
+      },
+      {
+        "name": "Emperor's Resolution",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113051.png"
+      },
+      {
+        "name": "Starconch",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100033.png"
+      },
+      {
+        "name": "Slime Concentrate",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112004.png"
+      }
+    ]
   },
   {
     "id": "ganyu",
@@ -597,7 +1450,29 @@
     "birthday": "2 Desember",
     "summary": "Seorang sekretaris di Yuehai Pavilion. Darah hewan pusaka Qilin mengalir di dalam tubuhnya.",
     "loreDescription": "Seorang sekretaris di Yuehai Pavilion. Darah hewan pusaka Qilin mengalir di dalam tubuhnya. Ganyu memegang kekuatan elemen CRYO dengan senjata Bow. Berasal dari Liyue dan berafiliasi dengan Yuehai Pavilion, konstelasi Sinae Unicornis menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ganyu.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ganyu.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "Hoarfrost Core",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113010.png"
+      },
+      {
+        "name": "Qingxin",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100031.png"
+      },
+      {
+        "name": "Energy Nectar",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112040.png"
+      }
+    ]
   },
   {
     "id": "gorou",
@@ -612,7 +1487,29 @@
     "birthday": "18 Mei",
     "summary": "Jenderal pasukan di Pulau Watatsumi. Dia sangat dipercaya anak buahnya.",
     "loreDescription": "Jenderal pasukan di Pulau Watatsumi. Dia sangat dipercaya anak buahnya. Gorou memegang kekuatan elemen GEO dengan senjata Bow. Berasal dari Inazuma dan berafiliasi dengan Pulau Watatsumi, konstelasi Canis Bellatoris menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Gorou.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Gorou.png",
+    "ascensionMaterials": [
+      {
+        "name": "Prithiva Topaz Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104174.png"
+      },
+      {
+        "name": "Perpetual Heart",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113023.png"
+      },
+      {
+        "name": "Sango Pearl",
+        "category": "Produk Khas Inazuma",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101207.png"
+      },
+      {
+        "name": "Specter Nucleus",
+        "category": "Material",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104104.png"
+      }
+    ]
   },
   {
     "id": "hu-tao",
@@ -627,7 +1524,29 @@
     "birthday": "15 Juli",
     "summary": "Master ke-77 Wangsheng Funeral Parlor. Dia mengambil alih bisnis ini di umur yang cukup muda.",
     "loreDescription": "Master ke-77 Wangsheng Funeral Parlor. Dia mengambil alih bisnis ini di umur yang cukup muda. Hu Tao memegang kekuatan elemen PYRO dengan senjata Polearm. Berasal dari Liyue dan berafiliasi dengan Wangsheng Funeral Parlor, konstelasi Papilio Charontis menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Hutao.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Hutao.png",
+    "ascensionMaterials": [
+      {
+        "name": "Agnidus Agate Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104114.png"
+      },
+      {
+        "name": "Juvenile Jade",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113016.png"
+      },
+      {
+        "name": "Silk Flower",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100029.png"
+      },
+      {
+        "name": "Energy Nectar",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112040.png"
+      }
+    ]
   },
   {
     "id": "iansan",
@@ -642,7 +1561,29 @@
     "birthday": "8 Agustus",
     "summary": "Kepala pelatih di klub fitnes suku Berlimpah Jaya, merupakan seorang ahli gizi yang terkenal di Natlan.",
     "loreDescription": "Kepala pelatih di klub fitnes suku Berlimpah Jaya, merupakan seorang ahli gizi yang terkenal di Natlan. Iansan memegang kekuatan elemen ELECTRO dengan senjata Polearm. Berasal dari Natlan dan berafiliasi dengan Teteocan, konstelasi Carnotaurus menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Iansan.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Iansan.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Ensnaring Gaze",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113067.png"
+      },
+      {
+        "name": "Dracolite",
+        "category": "Produk Khas Natlan",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101255.png"
+      },
+      {
+        "name": "Saurian-Crowned Warrior's Golden Whistle",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112106.png"
+      }
+    ]
   },
   {
     "id": "ifa",
@@ -657,7 +1598,29 @@
     "birthday": "23 Maret",
     "summary": "Dokter hewan dari suku Bunga Bersayap, yang sangat menyukai kehidupan bersama manusia, hewan, dan makhluk hidup lainnya.",
     "loreDescription": "Dokter hewan dari suku Bunga Bersayap, yang sangat menyukai kehidupan bersama manusia, hewan, dan makhluk hidup lainnya. Ifa memegang kekuatan elemen ANEMO dengan senjata Catalyst. Berasal dari Natlan dan berafiliasi dengan Tlalocan, konstelasi Catena Opele menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ifa.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ifa.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vayuda Turquoise Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png"
+      },
+      {
+        "name": "Sparkless Statue Core",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113072.png"
+      },
+      {
+        "name": "Saurian Claw Succulent",
+        "category": "Produk Khas Natlan",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101250.png"
+      },
+      {
+        "name": "Tyrant's Fang",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112103.png"
+      }
+    ]
   },
   {
     "id": "illuga",
@@ -672,7 +1635,29 @@
     "birthday": "23 Desember",
     "summary": "Anggota tim penyelidik \"Nightmare Orioles\", kapten paling muda di satuan Lightkeeper.",
     "loreDescription": "Anggota tim penyelidik \"Nightmare Orioles\", kapten paling muda di satuan Lightkeeper. Illuga memegang kekuatan elemen GEO dengan senjata Polearm. Berasal dari Nod-Krai dan berafiliasi dengan Lightkeeper, konstelasi Oriolus menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Illuga.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Illuga.png",
+    "ascensionMaterials": [
+      {
+        "name": "Prithiva Topaz Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104174.png"
+      },
+      {
+        "name": "Cyclic Military Kuuvahki Core",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113080.png"
+      },
+      {
+        "name": "Pine Amber",
+        "category": "Produk khas Nod-Krai",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101269.png"
+      },
+      {
+        "name": "Precision Drive Shaft",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112124.png"
+      }
+    ]
   },
   {
     "id": "ineffa",
@@ -687,7 +1672,29 @@
     "birthday": "2 April",
     "summary": "Robot serba bisa yang dibuat dengan kombinasi komponen mekanisme dari berbagai bangsa. Inti Sumber yang terletak di dadanya telah ada sejak waktu yang lama sekali.",
     "loreDescription": "Robot serba bisa yang dibuat dengan kombinasi komponen mekanisme dari berbagai bangsa. Inti Sumber yang terletak di dadanya telah ada sejak waktu yang lama sekali. Ineffa memegang kekuatan elemen ELECTRO dengan senjata Polearm. Berasal dari Nod-Krai dan berafiliasi dengan Clink-Clank Krumkake Craftshop, konstelasi Vanilla Planifolia menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ineffa.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ineffa.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Secret Source Airflow Accumulator",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113076.png"
+      },
+      {
+        "name": "Glowing Hornshroom",
+        "category": "Produk Khas Natlan",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101252.png"
+      },
+      {
+        "name": "Saurian-Crowned Warrior's Golden Whistle",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112106.png"
+      }
+    ]
   },
   {
     "id": "jahoda",
@@ -702,7 +1709,29 @@
     "birthday": "5 Januari",
     "summary": "Karyawan Curatorium of Secrets yang sangat andal dan (mengaku) serba bisa!",
     "loreDescription": "Karyawan Curatorium of Secrets yang sangat andal dan (mengaku) serba bisa! Jahoda memegang kekuatan elemen ANEMO dengan senjata Bow. Berasal dari Nod-Krai dan berafiliasi dengan Curatorium of Secrets, konstelasi Fragum menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Jahoda.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Jahoda.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vayuda Turquoise Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png"
+      },
+      {
+        "name": "Lightbearing Scale-Feather",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113078.png"
+      },
+      {
+        "name": "Portable Bearing",
+        "category": "Produk khas Nod-Krai",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101257.png"
+      },
+      {
+        "name": "Precision Drive Shaft",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112124.png"
+      }
+    ]
   },
   {
     "id": "jean",
@@ -717,7 +1746,29 @@
     "birthday": "14 Maret",
     "summary": "Dandelion Knight yang menjunjung tinggi keadilan dan kebenaran. Menjabat sebagai Grand Master Knights of Favonius di Mondstadt.",
     "loreDescription": "Dandelion Knight yang menjunjung tinggi keadilan dan kebenaran. Menjabat sebagai Grand Master Knights of Favonius di Mondstadt. Jean memegang kekuatan elemen ANEMO dengan senjata Sword. Berasal dari Mondstadt dan berafiliasi dengan Knights of Favonius, konstelasi Leo Minor menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Qin.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Qin.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vayuda Turquoise Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png"
+      },
+      {
+        "name": "Hurricane Seed",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113001.png"
+      },
+      {
+        "name": "Dandelion Seed",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100057.png"
+      },
+      {
+        "name": "Ominous Mask",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112007.png"
+      }
+    ]
   },
   {
     "id": "kachina",
@@ -732,7 +1783,29 @@
     "birthday": "22 April",
     "summary": "Pejuang muda Nanatzcayan yang menyandang Marga Kuno \"Uthabiti\". Baik hati dan pantang menyerah, dia tumbuh lebih kuat acap kali berhasil melewati rintangan yang menghadang.",
     "loreDescription": "Pejuang muda Nanatzcayan yang menyandang Marga Kuno \"Uthabiti\". Baik hati dan pantang menyerah, dia tumbuh lebih kuat acap kali berhasil melewati rintangan yang menghadang. Kachina memegang kekuatan elemen GEO dengan senjata Polearm. Berasal dari Natlan dan berafiliasi dengan Nanatzcayan, konstelasi Ochotona Princeps menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kachina.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kachina.png",
+    "ascensionMaterials": [
+      {
+        "name": "Prithiva Topaz Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104174.png"
+      },
+      {
+        "name": "Overripe Flamegranate",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113065.png"
+      },
+      {
+        "name": "Quenepa Berry",
+        "category": "Produk Khas Natlan",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101249.png"
+      },
+      {
+        "name": "Saurian-Crowned Warrior's Golden Whistle",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112106.png"
+      }
+    ]
   },
   {
     "id": "kaedehara-kazuha",
@@ -747,7 +1820,29 @@
     "birthday": "29 Oktober",
     "summary": "Seorang samurai pengembara dari Inazuma yang saat ini bergabung bersama dengan armada Crux Fleet Liyue. Di dalam jiwanya yang lembut dan riang, terdapat hati yang menyembunyikan banyak beban.",
     "loreDescription": "Seorang samurai pengembara dari Inazuma yang saat ini bergabung bersama dengan armada Crux Fleet Liyue. Di dalam jiwanya yang lembut dan riang, terdapat hati yang menyembunyikan banyak beban. Kaedehara Kazuha memegang kekuatan elemen ANEMO dengan senjata Sword. Berasal dari Inazuma dan berafiliasi dengan Crux Fleet, konstelasi Acer Palmatum menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kazuha.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kazuha.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vayuda Turquoise Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png"
+      },
+      {
+        "name": "Marionette Core",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113022.png"
+      },
+      {
+        "name": "Sea Ganoderma",
+        "category": "Produk Khas Inazuma",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101206.png"
+      },
+      {
+        "name": "Golden Raven Insignia",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112037.png"
+      }
+    ]
   },
   {
     "id": "kaeya",
@@ -762,7 +1857,29 @@
     "birthday": "30 November",
     "summary": "Seorang kesatria pedang yang ulung dan ahli strategi di dalam Knights of Favonius, dikabarkan berasal dari luar Mondstadt.",
     "loreDescription": "Seorang kesatria pedang yang ulung dan ahli strategi di dalam Knights of Favonius, dikabarkan berasal dari luar Mondstadt. Kaeya memegang kekuatan elemen CRYO dengan senjata Sword. Berasal dari Mondstadt dan berafiliasi dengan Knights of Favonius, konstelasi Pavo Ocellus menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kaeya.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kaeya.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "Hoarfrost Core",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113010.png"
+      },
+      {
+        "name": "Calla Lily",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100056.png"
+      },
+      {
+        "name": "Golden Raven Insignia",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112037.png"
+      }
+    ]
   },
   {
     "id": "kamisato-ayaka",
@@ -777,7 +1894,29 @@
     "birthday": "28 September",
     "summary": "Putri dari Klan Kamisato di Yashiro Commission. Bermartabat dan elegan, cerdas dan tangguh.",
     "loreDescription": "Putri dari Klan Kamisato di Yashiro Commission. Bermartabat dan elegan, cerdas dan tangguh. Kamisato Ayaka memegang kekuatan elemen CRYO dengan senjata Sword. Berasal dari Inazuma dan berafiliasi dengan Yashiro Commission, konstelasi Grus Nivis menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ayaka.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ayaka.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "Perpetual Heart",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113023.png"
+      },
+      {
+        "name": "Sakura Bloom",
+        "category": "Produk Khas Inazuma",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101202.png"
+      },
+      {
+        "name": "Famed Handguard",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112046.png"
+      }
+    ]
   },
   {
     "id": "kamisato-ayato",
@@ -792,7 +1931,29 @@
     "birthday": "26 Maret",
     "summary": "Kepala Klan Kamisato dari Yashiro Commission yang masih muda namun sangat berprestasi. Sangat berbudaya dan sopan, dia adalah seorang pria yang berbudi luhur dan mempunyai banyak cara.",
     "loreDescription": "Kepala Klan Kamisato dari Yashiro Commission yang masih muda namun sangat berprestasi. Sangat berbudaya dan sopan, dia adalah seorang pria yang berbudi luhur dan mempunyai banyak cara. Kamisato Ayato memegang kekuatan elemen HYDRO dengan senjata Sword. Berasal dari Inazuma dan berafiliasi dengan Yashiro Commission, konstelasi Cypressus Custos menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ayato.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ayato.png",
+    "ascensionMaterials": [
+      {
+        "name": "Varunada Lazurite Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104124.png"
+      },
+      {
+        "name": "Dew of Repudiation",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113028.png"
+      },
+      {
+        "name": "Sakura Bloom",
+        "category": "Produk Khas Inazuma",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101202.png"
+      },
+      {
+        "name": "Famed Handguard",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112046.png"
+      }
+    ]
   },
   {
     "id": "kaveh",
@@ -807,7 +1968,29 @@
     "birthday": "9 Juli",
     "summary": "Seorang arsitek terkenal dari Sumeru yang memedulikan terlalu banyak hal. Pecinta estetika yang terganggu oleh realita.",
     "loreDescription": "Seorang arsitek terkenal dari Sumeru yang memedulikan terlalu banyak hal. Pecinta estetika yang terganggu oleh realita. Kaveh memegang kekuatan elemen DENDRO dengan senjata Claymore. Berasal dari Sumeru dan berafiliasi dengan Independent Design Studio, konstelasi Paradisaea menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kaveh.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kaveh.png",
+    "ascensionMaterials": [
+      {
+        "name": "Nagadus Emerald Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104134.png"
+      },
+      {
+        "name": "Quelled Creeper",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113040.png"
+      },
+      {
+        "name": "Mourning Flower",
+        "category": "Produk Khas Sumeru",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101223.png"
+      },
+      {
+        "name": "Crystalline Cyst Dust",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112061.png"
+      }
+    ]
   },
   {
     "id": "keqing",
@@ -822,7 +2005,29 @@
     "birthday": "20 November",
     "summary": "Yuheng dari Liyue Qixing, dia punya banyak hal yang ingin dikatakan mengenai Rex Lapis yang memerintah Liyue- dan pada kenyataannya, para Dewa mengagumi orang-orang sepertinya.",
     "loreDescription": "Yuheng dari Liyue Qixing, dia punya banyak hal yang ingin dikatakan mengenai Rex Lapis yang memerintah Liyue- dan pada kenyataannya, para Dewa mengagumi orang-orang sepertinya. Keqing memegang kekuatan elemen ELECTRO dengan senjata Sword. Berasal dari Liyue dan berafiliasi dengan Liyue Qixing, konstelasi Trulla Cementarii menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Keqing.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Keqing.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Lightning Prism",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113002.png"
+      },
+      {
+        "name": "Cor Lapis",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100058.png"
+      },
+      {
+        "name": "Energy Nectar",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112040.png"
+      }
+    ]
   },
   {
     "id": "kinich",
@@ -837,7 +2042,29 @@
     "birthday": "11 November",
     "summary": "Pemburu Saurian dari Huitztlan, ahli dalam menghitung biaya.",
     "loreDescription": "Pemburu Saurian dari Huitztlan, ahli dalam menghitung biaya. Kinich memegang kekuatan elemen DENDRO dengan senjata Claymore. Berasal dari Natlan dan berafiliasi dengan Huitztlan, konstelasi Chimaera Alebriius menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kinich.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kinich.png",
+    "ascensionMaterials": [
+      {
+        "name": "Nagadus Emerald Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104134.png"
+      },
+      {
+        "name": "Overripe Flamegranate",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113065.png"
+      },
+      {
+        "name": "Saurian Claw Succulent",
+        "category": "Produk Khas Natlan",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101250.png"
+      },
+      {
+        "name": "Tyrant's Fang",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112103.png"
+      }
+    ]
   },
   {
     "id": "kirara",
@@ -852,7 +2079,29 @@
     "birthday": "22 Januari",
     "summary": "Seorang kurir di Komaniya Express, sebuah perusahaan jasa ekspedisi yang ada di Inazuma. Seekor Nekomata yang mencintai pekerjaannya dan juga komunitas manusia.",
     "loreDescription": "Seorang kurir di Komaniya Express, sebuah perusahaan jasa ekspedisi yang ada di Inazuma. Seekor Nekomata yang mencintai pekerjaannya dan juga komunitas manusia. Kirara memegang kekuatan elemen DENDRO dengan senjata Sword. Berasal dari Inazuma dan berafiliasi dengan Komaniya Express, konstelasi Arcella menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Momoka.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Momoka.png",
+    "ascensionMaterials": [
+      {
+        "name": "Nagadus Emerald Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104134.png"
+      },
+      {
+        "name": "Evergloom Ring",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113045.png"
+      },
+      {
+        "name": "Amakumo Fruit",
+        "category": "Produk Khas Inazuma",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101208.png"
+      },
+      {
+        "name": "Specter Nucleus",
+        "category": "Material",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104104.png"
+      }
+    ]
   },
   {
     "id": "klee",
@@ -867,7 +2116,29 @@
     "birthday": "27 Juli",
     "summary": "Seorang ahli peledak yang sudah menjadi langganan di ruang tahanan Knights of Favonius. Juga dikenal dengan nama Fleeing Sunlight.",
     "loreDescription": "Seorang ahli peledak yang sudah menjadi langganan di ruang tahanan Knights of Favonius. Juga dikenal dengan nama Fleeing Sunlight. Klee memegang kekuatan elemen PYRO dengan senjata Catalyst. Berasal dari Mondstadt dan berafiliasi dengan Knights of Favonius, konstelasi Trifolium menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Klee.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Klee.png",
+    "ascensionMaterials": [
+      {
+        "name": "Agnidus Agate Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104114.png"
+      },
+      {
+        "name": "Everflame Seed",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113011.png"
+      },
+      {
+        "name": "Philanemo Mushroom",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100025.png"
+      },
+      {
+        "name": "Forbidden Curse Scroll",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112010.png"
+      }
+    ]
   },
   {
     "id": "kujou-sara",
@@ -882,7 +2153,29 @@
     "birthday": "14 Juli",
     "summary": "Seorang jenderal di Tenryou Commission. Sifatnya berani, tegas, dan sangat pandai bertarung.",
     "loreDescription": "Seorang jenderal di Tenryou Commission. Sifatnya berani, tegas, dan sangat pandai bertarung. Kujou Sara memegang kekuatan elemen ELECTRO dengan senjata Bow. Berasal dari Inazuma dan berafiliasi dengan Tenryou Commission, konstelasi Flabellum menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sara.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sara.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Storm Beads",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113029.png"
+      },
+      {
+        "name": "Dendrobium",
+        "category": "Produk Khas Inazuma",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101204.png"
+      },
+      {
+        "name": "Ominous Mask",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112007.png"
+      }
+    ]
   },
   {
     "id": "kuki-shinobu",
@@ -897,7 +2190,29 @@
     "birthday": "27 Juli",
     "summary": "Orang nomor dua di Geng Arataki yang hebat dan bisa diandalkan. Catatan: yang hebat dan bisa diandalkan itu si orang nomor duanya, bukan kelompoknya. Tolong jangan keliru.",
     "loreDescription": "Orang nomor dua di Geng Arataki yang hebat dan bisa diandalkan. Catatan: yang hebat dan bisa diandalkan itu si orang nomor duanya, bukan kelompoknya. Tolong jangan keliru. Kuki Shinobu memegang kekuatan elemen ELECTRO dengan senjata Sword. Berasal dari Inazuma dan berafiliasi dengan Arataki Gang, konstelasi Tribulatio Demptio menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shinobu.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shinobu.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Runic Fang",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113035.png"
+      },
+      {
+        "name": "Naku Weed",
+        "category": "Produk Khas Inazuma",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101205.png"
+      },
+      {
+        "name": "Specter Nucleus",
+        "category": "Material",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104104.png"
+      }
+    ]
   },
   {
     "id": "lan-yan",
@@ -912,7 +2227,29 @@
     "birthday": "6 Januari",
     "summary": "Penganyam rotan dari Chenyu Vale. Memiliki pola pikir jernih dan emosi yang baik, tangkas seperti sumber mata air pegunungan.",
     "loreDescription": "Penganyam rotan dari Chenyu Vale. Memiliki pola pikir jernih dan emosi yang baik, tangkas seperti sumber mata air pegunungan. Lan Yan memegang kekuatan elemen ANEMO dengan senjata Catalyst. Berasal dari Liyue dan berafiliasi dengan Chenyu Vale, konstelasi Hirundo Lazuli menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lanyan.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lanyan.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vayuda Turquoise Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png"
+      },
+      {
+        "name": "Gold-Inscribed Secret Source Core",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113066.png"
+      },
+      {
+        "name": "Clearwater Jade",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101241.png"
+      },
+      {
+        "name": "Energy Nectar",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112040.png"
+      }
+    ]
   },
   {
     "id": "lauma",
@@ -927,7 +2264,29 @@
     "birthday": "1 Maret",
     "summary": "Seorang gadis suci yang diberkati oleh cahaya bulan dan hutan rimbun. Harapan yang lahir di antara Bani Bulan Embun.",
     "loreDescription": "Seorang gadis suci yang diberkati oleh cahaya bulan dan hutan rimbun. Harapan yang lahir di antara Bani Bulan Embun. Lauma memegang kekuatan elemen DENDRO dengan senjata Catalyst. Berasal dari Nod-Krai dan berafiliasi dengan Bani Bulan Embun, konstelasi Cerva Nivea menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lauma.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lauma.png",
+    "ascensionMaterials": [
+      {
+        "name": "Nagadus Emerald Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104134.png"
+      },
+      {
+        "name": "Lightbearing Scale-Feather",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113078.png"
+      },
+      {
+        "name": "Moonfall Silver",
+        "category": "Produk khas Nod-Krai",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101263.png"
+      },
+      {
+        "name": "Frost-Etched Warrant",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112127.png"
+      }
+    ]
   },
   {
     "id": "layla",
@@ -942,7 +2301,29 @@
     "birthday": "19 Desember",
     "summary": "Siswa Darshan Rtawahist yang mengambil spesialisasi Teori Astrologi. Sering tidur berjalan, kadang kala terus terjaga sampai sekian lama. Intinya, dia bermasalah untuk urusan tidur dan istirahat.",
     "loreDescription": "Siswa Darshan Rtawahist yang mengambil spesialisasi Teori Astrologi. Sering tidur berjalan, kadang kala terus terjaga sampai sekian lama. Intinya, dia bermasalah untuk urusan tidur dan istirahat. Layla memegang kekuatan elemen CRYO dengan senjata Sword. Berasal dari Sumeru dan berafiliasi dengan Rtawahist, konstelasi Luscinia menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Layla.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Layla.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "Perpetual Caliber",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113038.png"
+      },
+      {
+        "name": "Nilotpala Lotus",
+        "category": "Produk Khas Sumeru",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101215.png"
+      },
+      {
+        "name": "Forbidden Curse Scroll",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112010.png"
+      }
+    ]
   },
   {
     "id": "linnea",
@@ -957,7 +2338,29 @@
     "birthday": "23 Mei",
     "summary": "Naturalis dan Konsultan Adventurers' Guild cabang Nod-Krai.",
     "loreDescription": "Naturalis dan Konsultan Adventurers' Guild cabang Nod-Krai. Linnea memegang kekuatan elemen GEO dengan senjata Bow. Berasal dari Nod-Krai dan berafiliasi dengan Adventurers' Guild, konstelasi Alcyon menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Linnea.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Linnea.png",
+    "ascensionMaterials": [
+      {
+        "name": "Prithiva Topaz Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104174.png"
+      },
+      {
+        "name": "Plume of the Fallen Watcher",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113086.png"
+      },
+      {
+        "name": "Etherwing Moth",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101272.png"
+      },
+      {
+        "name": "Frost-Etched Warrant",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112127.png"
+      }
+    ]
   },
   {
     "id": "lisa",
@@ -972,7 +2375,29 @@
     "birthday": "9 Juni",
     "summary": "Pustakawan Knights of Favonius yang sangat malas namun berwawasan sangat luas. Sumeru Akademiya menyatakan Lisa sebagai lulusan paling berbakat dalam 2 abad terakhir.",
     "loreDescription": "Pustakawan Knights of Favonius yang sangat malas namun berwawasan sangat luas. Sumeru Akademiya menyatakan Lisa sebagai lulusan paling berbakat dalam 2 abad terakhir. Lisa memegang kekuatan elemen ELECTRO dengan senjata Catalyst. Berasal dari Mondstadt dan berafiliasi dengan Knights of Favonius, konstelasi Tempus Fugit menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lisa.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lisa.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Lightning Prism",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113002.png"
+      },
+      {
+        "name": "Valberry",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100022.png"
+      },
+      {
+        "name": "Slime Concentrate",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112004.png"
+      }
+    ]
   },
   {
     "id": "lohen",
@@ -987,7 +2412,29 @@
     "birthday": "3 April",
     "summary": "Wakil Kapten Pasukan Jarak Jauh Knights of Favonius, seorang knight yang bertindak tanpa terikat aturan dan menyukai taktik yang tidak biasa.",
     "loreDescription": "Wakil Kapten Pasukan Jarak Jauh Knights of Favonius, seorang knight yang bertindak tanpa terikat aturan dan menyukai taktik yang tidak biasa. Lohen memegang kekuatan elemen CRYO dengan senjata Polearm. Berasal dari Mondstadt dan berafiliasi dengan Knights of Favonius, konstelasi Lepus Miles menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lohen.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lohen.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "Prismatic Severed Tail",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113085.png"
+      },
+      {
+        "name": "Etherwing Moth",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101272.png"
+      },
+      {
+        "name": "Weathered Arrowhead",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112013.png"
+      }
+    ]
   },
   {
     "id": "lumine",
@@ -1002,7 +2449,24 @@
     "birthday": "1 Januari",
     "summary": "Seorang pengembara yang berasal dari dunia lain, saudara satu-satunya yang ia miliki dirampas dari hadapannya oleh sesosok dewa, dan kini ia mengembara untuk mencari The Seven.",
     "loreDescription": "Seorang pengembara yang berasal dari dunia lain, saudara satu-satunya yang ia miliki dirampas dari hadapannya oleh sesosok dewa, dan kini ia mengembara untuk mencari The Seven. Lumine memegang kekuatan elemen NONE dengan senjata Sword. Berasal dari Teyvat dan berafiliasi dengan Teyvat, konstelasi Viatrix menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_PlayerGirl.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_PlayerGirl.png",
+    "ascensionMaterials": [
+      {
+        "name": "Brilliant Diamond Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104104.png"
+      },
+      {
+        "name": "Windwheel Aster",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100024.png"
+      },
+      {
+        "name": "Ominous Mask",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112007.png"
+      }
+    ]
   },
   {
     "id": "lynette",
@@ -1017,7 +2481,29 @@
     "birthday": "2 Februari",
     "summary": "Asisten pesulap yang tidak banyak bicara. Emosinya sulit ditebak, persis seperti kucing.",
     "loreDescription": "Asisten pesulap yang tidak banyak bicara. Emosinya sulit ditebak, persis seperti kucing. Lynette memegang kekuatan elemen ANEMO dengan senjata Sword. Berasal dari Fontaine dan berafiliasi dengan Hotel Bouffes d'ete, konstelasi Felis Alba menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Linette.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Linette.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vayuda Turquoise Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png"
+      },
+      {
+        "name": "Artificed Spare Clockwork Component — Coppelia",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113049.png"
+      },
+      {
+        "name": "Lumidouce Bell",
+        "category": "Produk khas Fontaine",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101235.png"
+      },
+      {
+        "name": "Artificed Dynamic Gear",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112085.png"
+      }
+    ]
   },
   {
     "id": "lyney",
@@ -1032,7 +2518,29 @@
     "birthday": "2 Februari",
     "summary": "Pesulap terkenal dari Fontaine yang berotak encer dan bertangan gesit. Penonton selalu terpesona oleh kemampuannya dalam bermain sulap dan bertutur kata.",
     "loreDescription": "Pesulap terkenal dari Fontaine yang berotak encer dan bertangan gesit. Penonton selalu terpesona oleh kemampuannya dalam bermain sulap dan bertutur kata. Lyney memegang kekuatan elemen PYRO dengan senjata Bow. Berasal dari Fontaine dan berafiliasi dengan Hotel Bouffes d'ete, konstelasi Felis Fuscus menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Liney.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Liney.png",
+    "ascensionMaterials": [
+      {
+        "name": "Agnidus Agate Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104114.png"
+      },
+      {
+        "name": "Emperor's Resolution",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113051.png"
+      },
+      {
+        "name": "Rainbow Rose",
+        "category": "Produk khas Fontaine",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101236.png"
+      },
+      {
+        "name": "Lieutenant's Insignia",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112034.png"
+      }
+    ]
   },
   {
     "id": "manekin",
@@ -1077,7 +2585,29 @@
     "birthday": "28 Agustus",
     "summary": "Seorang pemimpin Natlan yang mewarisi Marga Kuno \"Kiongozi\". Dia bersumpah untuk menerangi masa depan bangsa peperangan dengan Api Keramat.",
     "loreDescription": "Seorang pemimpin Natlan yang mewarisi Marga Kuno \"Kiongozi\". Dia bersumpah untuk menerangi masa depan bangsa peperangan dengan Api Keramat. Mavuika memegang kekuatan elemen PYRO dengan senjata Claymore. Berasal dari Natlan dan berafiliasi dengan Huitztlan, konstelasi Sol Invictus menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mavuika.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mavuika.png",
+    "ascensionMaterials": [
+      {
+        "name": "Agnidus Agate Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104114.png"
+      },
+      {
+        "name": "Gold-Inscribed Secret Source Core",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113066.png"
+      },
+      {
+        "name": "Withering Purpurbloom",
+        "category": "Produk Khas Natlan",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101253.png"
+      },
+      {
+        "name": "Saurian-Crowned Warrior's Golden Whistle",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112106.png"
+      }
+    ]
   },
   {
     "id": "mika",
@@ -1092,7 +2622,29 @@
     "birthday": "11 Agustus",
     "summary": "Seorang kesatria muda yang terlahir di keluarga biasa. Di dalam kelompok pasukannya, dia bertugas sebagai \"petugas survei lapangan barisan depan\". Dia adalah orang yang rendah hati dan selalu berwaspada.",
     "loreDescription": "Seorang kesatria muda yang terlahir di keluarga biasa. Di dalam kelompok pasukannya, dia bertugas sebagai \"petugas survei lapangan barisan depan\". Dia adalah orang yang rendah hati dan selalu berwaspada. Mika memegang kekuatan elemen CRYO dengan senjata Polearm. Berasal dari Mondstadt dan berafiliasi dengan Knights of Favonius, konstelasi Palumbus menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mika.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mika.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "Pseudo-Stamens",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113044.png"
+      },
+      {
+        "name": "Wolfhook",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100021.png"
+      },
+      {
+        "name": "Lieutenant's Insignia",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112034.png"
+      }
+    ]
   },
   {
     "id": "mitya",
@@ -1107,7 +2659,29 @@
     "birthday": "8 Februari",
     "summary": "Seorang pakar spesialis energi yang jenius dan ahli dalam \"menghindari jadwal\".",
     "loreDescription": "Seorang pakar spesialis energi yang jenius dan ahli dalam \"menghindari jadwal\". Mitya memegang kekuatan elemen ELECTRO dengan senjata Catalyst. Berasal dari Snezhnaya dan berafiliasi dengan Royal Energy Commission of Snezhnaya, konstelasi Nodus Gordianus menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_mitya.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_mitya.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Shattered Stability Anchor",
+        "category": "Material",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104104.png"
+      },
+      {
+        "name": "Kristallfold",
+        "category": "Material",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104104.png"
+      },
+      {
+        "name": "Prime Chimeric Nexus",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112151.png"
+      }
+    ]
   },
   {
     "id": "mona",
@@ -1122,7 +2696,29 @@
     "birthday": "31 Agustus",
     "summary": "Seorang astrolog yang menyebut dirinya sendiri sebagai \"Mona si Astrolog Hebat\", dan memiliki kemampuan yang sesuai dengan julukannya. Kepandaiannya setara dengan keangkuhannya.",
     "loreDescription": "Seorang astrolog yang menyebut dirinya sendiri sebagai \"Mona si Astrolog Hebat\", dan memiliki kemampuan yang sesuai dengan julukannya. Kepandaiannya setara dengan keangkuhannya. Mona memegang kekuatan elemen HYDRO dengan senjata Catalyst. Berasal dari Mondstadt dan berafiliasi dengan Mondstadt, konstelasi Astrolabos menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mona.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mona.png",
+    "ascensionMaterials": [
+      {
+        "name": "Varunada Lazurite Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104124.png"
+      },
+      {
+        "name": "Cleansing Heart",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113012.png"
+      },
+      {
+        "name": "Philanemo Mushroom",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100025.png"
+      },
+      {
+        "name": "Energy Nectar",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112040.png"
+      }
+    ]
   },
   {
     "id": "mualani",
@@ -1137,7 +2733,29 @@
     "birthday": "3 Agustus",
     "summary": "Pemandu yang sudah terkenal di seantero Natlan, merupakan pemilik toko olahraga air, merupakan ahli dalam berbagai jenis berselancar ombak.",
     "loreDescription": "Pemandu yang sudah terkenal di seantero Natlan, merupakan pemilik toko olahraga air, merupakan ahli dalam berbagai jenis berselancar ombak. Mualani memegang kekuatan elemen HYDRO dengan senjata Catalyst. Berasal dari Natlan dan berafiliasi dengan Meztli, konstelasi Phoca Neomonachus menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mualani.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mualani.png",
+    "ascensionMaterials": [
+      {
+        "name": "Varunada Lazurite Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104124.png"
+      },
+      {
+        "name": "Mark of the Binding Blessing",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113064.png"
+      },
+      {
+        "name": "Sprayfeather Gill",
+        "category": "Produk Khas Natlan",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101247.png"
+      },
+      {
+        "name": "Saurian-Crowned Warrior's Golden Whistle",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112106.png"
+      }
+    ]
   },
   {
     "id": "nahida",
@@ -1152,7 +2770,29 @@
     "birthday": "27 Oktober",
     "summary": "Seorang gadis yang dikurung bak burung di dalam sangkar Sanctuary of Surasthana, hanya bisa melihat dunia dari dalam mimpi.",
     "loreDescription": "Seorang gadis yang dikurung bak burung di dalam sangkar Sanctuary of Surasthana, hanya bisa melihat dunia dari dalam mimpi. Nahida memegang kekuatan elemen DENDRO dengan senjata Catalyst. Berasal dari Sumeru dan berafiliasi dengan Sumeru City, konstelasi Sapientia Oromasdis menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nahida.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nahida.png",
+    "ascensionMaterials": [
+      {
+        "name": "Nagadus Emerald Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104134.png"
+      },
+      {
+        "name": "Quelled Creeper",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113040.png"
+      },
+      {
+        "name": "Kalpalata Lotus",
+        "category": "Produk Khas Sumeru",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101217.png"
+      },
+      {
+        "name": "Crystalline Cyst Dust",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112061.png"
+      }
+    ]
   },
   {
     "id": "navia",
@@ -1167,7 +2807,29 @@
     "birthday": "16 Agustus",
     "summary": "Ketua Spina di Rosula, bos yang cantik, baik, dan bertanggung jawab.",
     "loreDescription": "Ketua Spina di Rosula, bos yang cantik, baik, dan bertanggung jawab. Navia memegang kekuatan elemen GEO dengan senjata Claymore. Berasal dari Fontaine dan berafiliasi dengan Spina di Rosula, konstelasi Rosa Multiflora menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Navia.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Navia.png",
+    "ascensionMaterials": [
+      {
+        "name": "Prithiva Topaz Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104174.png"
+      },
+      {
+        "name": "Artificed Spare Clockwork Component — Coppelius",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113050.png"
+      },
+      {
+        "name": "Spring of the First Dewdrop",
+        "category": "Produk khas Fontaine",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101240.png"
+      },
+      {
+        "name": "Xenochromatic Crystal",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112082.png"
+      }
+    ]
   },
   {
     "id": "nefer",
@@ -1182,7 +2844,29 @@
     "birthday": "9 Mei",
     "summary": "Pemilik Curatorium of Secrets yang lihai dan penuh akal.",
     "loreDescription": "Pemilik Curatorium of Secrets yang lihai dan penuh akal. Nefer memegang kekuatan elemen DENDRO dengan senjata Catalyst. Berasal dari Nod-Krai dan berafiliasi dengan Curatorium of Secrets, konstelasi Ludus Latrunculorum menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nefer.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nefer.png",
+    "ascensionMaterials": [
+      {
+        "name": "Nagadus Emerald Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104134.png"
+      },
+      {
+        "name": "Radiant Antler",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113079.png"
+      },
+      {
+        "name": "Moonfall Silver",
+        "category": "Produk khas Nod-Krai",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101263.png"
+      },
+      {
+        "name": "Frost-Etched Warrant",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112127.png"
+      }
+    ]
   },
   {
     "id": "neuvillette",
@@ -1197,7 +2881,29 @@
     "birthday": "18 Desember",
     "summary": "Hakim Agung Fontaine yang bergelar Iudex. Terkenal karena selalu adil dan tidak berpihak.",
     "loreDescription": "Hakim Agung Fontaine yang bergelar Iudex. Terkenal karena selalu adil dan tidak berpihak. Neuvillette memegang kekuatan elemen HYDRO dengan senjata Catalyst. Berasal dari Fontaine dan berafiliasi dengan Court of Fontaine, konstelasi ??? menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Neuvillette.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Neuvillette.png",
+    "ascensionMaterials": [
+      {
+        "name": "Varunada Lazurite Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104124.png"
+      },
+      {
+        "name": "Fontemer Unihorn",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113053.png"
+      },
+      {
+        "name": "Lumitoile",
+        "category": "Produk khas Fontaine",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101237.png"
+      },
+      {
+        "name": "Xenochromatic Crystal",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112082.png"
+      }
+    ]
   },
   {
     "id": "nicole",
@@ -1212,7 +2918,29 @@
     "birthday": "29 September",
     "summary": "\"Penyihir\" yang Membisu, \"Malaikat\" Tanpa Suara.",
     "loreDescription": "\"Penyihir\" yang Membisu, \"Malaikat\" Tanpa Suara. Nicole memegang kekuatan elemen PYRO dengan senjata Catalyst. Berasal dari Teyvat dan berafiliasi dengan Hexenzirkel, konstelasi Reliquiarium menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nicole.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nicole.png",
+    "ascensionMaterials": [
+      {
+        "name": "Agnidus Agate Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104114.png"
+      },
+      {
+        "name": "Remnant of the Dreadwing",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113084.png"
+      },
+      {
+        "name": "Pine Amber",
+        "category": "Produk khas Nod-Krai",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101269.png"
+      },
+      {
+        "name": "Frost-Etched Warrant",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112127.png"
+      }
+    ]
   },
   {
     "id": "nilou",
@@ -1227,7 +2955,29 @@
     "birthday": "3 Desember",
     "summary": "Penari terkenal di Teater Zubayr. Tariannya elegan dan gemulai, pembawaannya ramah dan polos.",
     "loreDescription": "Penari terkenal di Teater Zubayr. Tariannya elegan dan gemulai, pembawaannya ramah dan polos. Nilou memegang kekuatan elemen HYDRO dengan senjata Sword. Berasal dari Sumeru dan berafiliasi dengan Zubayr Theater, konstelasi Lotos Somno menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nilou.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nilou.png",
+    "ascensionMaterials": [
+      {
+        "name": "Varunada Lazurite Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104124.png"
+      },
+      {
+        "name": "Perpetual Caliber",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113038.png"
+      },
+      {
+        "name": "Padisarah",
+        "category": "Produk Khas Sumeru",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101214.png"
+      },
+      {
+        "name": "Crystalline Cyst Dust",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112061.png"
+      }
+    ]
   },
   {
     "id": "ningguang",
@@ -1242,7 +2992,29 @@
     "birthday": "26 Agustus",
     "summary": "Seorang \"Tianquan\" dari \"Liyue Qixing\", kekayaannya tidak tertandingi di seluruh Teyvat.",
     "loreDescription": "Seorang \"Tianquan\" dari \"Liyue Qixing\", kekayaannya tidak tertandingi di seluruh Teyvat. Ningguang memegang kekuatan elemen GEO dengan senjata Catalyst. Berasal dari Liyue dan berafiliasi dengan Liyue Qixing, konstelasi Opus Aequilibrium menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ningguang.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ningguang.png",
+    "ascensionMaterials": [
+      {
+        "name": "Prithiva Topaz Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104174.png"
+      },
+      {
+        "name": "Basalt Pillar",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113009.png"
+      },
+      {
+        "name": "Glaze Lily",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100030.png"
+      },
+      {
+        "name": "Lieutenant's Insignia",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112034.png"
+      }
+    ]
   },
   {
     "id": "noelle",
@@ -1257,7 +3029,29 @@
     "birthday": "21 Maret",
     "summary": "Seorang pelayan yang bekerja di Knights of Favonius, memiliki impian untuk menjadi seorang Knight suatu hari kelak.",
     "loreDescription": "Seorang pelayan yang bekerja di Knights of Favonius, memiliki impian untuk menjadi seorang Knight suatu hari kelak. Noelle memegang kekuatan elemen GEO dengan senjata Claymore. Berasal dari Mondstadt dan berafiliasi dengan Knights of Favonius, konstelasi Parma Cordis menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Noel.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Noel.png",
+    "ascensionMaterials": [
+      {
+        "name": "Prithiva Topaz Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104174.png"
+      },
+      {
+        "name": "Basalt Pillar",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113009.png"
+      },
+      {
+        "name": "Valberry",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100022.png"
+      },
+      {
+        "name": "Ominous Mask",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112007.png"
+      }
+    ]
   },
   {
     "id": "odette",
@@ -1272,7 +3066,29 @@
     "birthday": "20 Februari",
     "summary": "Penari balet ternama dari Snezhnaya, bunga dingin yang mekar di tengah salju dan es.",
     "loreDescription": "Penari balet ternama dari Snezhnaya, bunga dingin yang mekar di tengah salju dan es. Odette memegang kekuatan elemen CRYO dengan senjata Sword. Berasal dari Snezhnaya dan berafiliasi dengan Rombongan Teater Korolevskiy, konstelasi Cygnus Olor menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Odette.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Odette.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "Unscorched Blossom Branch",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113090.png"
+      },
+      {
+        "name": "Frostfairy Flower",
+        "category": "Produk Khas Snezhnaya",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101275.png"
+      },
+      {
+        "name": "Ethereal Crystalscale Stone",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112148.png"
+      }
+    ]
   },
   {
     "id": "ororon",
@@ -1287,7 +3103,29 @@
     "birthday": "14 Oktober",
     "summary": "Pemuda dari Penguasa Angin Malam yang hidup di alam liar bersama segala jenis makhluk lainnya.",
     "loreDescription": "Pemuda dari Penguasa Angin Malam yang hidup di alam liar bersama segala jenis makhluk lainnya. Ororon memegang kekuatan elemen ELECTRO dengan senjata Bow. Berasal dari Natlan dan berafiliasi dengan Mictlan, konstelasi Vampyrum Spectrum menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Olorun.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Olorun.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Mark of the Binding Blessing",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113064.png"
+      },
+      {
+        "name": "Glowing Hornshroom",
+        "category": "Produk Khas Natlan",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101252.png"
+      },
+      {
+        "name": "Tyrant's Fang",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112103.png"
+      }
+    ]
   },
   {
     "id": "prune",
@@ -1302,7 +3140,29 @@
     "birthday": "20 November",
     "summary": "\"Pemburu Penyihir\" cilik. Dia menempuh perjalanan jauh dari Nod-Krai hanya untuk menaklukkan penyihir yang, menurutnya, gemar menindas yang lemah dan melakukan segala macam kejahatan.",
     "loreDescription": "\"Pemburu Penyihir\" cilik. Dia menempuh perjalanan jauh dari Nod-Krai hanya untuk menaklukkan penyihir yang, menurutnya, gemar menindas yang lemah dan melakukan segala macam kejahatan. Prune memegang kekuatan elemen ANEMO dengan senjata Catalyst. Berasal dari Mondstadt dan berafiliasi dengan Mondstadt, konstelasi Turris Venefica menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Prune.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Prune.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vayuda Turquoise Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png"
+      },
+      {
+        "name": "Radiant Antler",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113079.png"
+      },
+      {
+        "name": "Winter Icelea",
+        "category": "Produk khas Nod-Krai",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101266.png"
+      },
+      {
+        "name": "Golden Raven Insignia",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112037.png"
+      }
+    ]
   },
   {
     "id": "qiqi",
@@ -1317,7 +3177,29 @@
     "birthday": "3 Maret",
     "summary": "Seorang murid di Bubu Pharmacy yang bertugas untuk memetik tanaman obat-obatan. Seorang zombie yang kulitnya teramat putih dan pucat, dia teramat pendiam, dan jarang menunjukkan ekspresi apa pun.",
     "loreDescription": "Seorang murid di Bubu Pharmacy yang bertugas untuk memetik tanaman obat-obatan. Seorang zombie yang kulitnya teramat putih dan pucat, dia teramat pendiam, dan jarang menunjukkan ekspresi apa pun. Qiqi memegang kekuatan elemen CRYO dengan senjata Sword. Berasal dari Liyue dan berafiliasi dengan Bubu Pharmacy, konstelasi Pristina Nola menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Qiqi.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Qiqi.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "Hoarfrost Core",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113010.png"
+      },
+      {
+        "name": "Violetgrass",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100034.png"
+      },
+      {
+        "name": "Forbidden Curse Scroll",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112010.png"
+      }
+    ]
   },
   {
     "id": "raiden-shogun",
@@ -1332,7 +3214,29 @@
     "birthday": "26 Juni",
     "summary": "Yang Mulia, Sang Narukami Ogosho Yang Mahakuasa. Dia menjanjikan para penduduk Inazuma keabadian yang tidak akan pernah berubah.",
     "loreDescription": "Yang Mulia, Sang Narukami Ogosho Yang Mahakuasa. Dia menjanjikan para penduduk Inazuma keabadian yang tidak akan pernah berubah. Raiden Shogun memegang kekuatan elemen ELECTRO dengan senjata Polearm. Berasal dari Inazuma dan berafiliasi dengan Inazuma City, konstelasi Imperatrix Umbrosa menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shougun.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shougun.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Storm Beads",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113029.png"
+      },
+      {
+        "name": "Amakumo Fruit",
+        "category": "Produk Khas Inazuma",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101208.png"
+      },
+      {
+        "name": "Famed Handguard",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112046.png"
+      }
+    ]
   },
   {
     "id": "razor",
@@ -1347,7 +3251,29 @@
     "birthday": "9 September",
     "summary": "Seorang anak laki-laki yang tinggal di daerah Mondstadt. Jauh dari peradaban manusia dan tinggal di kalangan antara serigala di Wolvendom. Firasatnya tajam, tubuhnya lincah bagai kilat.",
     "loreDescription": "Seorang anak laki-laki yang tinggal di daerah Mondstadt. Jauh dari peradaban manusia dan tinggal di kalangan antara serigala di Wolvendom. Firasatnya tajam, tubuhnya lincah bagai kilat. Razor memegang kekuatan elemen ELECTRO dengan senjata Claymore. Berasal dari Mondstadt dan berafiliasi dengan Wolvendom, konstelasi Lupus Minor menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Razor.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Razor.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Lightning Prism",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113002.png"
+      },
+      {
+        "name": "Wolfhook",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100021.png"
+      },
+      {
+        "name": "Ominous Mask",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112007.png"
+      }
+    ]
   },
   {
     "id": "rosaria",
@@ -1362,7 +3288,29 @@
     "birthday": "24 Januari",
     "summary": "Seorang suster yang selain dari pakaiannya, tidak terlihat seperti seorang suster sama sekali. Dikenal karena kata-katanya yang tajam dan dingin. Sering terlihat bekerja sendiri.",
     "loreDescription": "Seorang suster yang selain dari pakaiannya, tidak terlihat seperti seorang suster sama sekali. Dikenal karena kata-katanya yang tajam dan dingin. Sering terlihat bekerja sendiri. Rosaria memegang kekuatan elemen CRYO dengan senjata Polearm. Berasal dari Mondstadt dan berafiliasi dengan Church of Favonius, konstelasi Spinea Corona menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Rosaria.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Rosaria.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "Hoarfrost Core",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113010.png"
+      },
+      {
+        "name": "Valberry",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100022.png"
+      },
+      {
+        "name": "Lieutenant's Insignia",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112034.png"
+      }
+    ]
   },
   {
     "id": "sandrone",
@@ -1377,7 +3325,29 @@
     "birthday": "13 Januari",
     "summary": "Harbinger Fatui ke-7, \"Marionette\". Sosok yang menafsirkan segala fenomena melalui sudut pandang matematika, sekaligus seorang wanita elegan yang tak pernah absen dari pesta teh.",
     "loreDescription": "Harbinger Fatui ke-7, \"Marionette\". Sosok yang menafsirkan segala fenomena melalui sudut pandang matematika, sekaligus seorang wanita elegan yang tak pernah absen dari pesta teh. Sandrone memegang kekuatan elemen CRYO dengan senjata Claymore. Berasal dari Snezhnaya dan berafiliasi dengan Fatui, konstelasi Narcissorolegium menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_MarionetteNew.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_MarionetteNew.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "Plume of the Fallen Watcher",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113086.png"
+      },
+      {
+        "name": "Subdetection Unit",
+        "category": "Produk khas Fontaine",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101239.png"
+      },
+      {
+        "name": "Precision Drive Shaft",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112124.png"
+      }
+    ]
   },
   {
     "id": "sangonomiya-kokomi",
@@ -1392,7 +3362,29 @@
     "birthday": "22 Februari",
     "summary": "Sang Pemimpin Suci di Pulau Watatsumi. Segala urusan yang terjadi di pulau tersebut ada dalam genggaman nona muda ini.",
     "loreDescription": "Sang Pemimpin Suci di Pulau Watatsumi. Segala urusan yang terjadi di pulau tersebut ada dalam genggaman nona muda ini. Sangonomiya Kokomi memegang kekuatan elemen HYDRO dengan senjata Catalyst. Berasal dari Inazuma dan berafiliasi dengan Watatsumi Island, konstelasi Dracaena Somnolenta menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kokomi.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kokomi.png",
+    "ascensionMaterials": [
+      {
+        "name": "Varunada Lazurite Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104124.png"
+      },
+      {
+        "name": "Dew of Repudiation",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113028.png"
+      },
+      {
+        "name": "Sango Pearl",
+        "category": "Produk Khas Inazuma",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101207.png"
+      },
+      {
+        "name": "Specter Nucleus",
+        "category": "Material",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104104.png"
+      }
+    ]
   },
   {
     "id": "sayu",
@@ -1407,7 +3399,29 @@
     "birthday": "19 Oktober",
     "summary": "Ninja kecil anggota Shuumatsuban yang selalu terlihat kurang tidur.",
     "loreDescription": "Ninja kecil anggota Shuumatsuban yang selalu terlihat kurang tidur. Sayu memegang kekuatan elemen ANEMO dengan senjata Claymore. Berasal dari Inazuma dan berafiliasi dengan Shuumatsuban, konstelasi Nyctereutes Minor menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sayu.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sayu.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vayuda Turquoise Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png"
+      },
+      {
+        "name": "Marionette Core",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113022.png"
+      },
+      {
+        "name": "Crystal Marrow",
+        "category": "Produk Khas Inazuma",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101203.png"
+      },
+      {
+        "name": "Energy Nectar",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112040.png"
+      }
+    ]
   },
   {
     "id": "sethos",
@@ -1422,7 +3436,29 @@
     "birthday": "31 Mei",
     "summary": "Penerus Temple of Silence yang menjaga rahasia dan berasal dari padang pasir.",
     "loreDescription": "Penerus Temple of Silence yang menjaga rahasia dan berasal dari padang pasir. Sethos memegang kekuatan elemen ELECTRO dengan senjata Bow. Berasal dari Sumeru dan berafiliasi dengan Temple of Silence, konstelasi Basileos Delta menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sethos.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sethos.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Cloudseam Scale",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113058.png"
+      },
+      {
+        "name": "Trishiraite",
+        "category": "Produk Khas Sumeru",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101224.png"
+      },
+      {
+        "name": "Rich Red Brocade",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112067.png"
+      }
+    ]
   },
   {
     "id": "shenhe",
@@ -1437,7 +3473,29 @@
     "birthday": "10 Maret",
     "summary": "Seorang murid Adeptus dengan temperamen yang sedikit unik. Karena sudah lama hidup terisolasi di pegunungan Liyue, sifatnya juga menjadi acuh tak acuh dan menjaga jarak seperti para Adeptus.",
     "loreDescription": "Seorang murid Adeptus dengan temperamen yang sedikit unik. Karena sudah lama hidup terisolasi di pegunungan Liyue, sifatnya juga menjadi acuh tak acuh dan menjaga jarak seperti para Adeptus. Shenhe memegang kekuatan elemen CRYO dengan senjata Polearm. Berasal dari Liyue dan berafiliasi dengan Cloud Retainer's Abode, konstelasi Crista Doloris menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shenhe.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shenhe.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "Dragonheir's False Fin",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113031.png"
+      },
+      {
+        "name": "Qingxin",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100031.png"
+      },
+      {
+        "name": "Energy Nectar",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112040.png"
+      }
+    ]
   },
   {
     "id": "shikanoin-heizou",
@@ -1452,7 +3510,29 @@
     "birthday": "24 Juli",
     "summary": "Seorang detektif jenius dari Tenryou Commission. Mempunyai intuisi yang kuat dan pemikiran yang tajam.",
     "loreDescription": "Seorang detektif jenius dari Tenryou Commission. Mempunyai intuisi yang kuat dan pemikiran yang tajam. Shikanoin Heizou memegang kekuatan elemen ANEMO dengan senjata Catalyst. Berasal dari Inazuma dan berafiliasi dengan Tenryou Commission, konstelasi Cervus Minor menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Heizo.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Heizo.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vayuda Turquoise Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png"
+      },
+      {
+        "name": "Runic Fang",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113035.png"
+      },
+      {
+        "name": "Onikabuto",
+        "category": "Produk Khas Inazuma",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101201.png"
+      },
+      {
+        "name": "Golden Raven Insignia",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112037.png"
+      }
+    ]
   },
   {
     "id": "sigewinne",
@@ -1467,7 +3547,29 @@
     "birthday": "30 Maret",
     "summary": "Seorang Melusine sekaligus suster kepala di Benteng Meropide. Dia memperlakukan setiap tahanan di penjara bawah air dengan adil.",
     "loreDescription": "Seorang Melusine sekaligus suster kepala di Benteng Meropide. Dia memperlakukan setiap tahanan di penjara bawah air dengan adil. Sigewinne memegang kekuatan elemen HYDRO dengan senjata Bow. Berasal dari Fontaine dan berafiliasi dengan Fortress of Meropide, konstelasi Nereides menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sigewinne.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sigewinne.png",
+    "ascensionMaterials": [
+      {
+        "name": "Varunada Lazurite Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104124.png"
+      },
+      {
+        "name": "Water That Failed To Transcend",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113057.png"
+      },
+      {
+        "name": "Romaritime Flower",
+        "category": "Produk khas Fontaine",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101233.png"
+      },
+      {
+        "name": "Xenochromatic Crystal",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112082.png"
+      }
+    ]
   },
   {
     "id": "skirk",
@@ -1482,7 +3584,29 @@
     "birthday": "5 November",
     "summary": "Seorang pengunjung yang pernah muncul di celah Abyss dan Lautan Primordial. Petarung yang selalu menyendiri ini adalah guru Tartaglia dalam ilmu bela diri.",
     "loreDescription": "Seorang pengunjung yang pernah muncul di celah Abyss dan Lautan Primordial. Petarung yang selalu menyendiri ini adalah guru Tartaglia dalam ilmu bela diri. Skirk memegang kekuatan elemen CRYO dengan senjata Sword. Berasal dari Teyvat dan berafiliasi dengan Cosmic Calamity, konstelasi Crystallina menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_SkirkNew.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_SkirkNew.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "Ensnaring Gaze",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113067.png"
+      },
+      {
+        "name": "Skysplit Gembloom",
+        "category": "Produk Khas Natlan",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101254.png"
+      },
+      {
+        "name": "Artificed Dynamic Gear",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112085.png"
+      }
+    ]
   },
   {
     "id": "sucrose",
@@ -1497,7 +3621,29 @@
     "birthday": "26 November",
     "summary": "Seorang alkemis dipenuhi dengan rasa ingin tahu tentang semua hal. Dia meneliti bio-alkimia.",
     "loreDescription": "Seorang alkemis dipenuhi dengan rasa ingin tahu tentang semua hal. Dia meneliti bio-alkimia. Sucrose memegang kekuatan elemen ANEMO dengan senjata Catalyst. Berasal dari Mondstadt dan berafiliasi dengan Knights of Favonius, konstelasi Ampulla menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sucrose.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sucrose.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vayuda Turquoise Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png"
+      },
+      {
+        "name": "Hurricane Seed",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113001.png"
+      },
+      {
+        "name": "Windwheel Aster",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100024.png"
+      },
+      {
+        "name": "Energy Nectar",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112040.png"
+      }
+    ]
   },
   {
     "id": "tartaglia",
@@ -1512,7 +3658,29 @@
     "birthday": "20 Juli",
     "summary": "Fatui Harbinger ke-11, juga dikenal dengan nama \"Childe\". Ketenaran namanya saja dapat menghantar ketakutan di medan perang.",
     "loreDescription": "Fatui Harbinger ke-11, juga dikenal dengan nama \"Childe\". Ketenaran namanya saja dapat menghantar ketakutan di medan perang. Tartaglia memegang kekuatan elemen HYDRO dengan senjata Bow. Berasal dari Snezhnaya dan berafiliasi dengan Fatui, konstelasi Monoceros Caeli menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tartaglia.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tartaglia.png",
+    "ascensionMaterials": [
+      {
+        "name": "Varunada Lazurite Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104124.png"
+      },
+      {
+        "name": "Cleansing Heart",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113012.png"
+      },
+      {
+        "name": "Starconch",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100033.png"
+      },
+      {
+        "name": "Lieutenant's Insignia",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112034.png"
+      }
+    ]
   },
   {
     "id": "thoma",
@@ -1527,7 +3695,29 @@
     "birthday": "9 Januari",
     "summary": "Pengurus rumah tangga Klan Kamisato. Seorang \"kepala\" yang terkenal di Inazuma.",
     "loreDescription": "Pengurus rumah tangga Klan Kamisato. Seorang \"kepala\" yang terkenal di Inazuma. Thoma memegang kekuatan elemen PYRO dengan senjata Polearm. Berasal dari Inazuma dan berafiliasi dengan Yashiro Commission, konstelasi Rubeum Scutum menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tohma.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tohma.png",
+    "ascensionMaterials": [
+      {
+        "name": "Agnidus Agate Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104114.png"
+      },
+      {
+        "name": "Smoldering Pearl",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113024.png"
+      },
+      {
+        "name": "Fluorescent Fungus",
+        "category": "Produk Khas Inazuma",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101209.png"
+      },
+      {
+        "name": "Golden Raven Insignia",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112037.png"
+      }
+    ]
   },
   {
     "id": "tighnari",
@@ -1542,7 +3732,29 @@
     "birthday": "29 Desember",
     "summary": "Peneliti muda yang berpengalaman di bidang botani yang saat ini menjabat sebagai Pelindung Hutan di Hutan Avidya. Seorang yang lurus dengan hati penuh kebajikan — dan juga seorang yang andal dalam membimbing bahkan murid yang paling bodoh sekalipun.",
     "loreDescription": "Peneliti muda yang berpengalaman di bidang botani yang saat ini menjabat sebagai Pelindung Hutan di Hutan Avidya. Seorang yang lurus dengan hati penuh kebajikan — dan juga seorang yang andal dalam membimbing bahkan murid yang paling bodoh sekalipun. Tighnari memegang kekuatan elemen DENDRO dengan senjata Bow. Berasal dari Sumeru dan berafiliasi dengan Gandharva Ville, konstelasi Vulpes Zerda menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tighnari.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tighnari.png",
+    "ascensionMaterials": [
+      {
+        "name": "Nagadus Emerald Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104134.png"
+      },
+      {
+        "name": "Majestic Hooked Beak",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113036.png"
+      },
+      {
+        "name": "Nilotpala Lotus",
+        "category": "Produk Khas Sumeru",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101215.png"
+      },
+      {
+        "name": "Crystalline Cyst Dust",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112061.png"
+      }
+    ]
   },
   {
     "id": "valeriy",
@@ -1557,7 +3769,29 @@
     "birthday": "24 Maret",
     "summary": "Ketua Batalyon Penugasan Khusus. Seorang prajurit yang mahir melindungi orang penting dan memastikan rencana berjalan lancar.",
     "loreDescription": "Ketua Batalyon Penugasan Khusus. Seorang prajurit yang mahir melindungi orang penting dan memastikan rencana berjalan lancar. Valeriy memegang kekuatan elemen ELECTRO dengan senjata Sword. Berasal dari Snezhnaya dan berafiliasi dengan Resimen Grenadier Pengawal Pertama Fatui, konstelasi Ursus Magnus menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_valeriy.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_valeriy.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Severed Tail of the Sky-Roamer",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113091.png"
+      },
+      {
+        "name": "Fairy Wormwood",
+        "category": "Material",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104104.png"
+      },
+      {
+        "name": "Ethereal Crystalscale Stone",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112148.png"
+      }
+    ]
   },
   {
     "id": "varesa",
@@ -1572,7 +3806,29 @@
     "birthday": "15 November",
     "summary": "Seorang pemilik kebun yang santai dan pejuang dari Berlimpah Jaya. Calon pahlawan yang mendambakan keadilan ... dan banyak makanan!",
     "loreDescription": "Seorang pemilik kebun yang santai dan pejuang dari Berlimpah Jaya. Calon pahlawan yang mendambakan keadilan ... dan banyak makanan! Varesa memegang kekuatan elemen ELECTRO dengan senjata Catalyst. Berasal dari Natlan dan berafiliasi dengan Teteocan, konstelasi Mascara Luctatori menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Varesa.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Varesa.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Sparkless Statue Core",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113072.png"
+      },
+      {
+        "name": "Skysplit Gembloom",
+        "category": "Produk Khas Natlan",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101254.png"
+      },
+      {
+        "name": "Tyrant's Fang",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112103.png"
+      }
+    ]
   },
   {
     "id": "varka",
@@ -1587,7 +3843,29 @@
     "birthday": "17 Februari",
     "summary": "Grandmaster Knights of Favonius, Sang Knight of Boreas pelindung Mondstadt.",
     "loreDescription": "Grandmaster Knights of Favonius, Sang Knight of Boreas pelindung Mondstadt. Varka memegang kekuatan elemen ANEMO dengan senjata Claymore. Berasal dari Mondstadt dan berafiliasi dengan Knights of Favonius, konstelasi Lupus Majoris menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Varka.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Varka.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vayuda Turquoise Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png"
+      },
+      {
+        "name": "Prismatic Severed Tail",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113085.png"
+      },
+      {
+        "name": "Wolfhook",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100021.png"
+      },
+      {
+        "name": "Precision Drive Shaft",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112124.png"
+      }
+    ]
   },
   {
     "id": "venti",
@@ -1602,7 +3880,29 @@
     "birthday": "16 Juni",
     "summary": "Salah satu dari banyaknya penyair di Mondstadt yang bisa dengan bebasnya ke sana kemari di antara lorong-lorong dan gang-gang Mondstadt.",
     "loreDescription": "Salah satu dari banyaknya penyair di Mondstadt yang bisa dengan bebasnya ke sana kemari di antara lorong-lorong dan gang-gang Mondstadt. Venti memegang kekuatan elemen ANEMO dengan senjata Bow. Berasal dari Mondstadt dan berafiliasi dengan Mondstadt, konstelasi Carmen Dei menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Venti.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Venti.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vayuda Turquoise Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png"
+      },
+      {
+        "name": "Hurricane Seed",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113001.png"
+      },
+      {
+        "name": "Cecilia",
+        "category": "Produk khas Mondstadt",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100023.png"
+      },
+      {
+        "name": "Slime Concentrate",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112004.png"
+      }
+    ]
   },
   {
     "id": "vesna",
@@ -1617,7 +3917,29 @@
     "birthday": "4 Februari",
     "summary": "Komandan tertinggi Druzhna, sang mata pedang Tsaritsa.",
     "loreDescription": "Komandan tertinggi Druzhna, sang mata pedang Tsaritsa. Vesna memegang kekuatan elemen ANEMO dengan senjata Sword. Berasal dari Snezhnaya dan berafiliasi dengan Druzhna, konstelasi Amentum Vernum menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Vesna.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Vesna.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vayuda Turquoise Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png"
+      },
+      {
+        "name": "Vagabond's Cracked Armor",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113092.png"
+      },
+      {
+        "name": "Golden Fern",
+        "category": "Produk Khas Snezhnaya",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101277.png"
+      },
+      {
+        "name": "Ethereal Crystalscale Stone",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112148.png"
+      }
+    ]
   },
   {
     "id": "vodyanitsa",
@@ -1632,7 +3954,29 @@
     "birthday": "29 Maret",
     "summary": "Prima Donna Rombongan Teater Korolevskiy, sang Imp Air yang terpisahkan dari sesamanya.",
     "loreDescription": "Prima Donna Rombongan Teater Korolevskiy, sang Imp Air yang terpisahkan dari sesamanya. Vodyanitsa memegang kekuatan elemen HYDRO dengan senjata Catalyst. Berasal dari Snezhnaya dan berafiliasi dengan Rombongan Teater Korolevskiy, konstelasi Piscicula Aurea menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Vodyanitsa.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Vodyanitsa.png",
+    "ascensionMaterials": [
+      {
+        "name": "Varunada Lazurite Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104124.png"
+      },
+      {
+        "name": "Unscorched Blossom Branch",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113090.png"
+      },
+      {
+        "name": "Frostfairy Flower",
+        "category": "Produk Khas Snezhnaya",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101275.png"
+      },
+      {
+        "name": "Prime Chimeric Nexus",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112151.png"
+      }
+    ]
   },
   {
     "id": "wanderer",
@@ -1647,7 +3991,29 @@
     "birthday": "3 Januari",
     "summary": "Seorang pengelana dengan identitas misterius. Berpakaian seperti \"shugenja\", tapi tutur kata dan perbuatannya malah tidak seperti \"shugenja\".",
     "loreDescription": "Seorang pengelana dengan identitas misterius. Berpakaian seperti \"shugenja\", tapi tutur kata dan perbuatannya malah tidak seperti \"shugenja\". Wanderer memegang kekuatan elemen ANEMO dengan senjata Catalyst. Berasal dari Sumeru dan berafiliasi dengan —, konstelasi Peregrinus menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Wanderer.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Wanderer.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vayuda Turquoise Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png"
+      },
+      {
+        "name": "Perpetual Caliber",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113038.png"
+      },
+      {
+        "name": "Rukkhashava Mushroom",
+        "category": "Produk Khas Sumeru",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101213.png"
+      },
+      {
+        "name": "Famed Handguard",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112046.png"
+      }
+    ]
   },
   {
     "id": "wriothesley",
@@ -1662,7 +4028,29 @@
     "birthday": "23 November",
     "summary": "Pemimpin Fortress of Meropide yang bergelar Duke. Penguasa di perairan keruh.",
     "loreDescription": "Pemimpin Fortress of Meropide yang bergelar Duke. Penguasa di perairan keruh. Wriothesley memegang kekuatan elemen CRYO dengan senjata Catalyst. Berasal dari Fontaine dan berafiliasi dengan Fortress of Meropide, konstelasi Cerberus menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Wriothesley.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Wriothesley.png",
+    "ascensionMaterials": [
+      {
+        "name": "Shivada Jade Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png"
+      },
+      {
+        "name": "\"Tourbillon Device\"",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113052.png"
+      },
+      {
+        "name": "Subdetection Unit",
+        "category": "Produk khas Fontaine",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101239.png"
+      },
+      {
+        "name": "Artificed Dynamic Gear",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112085.png"
+      }
+    ]
   },
   {
     "id": "xiangling",
@@ -1677,7 +4065,29 @@
     "birthday": "2 November",
     "summary": "Seorang koki ternama dari Liyue. Memiliki cinta yang mendalam akan seni masak-memasak, sangat pandai memasak masakan andalannya dengan rasa yang pedas dan gurih.",
     "loreDescription": "Seorang koki ternama dari Liyue. Memiliki cinta yang mendalam akan seni masak-memasak, sangat pandai memasak masakan andalannya dengan rasa yang pedas dan gurih. Xiangling memegang kekuatan elemen PYRO dengan senjata Polearm. Berasal dari Liyue dan berafiliasi dengan Wanmin Restaurant, konstelasi Ladle menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xiangling.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xiangling.png",
+    "ascensionMaterials": [
+      {
+        "name": "Agnidus Agate Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104114.png"
+      },
+      {
+        "name": "Everflame Seed",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113011.png"
+      },
+      {
+        "name": "Jueyun Chili",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100027.png"
+      },
+      {
+        "name": "Slime Concentrate",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112004.png"
+      }
+    ]
   },
   {
     "id": "xianyun",
@@ -1692,7 +4102,29 @@
     "birthday": "11 April",
     "summary": "Salah satu Adeptus yang agung dan mulia dari Jueyun, \"Cloud Retainer\". Ahli segala jenis mekanika, yang hatinya kini berpaling kepada dunia fana. \"Xianyun\" adalah nama yang digunakannya setelah turun gunung.",
     "loreDescription": "Salah satu Adeptus yang agung dan mulia dari Jueyun, \"Cloud Retainer\". Ahli segala jenis mekanika, yang hatinya kini berpaling kepada dunia fana. \"Xianyun\" adalah nama yang digunakannya setelah turun gunung. Xianyun memegang kekuatan elemen ANEMO dengan senjata Catalyst. Berasal dari Liyue dan berafiliasi dengan Mt. Aocang, konstelasi Grus Serena menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Liuyun.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Liuyun.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vayuda Turquoise Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png"
+      },
+      {
+        "name": "Cloudseam Scale",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113058.png"
+      },
+      {
+        "name": "Clearwater Jade",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101241.png"
+      },
+      {
+        "name": "Forbidden Curse Scroll",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112010.png"
+      }
+    ]
   },
   {
     "id": "xiao",
@@ -1707,7 +4139,29 @@
     "birthday": "17 April",
     "summary": "Yaksha, sesosok Adeptus yang melindungi Liyue. Juga memiliki julukan \"Conqueror of Demons\" atau \"Vigilant Yaksha\".",
     "loreDescription": "Yaksha, sesosok Adeptus yang melindungi Liyue. Juga memiliki julukan \"Conqueror of Demons\" atau \"Vigilant Yaksha\". Xiao memegang kekuatan elemen ANEMO dengan senjata Polearm. Berasal dari Liyue dan berafiliasi dengan Liyue Adeptus, konstelasi Alatus Nemeseos menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xiao.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xiao.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vayuda Turquoise Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png"
+      },
+      {
+        "name": "Juvenile Jade",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113016.png"
+      },
+      {
+        "name": "Qingxin",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100031.png"
+      },
+      {
+        "name": "Slime Concentrate",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112004.png"
+      }
+    ]
   },
   {
     "id": "xilonen",
@@ -1722,7 +4176,29 @@
     "birthday": "13 Maret",
     "summary": "Seorang Pengukir Marga Nanatzcayan yang sangat terampil dalam mencari keseimbangan antara beban kerja yang berat dan hidup dengan nyaman.",
     "loreDescription": "Seorang Pengukir Marga Nanatzcayan yang sangat terampil dalam mencari keseimbangan antara beban kerja yang berat dan hidup dengan nyaman. Xilonen memegang kekuatan elemen GEO dengan senjata Sword. Berasal dari Natlan dan berafiliasi dengan Nanatzcayan, konstelasi Panthera Ocelota menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xilonen.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xilonen.png",
+    "ascensionMaterials": [
+      {
+        "name": "Prithiva Topaz Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104174.png"
+      },
+      {
+        "name": "Gold-Inscribed Secret Source Core",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113066.png"
+      },
+      {
+        "name": "Brilliant Chrysanthemum",
+        "category": "Produk Khas Natlan",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101248.png"
+      },
+      {
+        "name": "Saurian-Crowned Warrior's Golden Whistle",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112106.png"
+      }
+    ]
   },
   {
     "id": "xingqiu",
@@ -1737,7 +4213,29 @@
     "birthday": "9 Oktober",
     "summary": "Seorang pria muda yang membawa sebilah pedang panjang, sering terlihat di kios buku. Memiliki hati mulia yang menjunjung tinggi keadilan dan kebenaran.",
     "loreDescription": "Seorang pria muda yang membawa sebilah pedang panjang, sering terlihat di kios buku. Memiliki hati mulia yang menjunjung tinggi keadilan dan kebenaran. Xingqiu memegang kekuatan elemen HYDRO dengan senjata Sword. Berasal dari Liyue dan berafiliasi dengan Feiyun Commerce Guild, konstelasi Fabulae Textile menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xingqiu.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xingqiu.png",
+    "ascensionMaterials": [
+      {
+        "name": "Varunada Lazurite Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104124.png"
+      },
+      {
+        "name": "Cleansing Heart",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113012.png"
+      },
+      {
+        "name": "Silk Flower",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100029.png"
+      },
+      {
+        "name": "Ominous Mask",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112007.png"
+      }
+    ]
   },
   {
     "id": "xinyan",
@@ -1752,7 +4250,29 @@
     "birthday": "16 Oktober",
     "summary": "Musisi rock 'n' roll satu-satunya di Liyue, kecintaannya yang unik terhadap musik dapat memutarbalikkan pemahaman-pemahaman masyarakat yang kaku.",
     "loreDescription": "Musisi rock 'n' roll satu-satunya di Liyue, kecintaannya yang unik terhadap musik dapat memutarbalikkan pemahaman-pemahaman masyarakat yang kaku. Xinyan memegang kekuatan elemen PYRO dengan senjata Claymore. Berasal dari Liyue dan berafiliasi dengan \"Benang Merah\", konstelasi Fila Ignium menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xinyan.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xinyan.png",
+    "ascensionMaterials": [
+      {
+        "name": "Agnidus Agate Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104114.png"
+      },
+      {
+        "name": "Everflame Seed",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113011.png"
+      },
+      {
+        "name": "Violetgrass",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100034.png"
+      },
+      {
+        "name": "Golden Raven Insignia",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112037.png"
+      }
+    ]
   },
   {
     "id": "yae-miko",
@@ -1767,7 +4287,29 @@
     "birthday": "27 Juni",
     "summary": "Lady Guuji dari Kuil Agung Narukami ini juga menjabat sebagai pemimpin redaksi Yae Publishing House. Kecerdasan dan kelicikan yang tidak dapat dibayangkan tersembunyi di balik penampilannya yang cantik.",
     "loreDescription": "Lady Guuji dari Kuil Agung Narukami ini juga menjabat sebagai pemimpin redaksi Yae Publishing House. Kecerdasan dan kelicikan yang tidak dapat dibayangkan tersembunyi di balik penampilannya yang cantik. Yae Miko memegang kekuatan elemen ELECTRO dengan senjata Catalyst. Berasal dari Inazuma dan berafiliasi dengan Grand Narukami Shrine, konstelasi Divina Vulpes menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yae.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yae.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vajrada Amethyst Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png"
+      },
+      {
+        "name": "Dragonheir's False Fin",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113031.png"
+      },
+      {
+        "name": "Sea Ganoderma",
+        "category": "Produk Khas Inazuma",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101206.png"
+      },
+      {
+        "name": "Famed Handguard",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112046.png"
+      }
+    ]
   },
   {
     "id": "yanfei",
@@ -1782,7 +4324,29 @@
     "birthday": "28 Juli",
     "summary": "Seorang konsultan hukum yang terkenal di Liyue, di tubuh gadis muda ini juga mengalir darah Adeptus.",
     "loreDescription": "Seorang konsultan hukum yang terkenal di Liyue, di tubuh gadis muda ini juga mengalir darah Adeptus. Yanfei memegang kekuatan elemen PYRO dengan senjata Catalyst. Berasal dari Liyue dan berafiliasi dengan Yanfei Legal Consultancy, konstelasi Bestia Iustitia menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Feiyan.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Feiyan.png",
+    "ascensionMaterials": [
+      {
+        "name": "Agnidus Agate Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104114.png"
+      },
+      {
+        "name": "Juvenile Jade",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113016.png"
+      },
+      {
+        "name": "Noctilucous Jade",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100028.png"
+      },
+      {
+        "name": "Golden Raven Insignia",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112037.png"
+      }
+    ]
   },
   {
     "id": "yaoyao",
@@ -1797,7 +4361,29 @@
     "birthday": "6 Maret",
     "summary": "Murid Streetward Rambler yang paling muda. Usianya masih kecil tapi sudah seperti orang dewasa, pribadinya lemah lembut dan penuh perhatian.",
     "loreDescription": "Murid Streetward Rambler yang paling muda. Usianya masih kecil tapi sudah seperti orang dewasa, pribadinya lemah lembut dan penuh perhatian. Yaoyao memegang kekuatan elemen DENDRO dengan senjata Polearm. Berasal dari Liyue dan berafiliasi dengan Streetward Rambler's Abode, konstelasi Osmanthus menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yaoyao.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yaoyao.png",
+    "ascensionMaterials": [
+      {
+        "name": "Nagadus Emerald Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104134.png"
+      },
+      {
+        "name": "Quelled Creeper",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113040.png"
+      },
+      {
+        "name": "Jueyun Chili",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100027.png"
+      },
+      {
+        "name": "Slime Concentrate",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112004.png"
+      }
+    ]
   },
   {
     "id": "yelan",
@@ -1812,7 +4398,29 @@
     "birthday": "20 April",
     "summary": "Orang misterius yang mengaku bekerja di Bagian Urusan Sipil, tetapi \"tidak terdaftar\" di data Bagian Urusan Sipil.",
     "loreDescription": "Orang misterius yang mengaku bekerja di Bagian Urusan Sipil, tetapi \"tidak terdaftar\" di data Bagian Urusan Sipil. Yelan memegang kekuatan elemen HYDRO dengan senjata Bow. Berasal dari Liyue dan berafiliasi dengan Yanshang Teahouse, konstelasi Umbrabilis Orchis menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yelan.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yelan.png",
+    "ascensionMaterials": [
+      {
+        "name": "Varunada Lazurite Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104124.png"
+      },
+      {
+        "name": "Runic Fang",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113035.png"
+      },
+      {
+        "name": "Starconch",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100033.png"
+      },
+      {
+        "name": "Lieutenant's Insignia",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112034.png"
+      }
+    ]
   },
   {
     "id": "yoimiya",
@@ -1827,7 +4435,29 @@
     "birthday": "21 Juni",
     "summary": "Pemilik Naganohara Fireworks. Juga dikenal sebagai \"Ratu Festival Musim Panas\", dia mahir membuat kembang api yang melambangkan harapan dan impian semua orang.",
     "loreDescription": "Pemilik Naganohara Fireworks. Juga dikenal sebagai \"Ratu Festival Musim Panas\", dia mahir membuat kembang api yang melambangkan harapan dan impian semua orang. Yoimiya memegang kekuatan elemen PYRO dengan senjata Bow. Berasal dari Inazuma dan berafiliasi dengan Naganohara Fireworks, konstelasi Carassius Auratus menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yoimiya.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yoimiya.png",
+    "ascensionMaterials": [
+      {
+        "name": "Agnidus Agate Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104114.png"
+      },
+      {
+        "name": "Smoldering Pearl",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113024.png"
+      },
+      {
+        "name": "Naku Weed",
+        "category": "Produk Khas Inazuma",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101205.png"
+      },
+      {
+        "name": "Forbidden Curse Scroll",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112010.png"
+      }
+    ]
   },
   {
     "id": "yumemizuki-mizuki",
@@ -1842,7 +4472,29 @@
     "birthday": "16 Maret",
     "summary": "Pemegang saham Aisa Bathhouse, psikolog klinis dari klan yumekui-baku yang berdedikasi untuk mengusir mimpi buruk dan membawa ketenangan batin bagi semua orang.",
     "loreDescription": "Pemegang saham Aisa Bathhouse, psikolog klinis dari klan yumekui-baku yang berdedikasi untuk mengusir mimpi buruk dan membawa ketenangan batin bagi semua orang. Yumemizuki Mizuki memegang kekuatan elemen ANEMO dengan senjata Catalyst. Berasal dari Inazuma dan berafiliasi dengan Inazuma, konstelasi Tapirus Somniator menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mizuki.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mizuki.png",
+    "ascensionMaterials": [
+      {
+        "name": "Vayuda Turquoise Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png"
+      },
+      {
+        "name": "Talisman of the Enigmatic Land",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113071.png"
+      },
+      {
+        "name": "Sea Ganoderma",
+        "category": "Produk Khas Inazuma",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101206.png"
+      },
+      {
+        "name": "Famed Handguard",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112046.png"
+      }
+    ]
   },
   {
     "id": "yun-jin",
@@ -1857,7 +4509,29 @@
     "birthday": "21 Mei",
     "summary": "Seorang penyanyi opera Liyue yang mahir bernyanyi dan pintar menulis sandiwara. Gayanya lain dari yang lain — elegan dan lembut, persis seperti karakternya.",
     "loreDescription": "Seorang penyanyi opera Liyue yang mahir bernyanyi dan pintar menulis sandiwara. Gayanya lain dari yang lain — elegan dan lembut, persis seperti karakternya. Yun Jin memegang kekuatan elemen GEO dengan senjata Polearm. Berasal dari Liyue dan berafiliasi dengan Yun-Han Opera Troupe, konstelasi Opera Grandis menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yunjin.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yunjin.png",
+    "ascensionMaterials": [
+      {
+        "name": "Prithiva Topaz Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104174.png"
+      },
+      {
+        "name": "Riftborn Regalia",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113030.png"
+      },
+      {
+        "name": "Glaze Lily",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100030.png"
+      },
+      {
+        "name": "Ominous Mask",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112007.png"
+      }
+    ]
   },
   {
     "id": "zhongli",
@@ -1872,7 +4546,29 @@
     "birthday": "31 Desember",
     "summary": "Seorang konsultan misterius yang terikat kontrak dengan Wangsheng Funeral Parlor. Dia memiliki pengetahuan yang mendalam tentang segala sesuatu.",
     "loreDescription": "Seorang konsultan misterius yang terikat kontrak dengan Wangsheng Funeral Parlor. Dia memiliki pengetahuan yang mendalam tentang segala sesuatu. Zhongli memegang kekuatan elemen GEO dengan senjata Polearm. Berasal dari Liyue dan berafiliasi dengan Liyue Harbor, konstelasi Lapis Dei menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Zhongli.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Zhongli.png",
+    "ascensionMaterials": [
+      {
+        "name": "Prithiva Topaz Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104174.png"
+      },
+      {
+        "name": "Basalt Pillar",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113009.png"
+      },
+      {
+        "name": "Cor Lapis",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100058.png"
+      },
+      {
+        "name": "Slime Concentrate",
+        "category": "Material Penguatan Senjata dan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112004.png"
+      }
+    ]
   },
   {
     "id": "zibai",
@@ -1887,6 +4583,28 @@
     "birthday": "15 Mei",
     "summary": "Adeptus kuda putih dalam legenda Liyue yang dikenal dengan nama Zibai, sosok paling misterius di dalam mitologi Liyue.",
     "loreDescription": "Adeptus kuda putih dalam legenda Liyue yang dikenal dengan nama Zibai, sosok paling misterius di dalam mitologi Liyue. Zibai memegang kekuatan elemen GEO dengan senjata Sword. Berasal dari Teyvat dan berafiliasi dengan Liyue Harbor, konstelasi Equa Alba menaungi takdir perjalanannya di seluruh penjuru benua Teyvat.",
-    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Zibai.png"
+    "iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Zibai.png",
+    "ascensionMaterials": [
+      {
+        "name": "Prithiva Topaz Gemstone",
+        "category": "Material Ascension Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104174.png"
+      },
+      {
+        "name": "Remnant of the Dreadwing",
+        "category": "Material Penguatan Karakter",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113084.png"
+      },
+      {
+        "name": "Glaze Lily",
+        "category": "Produk khas Liyue",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100030.png"
+      },
+      {
+        "name": "Frost-Etched Warrant",
+        "category": "Material Penguatan Karakter dan Senjata",
+        "iconUrl": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112127.png"
+      }
+    ]
   }
 ]

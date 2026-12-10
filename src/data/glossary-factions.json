@@ -1,0 +1,193 @@
+{
+  "factions": [
+    {
+      "id": "fatui-harbingers",
+      "name": "Eleven Fatui Harbingers",
+      "subtitle": "Sebelas Eksekutif Sang Tsaritsa",
+      "region": "Snezhnaya",
+      "alignment": "Antagonis / Pemberontak Celestia",
+      "accent": "cyan",
+      "summary": "Para panglima diplomatik dan militer tertinggi di bawah naungan Archon Cryo, Tsaritsa. Misi utama mereka adalah mengumpulkan seluruh tujuh Gnosis demi menantang tatanan langit Celestia.",
+      "members": [
+        { "rank": "Direktur", "name": "Pierro (The Jester)", "note": "Penyihir kerajaan Khaenri'ah yang selamat; pendiri Fatui." },
+        { "rank": "No. 1", "name": "Il Capitano (The Captain)", "note": "Ksatria terhormat dari Khaenri'ah; pejuang terkuat Fatui yang terlibat di Natlan." },
+        { "rank": "No. 2", "name": "Il Dottore (The Doctor)", "note": "Ilmuwan kejam mantan Akademiya; menciptakan segmen klon dirinya dan mengetahui rahasia Langit Palsu." },
+        { "rank": "No. 3", "name": "Columbina (Damselette)", "note": "Sosok misterius bak malaikat dengan kekuatan yang bahkan diwaspadai sesama Harbinger." },
+        { "rank": "No. 4", "name": "Arlecchino (The Knave)", "note": "Pemimpin House of the Hearth di Fontaine; pemilik garis darah Crimson Moon." },
+        { "rank": "No. 5", "name": "Pulcinella (The Rooster)", "note": "Wali Kota Snezhnaya yang mengatur politik dalam negeri Fatui." },
+        { "rank": "No. 6", "name": "Kosong (Eks: Scaramouche)", "note": "Boneka ciptaan Raiden Ei; menghapus sejarah dirinya di Irminsul dan kini dikenal sebagai Wanderer." },
+        { "rank": "No. 7", "name": "Sandrone (Marionette)", "note": "Ahli rekayasa boneka mekanis dan riset automaton." },
+        { "rank": "No. 8", "name": "Almarhum: La Signora", "note": "Crimson Witch of Flames (Rosalyne); gugur dalam duel Tenshukaku melawan Raiden Shogun." },
+        { "rank": "No. 9", "name": "Pantalone (Regrator)", "note": "Bankir terkaya yang mengendalikan Northland Bank dan ambisi ekonomi menyaingi Mora." },
+        { "rank": "No. 10", "name": "Belum Terungkap", "note": "Identitas kursi kesepuluh masih menjadi misteri besar komunitas." },
+        { "rank": "No. 11", "name": "Tartaglia (Childe)", "note": "Prajurit termuda Fatui; murid Skirk dan penguasa teknik Foul Legacy dari Abyss." }
+      ]
+    },
+    {
+      "id": "the-seven",
+      "name": "The Seven Archons",
+      "subtitle": "Tujuh Penguasa Elemen Teyvat",
+      "region": "Seluruh Teyvat",
+      "alignment": "Pelindung Bangsa Manusia",
+      "accent": "gold",
+      "summary": "Tujuh dewa pemenang Perang Archon (serta penerus mereka) yang memerintah tujuh negara utama di bawah tatanan Celestia dengan cita-cita filosofis masing-masing.",
+      "members": [
+        { "rank": "Anemo", "name": "Barbatos (Venti)", "note": "Dewa Kebebasan Mondstadt; satu dari dua Archon asli yang tersisa." },
+        { "rank": "Geo", "name": "Morax (Zhongli)", "note": "Dewa Kontrak Liyue; telah pensiun sebagai manusia fana dan menyerahkan pemerintahan ke Qixing." },
+        { "rank": "Electro", "name": "Beelzebul (Raiden Ei)", "note": "Dewa Keabadian Inazuma; penerus saudara kembarnya, Raiden Makoto." },
+        { "rank": "Dendro", "name": "Buer (Nahida)", "note": "Dewa Kebijaksanaan Sumeru; cabang termurni pohon Irminsul, penerus Rukkhadevata." },
+        { "rank": "Hydro", "name": "Eks: Focalors (Tahta Hancur)", "note": "Tahta ilahi Hydro dihancurkan Focalors; Otoritas Hydro kini kembali ke Sovereign Naga Neuvillette." },
+        { "rank": "Pyro", "name": "Haborym (Mavuika)", "note": "Archon Pyro Natlan; pemimpin manusia fana yang mewarisi Api Suci." },
+        { "rank": "Cryo", "name": "Tsaritsa", "note": "Penguasa Snezhnaya; menghimpun Fatui untuk memberontak melawan Heavenly Principles." }
+      ]
+    },
+    {
+      "id": "hexenzirkel",
+      "name": "Hexenzirkel (Lingkaran Penyihir)",
+      "subtitle": "Persekutuan Delapan Penyihir Legendaris",
+      "region": "Mondstadt / Lintas Dunia",
+      "alignment": "Netral / Peneliti Irminsul",
+      "accent": "purple",
+      "summary": "Organisasi rahasia para penyihir wanita berkekuatan melampaui batas fana yang melakukan eksplorasi pohon Irminsul, alkimia tingkat dewa, dan pengawasan batas dunia Teyvat.",
+      "members": [
+        { "rank": "Kode A", "name": "Alice", "note": "Ibu Klee, penulis Teyvat Travel Guide, dan penjaga perbatasan dunia Teyvat." },
+        { "rank": "Kode B", "name": "Barbeloth", "note": "Guru astrologi Mona yang menguasai Hydromancy dan pembacaan takdir." },
+        { "rank": "Kode R", "name": "Rhinedottir ('Gold')", "note": "Alkemis agung Khaenri'ah, pencipta Albedo, Durin, dan Elynas; juga anggota Five Sinners." },
+        { "rank": "Kode N", "name": "Nicole Reeyn", "note": "Suara misterius yang membimbing Traveler setiap kali sejarah Irminsul diubah." },
+        { "rank": "Kode M", "name": "Andersdotter", "note": "Penulis fana legendaris pencipta dongeng 'The Boar Princess' & Simulanka." },
+        { "rank": "Kode J", "name": "I. Ivanovna N.", "note": "Wali kota terdahulu yang menikah dengan manusia fana dan mewariskan gelar ke Scarlett." }
+      ]
+    },
+    {
+      "id": "five-sinners",
+      "name": "The Five Sinners of Khaenri'ah",
+      "subtitle": "Lima Pendosa Besar Pengkhianat Bangsa",
+      "region": "Khaenri'ah / Kosmos Abyss",
+      "alignment": "Kekuatan Abyss Transenden",
+      "accent": "crimson",
+      "summary": "Lima tokoh terkuat di Khaenri'ah yang menyerap dan membagi kekuatan penghancur dunia dari Abyss, namun tidak menyelamatkan rakyat mereka saat Cataclysm menghancurkan tanah air.",
+      "members": [
+        { "rank": "Gold", "name": "Rhinedottir", "note": "Alkemis Khemia yang memicu lahirnya monster-monster Abyss." },
+        { "rank": "The Foul", "name": "Surtalogi", "note": "Guru Skirk dan pemilik All-Devouring Narwhal." },
+        { "rank": "The Visionary", "name": "Vedrfolnir", "note": "Peramal buta yang menjadi suara kristal pemicu berdirinya Ordo Abyss." },
+        { "rank": "The Wise", "name": "Hroptatyr", "note": "Sarjana tertinggi Khaenri'ah yang mengejar kebijaksanaan kosmik." },
+        { "rank": "Rächer of Solnari", "name": "Rerir", "note": "Prajurit elit jurang pemburu rembulan." }
+      ]
+    },
+    {
+      "id": "abyss-order",
+      "name": "Ordo Abyss (Abyss Order)",
+      "subtitle": "Legiun Penyintas Terkutuk Khaenri'ah",
+      "region": "Bawah Tanah / Seluruh Teyvat",
+      "alignment": "Musuh Celestia & The Seven",
+      "accent": "indigo",
+      "summary": "Organisasi monster cerdas (Abyss Mage, Herald, Lector) yang didirikan oleh Chlothar Alberich dan kini dipimpin oleh kembaran Traveler untuk meruntuhkan takhta para dewa lewat proyek Loom of Fate.",
+      "members": [
+        { "rank": "Pemimpin", "name": "Pangeran / Putri Abyss", "note": "Kembaran Traveler yang menyaksikan langsung kehancuran Khaenri'ah 500 tahun lalu." },
+        { "rank": "Pendiri", "name": "Chlothar Alberich", "note": "Bangsawan Khaenri'ah ayah dari Caribert; nenek moyang klan Kaeya." },
+        { "rank": "Komandan", "name": "Enjou & Para Abyss Lector", "note": "Peneliti naskah terlarang dan komandan medan pertempuran Abyss." }
+      ]
+    },
+    {
+      "id": "celestia-shades",
+      "name": "Celestia & Four Shades",
+      "subtitle": "Tahta Langit & Penjaga Hukum Realitas",
+      "region": "Pulau Melayang Celestia",
+      "alignment": "Otoritas Tertinggi Teyvat",
+      "accent": "amber",
+      "summary": "Pulau misterius yang melayang jauh di atas awan Teyvat, tempat bersemayamnya Heavenly Principles dan empat bayangan pencipta yang mengatur hukum ruang, waktu, kehidupan, dan kematian.",
+      "members": [
+        { "rank": "Pencipta", "name": "The Primordial One (Phanes)", "note": "Descender Pertama yang membentuk dunia manusia Teyvat." },
+        { "rank": "Waktu", "name": "Istaroth (Thousand Winds)", "note": "Bayangan Waktu yang pernah dipuja bersama Barbatos di Mondstadt dan Enkanomiya." },
+        { "rank": "Kematian", "name": "Ronova", "note": "Bayangan Kematian yang menjalin pakta Ode of Resurrection bersama Xbalanque di Natlan." },
+        { "rank": "Penjaga", "name": "Sustainer of Heavenly Principles", "note": "Sosok berkekuatan kubus merah yang menyegel kekuatan si kembar Traveler di awal cerita." }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "id": "descender",
+      "term": "Descender (Pengembara Bintang)",
+      "category": "Kosmologi",
+      "short": "Entitas dari luar Teyvat dengan kehendak yang setara dengan seluruh dunia.",
+      "explanation": "Tidak semua pendatang luar dunia adalah Descender. Hanya makhluk dengan kehendak tak tergoyahkan yang mampu menciptakan, menghancurkan, atau menopang suatu dunia—dan tidak tercatat di dalam pohon Irminsul. Saat ini diketahui ada 4 Descender: Pertama (Phanes), Kedua (The Second Who Came), Ketiga (jasadnya dijadikan 7 Gnosis), dan Keempat (Traveler)."
+    },
+    {
+      "id": "gnosis",
+      "term": "Gnosis",
+      "category": "Artefak Ilahi",
+      "short": "Bidak catur surgawi simbol kekuasaan Archon yang ditempa dari jasad Descender Ketiga.",
+      "explanation": "Berbeda dari Vision, Gnosis terhubung langsung dengan Celestia dan berfungsi menyalurkan energi elemen skala masif serta memproduksi Mora (untuk Gnosis Geo). Menurut pengakuan Skirk di Fontaine, ketujuh Gnosis sebenarnya terbuat dari sisa-sisa jasad Descender Ketiga yang dipadukan dengan Otoritas Naga Purba."
+    },
+    {
+      "id": "irminsul",
+      "term": "Irminsul (Pohon Dunia)",
+      "category": "Kosmologi",
+      "short": "Pohon raksasa berakar perak yang menyimpan seluruh ingatan, sejarah, dan data Teyvat.",
+      "explanation": "Akar Irminsul menjalar ke seluruh Teyvat sebagai Ley Lines. Jika sebuah nama atau peristiwa dihapus dari Irminsul (seperti Rukkhadevata atau masa lalu Scaramouche), ingatan seluruh penduduk asli Teyvat otomatis berubah—kecuali para Descender seperti Traveler dan dongeng metafora yang ditulis secara terselubung."
+    },
+    {
+      "id": "firmament",
+      "term": "Firmament (Langit Palsu)",
+      "category": "Misteri Besar",
+      "short": "Kubah ilusi raksasa di atas Teyvat tempat bintang-bintang takdir diproyeksikan.",
+      "explanation": "Pertama kali diungkap oleh Scaramouche lalu dikonfirmasi Il Dottore dan terlihat retak di Natlan. Kubah langit palsu dipasang oleh Celestia untuk memisahkan Teyvat dari kehampaan luar angkasa sekaligus mengunci nasib manusia melalui sistem rasi bintang (Constellation)."
+    },
+    {
+      "id": "ley-lines",
+      "term": "Ley Lines",
+      "category": "Energi & Alam",
+      "short": "Jaringan aliran energi elemental dan memori yang menghubungkan seluruh benua Teyvat.",
+      "explanation": "Berasal dari cabang dan akar pohon Irminsul di bawah tanah. Segala pengalaman, jiwa, dan emosi makhluk hidup yang gugur mengalir ke Ley Lines. Kerusakan pada Ley Lines memicu munculnya Ley Line Disorders dan distorsi memori masa lalu."
+    },
+    {
+      "id": "forbidden-knowledge",
+      "term": "Forbidden Knowledge",
+      "category": "Abyss & Korupsi",
+      "short": "Pengetahuan terlarang dari luar dunia (Abyss) yang meracuni realitas Teyvat.",
+      "explanation": "Karena berasal dari luar hukum dunia Teyvat, informasi ini tidak dapat dicerna oleh Irminsul maupun makhluk hidup. Dampaknya berupa penyakit Eleazar di Sumeru, wabah Withering Zone, serta kehancuran peradaban Raja Deshret."
+    },
+    {
+      "id": "elemental-authority",
+      "term": "Elemental Authority (Otoritas Elemen)",
+      "category": "Sejarah Purba",
+      "short": "Hak absolut atas kendali elemen yang direbut Celestia dari Tujuh Penguasa Naga.",
+      "explanation": "Otoritas ini dahulu dimiliki penuh oleh para Dragon Sovereigns. Setelah direbut Celestia dan disematkan pada tujuh Tahta Archon, hanya kehancuran Tahta Ilahi (seperti yang dilakukan Focalors di Fontaine) yang mampu mengembalikannya seutuhnya kepada sang naga berdaulat."
+    },
+    {
+      "id": "vision-delusion",
+      "term": "Vision & Delusion",
+      "category": "Kekuatan Elemental",
+      "short": "Mata Dewa anugerah ambisi manusia vs senjata buatan Fatui yang menguras nyawa.",
+      "explanation": "Vision diberikan kepada manusia berambisi besar sebagai potensi untuk naik ke Celestia (Allogene), meski banyak teori menyebutnya sebagai alat pengawas langit. Sementara Delusion adalah tiruan buatan Fatui dari residu dewa mati yang memberi kekuatan instan namun mempercepat penuaan dan kematian penggunanya."
+    },
+    {
+      "id": "khemia",
+      "term": "Khemia (Alkimia Penciptaan)",
+      "category": "Khaenri'ah",
+      "short": "Seni alkimia terlarang Khaenri'ah yang mampu menciptakan kehidupan buatan dari tanah.",
+      "explanation": "Dipraktikkan secara ekstrem oleh Rhinedottir ('Gold'). Seni ini melahirkan makhluk-makhluk buatan dari berbagai tingkatan seperti Albedo (manusia sintetis sempurna), Rifthounds, hingga naga raksasa Durin dan Elynas."
+    },
+    {
+      "id": "seelie",
+      "term": "Bangsa Seelie",
+      "category": "Sejarah Purba",
+      "short": "Ras dewa pemandu manusia purba yang terkutuk menyusut menjadi roh biru.",
+      "explanation": "Sebelum perang kosmik kedua, Seelie adalah makhluk anggun berakal cerdas yang membangun peradaban bersama manusia. Kutukan kejatuhan cinta terlarang di hadapan Dewi Bulan membuat tubuh dan memori mereka melayu hingga hanya tersisa naluri menuntun pengelana."
+    },
+    {
+      "id": "night-kingdom",
+      "term": "Night Kingdom & Wayob",
+      "category": "Natlan",
+      "short": "Dimensi Ley Line bawah tanah khas Natlan yang menampung jiwa leluhur dan Nama Kuno.",
+      "explanation": "Karena Ley Line Natlan rusak parah ribuan tahun lalu, Lord of the Night membangun Kerajaan Malam (Night Kingdom) di bawah pengawasan entitas Wayob. Jiwa pejuang yang membawa Ancient Name dapat dipanggil kembali ke dunia hidup melalui ritual Ode of Resurrection."
+    },
+    {
+      "id": "loom-of-fate",
+      "term": "Loom of Fate (Alat Tenun Takdir)",
+      "category": "Ordo Abyss",
+      "short": "Perangkat kosmik Ordo Abyss yang mampu menenun Ley Lines baru di luar kendali Irminsul.",
+      "explanation": "Proyek rahasia yang telah selesai dirakit oleh Ordo Abyss menggunakan kesadaran Caribert. Alat ini sanggup menyisipkan ingatan palsu ke dunia nyata dan berpotensi membangun ulang jaring takdir baru untuk menandingi Irminsul."
+    }
+  ]
+}

@@ -2,6 +2,7 @@ import { getAllStories } from "@/lib/stories";
 import StoryCard from "@/components/StoryCard";
 import Starfield from "@/components/Starfield";
 import HeroCinematicBanner from "@/components/HeroCinematicBanner";
+import ContinueReadingWidget from "@/components/ContinueReadingWidget";
 import communityTheories from "@/data/community-theories.json";
 import {
   Sparkles,
@@ -25,7 +26,10 @@ import {
   Compass,
   Users,
   ChevronRight,
-  FileText
+  FileText,
+  BookMarked,
+  Skull,
+  Crown,
 } from "lucide-react";
 import Link from "next/link";
 
@@ -302,19 +306,93 @@ export default function HomePage() {
             </div>
             <div className="text-center">
               <p className="text-2xl sm:text-4xl font-black text-amber-300 font-display">256</p>
-              <p className="text-xs text-parchment-dim mt-1 font-medium">Senjata &amp; Cerita Lore</p>
+              <p className="text-xs text-parchment-dim mt-1 font-medium">Senjata &amp; 63 Set Artefak</p>
             </div>
             <div className="text-center">
-              <p className="text-2xl sm:text-4xl font-black text-cyan-300 font-display">8</p>
-              <p className="text-xs text-parchment-dim mt-1 font-medium">Bangsa Wilayah Teyvat</p>
+              <p className="text-2xl sm:text-4xl font-black text-cyan-300 font-display">62</p>
+              <p className="text-xs text-parchment-dim mt-1 font-medium">Boss Mingguan &amp; World Boss</p>
             </div>
             <div className="text-center">
-              <p className="text-2xl sm:text-4xl font-black text-emerald-300 font-display">160+</p>
-              <p className="text-xs text-parchment-dim mt-1 font-medium">Naskah Dokumen &amp; Audio</p>
+              <p className="text-2xl sm:text-4xl font-black text-emerald-300 font-display">1.700+</p>
+              <p className="text-xs text-parchment-dim mt-1 font-medium">Item, Kuliner &amp; Naskah Lore</p>
             </div>
+          </div>
+
+          {/* ── 4B. Pintasan Ensiklopedia Mendalam (Timeline, Glosarium, Perpustakaan, Artefak) ── */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-6 text-left">
+            <Link
+              href="/timeline"
+              className="group p-4 rounded-xl bg-celestia-950/75 hover:bg-celestia-900 border border-gold-300/15 hover:border-amber-400/50 transition-all flex items-center gap-3.5"
+            >
+              <div className="w-10 h-10 rounded-xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-amber-300 shrink-0 group-hover:scale-110 transition-transform">
+                <Clock size={18} />
+              </div>
+              <div className="min-w-0">
+                <h4 className="text-sm font-bold text-parchment group-hover:text-gold-200 truncate">
+                  Timeline Sejarah
+                </h4>
+                <p className="text-[11px] text-parchment-muted truncate">
+                  Era Purba s.d. Snezhnaya
+                </p>
+              </div>
+            </Link>
+
+            <Link
+              href="/glosarium"
+              className="group p-4 rounded-xl bg-celestia-950/75 hover:bg-celestia-900 border border-gold-300/15 hover:border-sky-400/50 transition-all flex items-center gap-3.5"
+            >
+              <div className="w-10 h-10 rounded-xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-300 shrink-0 group-hover:scale-110 transition-transform">
+                <BookMarked size={18} />
+              </div>
+              <div className="min-w-0">
+                <h4 className="text-sm font-bold text-parchment group-hover:text-gold-200 truncate">
+                  Faksi &amp; Glosarium
+                </h4>
+                <p className="text-[11px] text-parchment-muted truncate">
+                  Fatui, Hexenzirkel &amp; Istilah
+                </p>
+              </div>
+            </Link>
+
+            <Link
+              href="/perpustakaan"
+              className="group p-4 rounded-xl bg-celestia-950/75 hover:bg-celestia-900 border border-gold-300/15 hover:border-rose-400/50 transition-all flex items-center gap-3.5"
+            >
+              <div className="w-10 h-10 rounded-xl bg-rose-500/15 border border-rose-400/30 flex items-center justify-center text-rose-300 shrink-0 group-hover:scale-110 transition-transform">
+                <Skull size={18} />
+              </div>
+              <div className="min-w-0">
+                <h4 className="text-sm font-bold text-parchment group-hover:text-gold-200 truncate">
+                  Perpustakaan &amp; Boss
+                </h4>
+                <p className="text-[11px] text-parchment-muted truncate">
+                  Kitab Terlarang &amp; 62 Boss
+                </p>
+              </div>
+            </Link>
+
+            <Link
+              href="/database?tab=artifacts"
+              className="group p-4 rounded-xl bg-celestia-950/75 hover:bg-celestia-900 border border-gold-300/15 hover:border-purple-400/50 transition-all flex items-center gap-3.5"
+            >
+              <div className="w-10 h-10 rounded-xl bg-purple-500/15 border border-purple-400/30 flex items-center justify-center text-purple-300 shrink-0 group-hover:scale-110 transition-transform">
+                <Crown size={18} />
+              </div>
+              <div className="min-w-0">
+                <h4 className="text-sm font-bold text-parchment group-hover:text-gold-200 truncate">
+                  63 Set Artefak
+                </h4>
+                <p className="text-[11px] text-parchment-muted truncate">
+                  Lore 5 Bagian &amp; Bonus Set
+                </p>
+              </div>
+            </Link>
           </div>
         </div>
       </section>
+
+      {/* Widget Lanjut Baca & Bookmark (hanya tampil jika user punya riwayat/bookmark) */}
+      <ContinueReadingWidget />
 
       {/* Gold Divider */}
       <div className="gold-divider" />

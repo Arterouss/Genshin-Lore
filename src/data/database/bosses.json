@@ -1,0 +1,1180 @@
+[
+  {
+    "id": "all-devouring-narwhal",
+    "name": "All-Devouring Narwhal",
+    "nameEn": "All-Devouring Narwhal",
+    "bossKind": "weekly",
+    "bossKindLabel": "Weekly Boss (Trounce Domain)",
+    "categoryText": "Musuh Kuat",
+    "title": "Pendatang dari Lautan Bintang Nun Jauh di Sana",
+    "description": "Makhluk raksasa misterius dari dunia lain.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Lightless Silk String",
+      "Lightless Eye of the Maelstrom",
+      "Lightless Mass"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Ptahur_Devourer.png"
+  },
+  {
+    "id": "azhdaha",
+    "name": "Azhdaha",
+    "nameEn": "Azhdaha",
+    "bossKind": "weekly",
+    "bossKindLabel": "Weekly Boss (Trounce Domain)",
+    "categoryText": "Musuh Kuat",
+    "title": "Azhdaha",
+    "description": "Seekor naga tua yang umurnya setua gunung yang ditinggalinya.\nDi zaman yang hampir terlupakan, dia berdiri bersama dengan orang yang menguasai pelabuhan batu. Tapi pada akhirnya, mereka berseteru, dan naga tersebut tersegel di bawah tanah yang gelap. Setelah beratus tahun lamanya disegel, kekuatannya perlahan menghilang. Dia juga telah menjadi cacat karena berbagai jenis erosi yang dialaminya.\nGetaran amarah yang samar dari naga di bawah tanah ini bergema melalui perut pegunungan bagaikan sebuah kenangan dari zaman dulu.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Dragon Lord's Crown",
+      "Bloodjade Branch",
+      "Gilded Scale"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Dahaka.png"
+  },
+  {
+    "id": "childe",
+    "name": "Childe",
+    "nameEn": "Childe",
+    "bossKind": "weekly",
+    "bossKindLabel": "Weekly Boss (Trounce Domain)",
+    "categoryText": "Musuh Kuat",
+    "title": "Childe",
+    "description": "\"Childe\" Tartaglia, Fatui Harbinger ke-11.\nTartaglia bertarung dengan kekuatan Delusion yang mengerikan dan dengan ilmu bela diri yang dia pelajari dalam suatu tempat penuh kegelapan.\n\nDia adalah seorang petarung sejati yang selalu haus akan pertarungan.\nSetiap pertumpahan darah, setiap tantangan hidup dan mati, adalah cobaan yang menyenangkan bagi dirinya.\nOrang-orang mengatakan bahwa sejak muda, kemampuan bertarung Tartaglia sudah dikenal di seluruh penjuru.\nTetapi dia sendiri tidak pernah memamerkan dirinya seperti itu.\n\nKarena dia percaya...\n\"Kamu ditakdirkan untuk menjadi pusat angin topan,\" \n\"suara pedang yang saling beradu akan senantiasa menemanimu.\"\n\"Ingatan saat kamu menginjakkan kaki ke dalam kegelapan pekat itu,\"\n\"akhirnya akan menjadi kekuatanmu untuk menguasai dunia.\"",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Tusk of Monoceros Caeli",
+      "Shard of a Foul Legacy",
+      "Shadow of the Warrior"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Tartaglia.png"
+  },
+  {
+    "id": "guardian-of-apep-s-oasis",
+    "name": "Guardian of Apep's Oasis",
+    "nameEn": "Guardian of Apep's Oasis",
+    "bossKind": "weekly",
+    "bossKindLabel": "Weekly Boss (Trounce Domain)",
+    "categoryText": "Musuh Kuat",
+    "title": "Berevolusi dari \"Kiamat\" Selama Ribuan Tahun",
+    "description": "Apep mengarungi perairan laksana ikan, bersama keturunannya menapaki padang rumput, pohon raksasa, dan tanaman merambat yang panjang tak terbayangkan. Hingga ketika tumbuh-tumbuhan layu menjadi debu, dan makhluk-makhluk kecil mendirikan bangsa di atas tanah.\nLautan pasir mengamuk bagaikan air yang mendidih, menara serta rumah tumbang layaknya daun berguguran, demikian perbuatan Apep dan keturunannya. Sampai perdamaian terjadi di antara dewa pasir dengan raja yang kehilangan tanah airnya, maka bukit pasir adalah milik pusaka manusia dan dewa, dan oasis sang naga ada di dalam jantungnya.\nApep berbagi pengetahuan tentang evolusi dengan keturunannya, sebab air yang mengalir membawa hidup, sementara air yang diam mendatangkan musibah. Hingga janji antara dirinya dan dewa pasir terpenuhi, ketika kebijaksanaan menjadi paripurna, hanya kebinasaan yang terlihat dihadapan sang naga.\nApep tenggelam dalam cakrawala akhir zaman. Manusia, dewa, naga, hewan, burung, dan ikan ... Pula ingatan, kebijaksanaan, kata-kata, dan kebencian ... Semua tergerus menjadi debu tak berwarna, cahaya bulan membara menjadi api pucat, turun sebagai hujan di tanah tandus.\n....\nApep pernah menganggap dasar lautan pasir sebagai makam, dan bukan istana raja yang kehilangan tanahnya. Pengetahuan beracun akan segera membebaskan Apep dari amarah yang telah membara entah sekian lamanya. Muak dirinya memandangi kiamat yang tak bewarna. Hingga akhirnya sang dewa muda dan Pengembara emas mengingatkannya, yakni meskipun tanah hijau kekuasaannya telah menjadi padang pasir, meskipun Apep dan keturunannya telah menjadi berkeluk dan buruk demi bertahan hidup, pemandangan oasis yang berkilau itu tetap lestari, abadi sepanjang masa.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Worldspan Fern",
+      "Primordial Greenbloom",
+      "Everamber"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Apep.png"
+  },
+  {
+    "id": "il-dottore",
+    "name": "Il Dottore",
+    "nameEn": "Il Dottore",
+    "bossKind": "weekly",
+    "bossKindLabel": "Weekly Boss (Trounce Domain)",
+    "categoryText": "Musuh Kuat",
+    "title": "Il Dottore",
+    "description": "Untuk mendorong eksperimennya hingga akhir, Il Dottore telah melepaskan diri dari belenggu tubuh manusianya. Sekarang, dia telah menyatu dengan Irminsul yang mengalir melalui seluruh Teyvat.\nDunia ini pada dasarnya mendahului tatanan alam apa pun.\nSebelum diobservasi oleh tatanan, siapa pun tidak bisa menentukan awal dan akhir dari segala sesuatu di dunia ini.\nNamun yang lemah yang berusaha melepaskan diri dari beban kebebasan yang menghancurkan, lebih memilih untuk tunduk di hadapan takhta \"Kepastian.\"\nHanya mereka yang memiliki tekad untuk menembus tabir persepsi duniawi yang dapat memperoleh hak untuk menempa \"dunia baru.\"\nItulah ranah \"Kemungkinan\", sebuah eksperimen abadi dan luar biasa yang tidak akan pernah mencapai akhirnya.\nSaatnya menghidupkan kembali realitas yang stagnan dan tidak berubah ini ....\n\"Bagaimana kamu bisa yakin kalau aku tidak mampu menyempurnakannya?\"",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Counterfeit Resin",
+      "Twisted Withered Branch",
+      "Profaned Sprout"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_DrData.png"
+  },
+  {
+    "id": "la-signora",
+    "name": "La Signora",
+    "nameEn": "La Signora",
+    "bossKind": "weekly",
+    "bossKindLabel": "Weekly Boss (Trounce Domain)",
+    "categoryText": "Musuh Kuat",
+    "title": "La Signora",
+    "description": "Signora, sang Fatui Harbinger ke-8.\nBerbeda dengan Fatui lainnya yang memanfaatkan kekuatan Delusion, Delusion milik Signora adalah sebuah alat untuk meredam kekuatan api yang bisa melahap segalanya. Daripada sebuah senjata, mungkin lebih tepat disebut sebagai alat untuk menangkap musuhnya.\nBara api yang telah terkumpul selama bertahun-tahun akhirnya memecahkan segel Delusion dan membuat penampilan Signora seperti saat ini.\n\nWarna merah fajar terpantul di bola matanya, dan akhirnya Signora membuka sayap apinya dan terbang menuju fajar di ufuk langit.\n\"Tapi itu bukan cahaya fajar, Rosalyne-ku tercinta. Itu adalah cahaya api yang membakar segalanya.\"\nUcap sebuah suara dari dalam cahaya padanya.\n\nTapi kata-kata itu tidak berarti apa-apa. Karena dalam hatinya, dia tahu kalau dirinya telah tertelan api sejak dulu.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Molten Moment",
+      "Hellfire Butterfly",
+      "Ashen Heart"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_LaSignora.png"
+  },
+  {
+    "id": "lord-of-eroded-primal-fire",
+    "name": "Lord of Eroded Primal Fire",
+    "nameEn": "Lord of Eroded Primal Fire",
+    "bossKind": "weekly",
+    "bossKindLabel": "Weekly Boss (Trounce Domain)",
+    "categoryText": "Musuh Kuat",
+    "title": "Naga Mati yang Dibentuk",
+    "description": "Seekor naga yang tercipta dari kekuatan kegelapan.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Eroded Horn",
+      "Eroded Sunfire",
+      "Eroded Scale-Feather"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_TheAbyssXiuhcoatl.png"
+  },
+  {
+    "id": "lupus-boreas-dominator-of-wolves",
+    "name": "Lupus Boreas, Dominator of Wolves",
+    "nameEn": "Lupus Boreas, Dominator of Wolves",
+    "bossKind": "weekly",
+    "bossKindLabel": "Weekly Boss (Trounce Domain)",
+    "categoryText": "Musuh Kuat",
+    "title": "Boreas",
+    "description": "Jiwa termulia dan terhebat, yang mengawasi lupical di Wolvendom.\nKetika kawanan serigala terancam, dia akan muncul dalam bentuk serigala dan menunjukkan taring serta cakarnya.\n\nSerigala Wolvendom adalah hantu yang menakutkan bagi orang-orang Mondstadt.\nSuatu wujud kabur yang berpijar dan langsung menghilang di tengah-tengah hutan, lolongan dingin yang berbunyi di antara sebuah jarak yang tidak dapat ditebak, pandangan mata dari suatu sudut tersembunyi yang terus menggerayangi punggung seseorang.\nManusia sangat jarang memiliki kesempatan untuk bertatap mata dengan serigala, karena ini juga adalah hukum yang ditetapkan Lupus Boreas untuk kaumnya.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Tail of Boreas",
+      "Ring of Boreas",
+      "Spirit Locket of Boreas"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_LupiBoreas.png"
+  },
+  {
+    "id": "magatsu-mitake-narukami-no-mikoto",
+    "name": "Magatsu Mitake Narukami no Mikoto",
+    "nameEn": "Magatsu Mitake Narukami no Mikoto",
+    "bossKind": "weekly",
+    "bossKindLabel": "Weekly Boss (Trounce Domain)",
+    "categoryText": "Musuh Kuat",
+    "title": "Raiden no Inazuma Tono",
+    "description": "Boneka yang mewakili kekuatan Raiden Shogun. Saat menghadapi musuh yang mengancam \"keabadian\", dia mengungkapkan bentuknya yang seperti ini.\nSebagai pembantu Raiden dalam menjalankan \"keabadian\", dia tidak pernah ragu, tidak pernah takut, dan selalu memberikan yang terbaik.\nDia telah mendengar bahwa selama era Makoto dan Ei, Ei memikul tanggung jawab yang sama dengannya dan melalui banyak rasa sakit dan kehilangan.\nKetika dua bayangan bergabung menjadi satu, dia hanya melihat bekas luka kecil di dalam \"keabadiannya\". Karena takdir selalu berputar, dia harus memenuhi janjinya dan menyatakan perang \"kepadanya\".\n\n\"Wujudku adalah simbol keagungan tertinggi, di mana telah diberikan kekuasaan atas seluruh alam. Ini adalah sebuah perwujudan terpadu dari semua yang merupakan Raiden Shogun\".\nSecara naluriah aku juga mewarisi rasa sakit Ei — rasa sakit karena kehilangan tak terelakkan seiring dengan dirinya yang terus bergerak maju. Demikian juga hal itu mewarisi tekadnya dalam mencapai keabadian.\nTekad, keberanian, cinta, dan kebencian ... Semua ini akan terdegradasi dan terdistorsi oleh arus waktu yang tiada henti.\nNamun 'aturan' yang ada, tidak akan pernah berubah.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Mudra of the Malefic General",
+      "Tears of the Calamitous God",
+      "The Meaning of Aeons"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Shougun_Mitakenarukami.png"
+  },
+  {
+    "id": "shouki-no-kami-the-prodigal",
+    "name": "Shouki no Kami, the Prodigal",
+    "nameEn": "Shouki no Kami, the Prodigal",
+    "bossKind": "weekly",
+    "bossKindLabel": "Weekly Boss (Trounce Domain)",
+    "categoryText": "Musuh Kuat",
+    "title": "Everlasting Lord of Arcane Wisdom",
+    "description": "Shouki no Kami, dewa buatan yang diciptakan dari seluruh kekuatan Enam Darshan Sumeru, memiliki kekuatan yang bisa menyaingi dewa sejati.\nTetapi orang-orang di dunia ini yang menyebut makhluk seperti itu sebagai \"dewa palsu\" sudah salah memahami arti sebenarnya dari kata itu.\nShouki no Kami sekarang memahami banyak sekali hal dan memiliki kekuatan yang tak tergoyahkan, bahkan bisa dikatakan dapat melampaui manusia fana.\nJika dewa adalah ia yang mencintai manusia,\nBerarti Shouki no Kami, yang dapat memberikan kegagalan yang sama kepada manusia, juga mencintai mereka.\nJika dewa adalah ia yang harus menjaga umat manusia,\n....\n....\nMaka Shouki no Kami, yang telah menjadi saksi cinta, kebencian, perpisahan, dendam, dan kemarahan yang tak terbatas — demikian jugalah ia menjaga manusia.\n\n\"Terlalu banyak kebahagiaan yang sudah kamu miliki!\"\n\"Itulah yang sudah membuatmu bodoh. Sombong. Mengerikan dalam keserakahanmu.\"\n\"Biarkanlah era ini berakhir!\"\n\"Biarkan dewa baru mengumumkan kekalahan dewa lama.\"\n\"Manusia fana yang bodoh ... Masih sempat bagimu untuk berlutut di hadapanku.\" ",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Puppet Strings",
+      "Mirror of Mushin",
+      "Daka's Bell"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Nada.png"
+  },
+  {
+    "id": "stormterror",
+    "name": "Stormterror",
+    "nameEn": "Stormterror",
+    "bossKind": "weekly",
+    "bossKindLabel": "Weekly Boss (Trounce Domain)",
+    "categoryText": "Musuh Kuat",
+    "title": "Stormterror",
+    "description": "Dvalin, sang Dragon of the East, salah satu dari Four Winds di Mondstadt.\nSeiring berjalannya waktu di tengah-tengah kegelapan pekat, bahkan batu permata paling berkilau sekalipun akan tertutup oleh debu, dan seekor naga yang mulia pun akan terjerat dalam rasa benci dan dendam.\nTapi kalian harus selalu ingat bahwa debu dapat dibersihkan dan rasa benci ataupun dendam yang meracuni dapat disingkirkan.\n\n\"Terbanglah dengan bebas di langit yang luas.\"\n\"Sama seperti waktu kita pertama kali bertemu, saat aku menginjakkan kaki di tanah ini sambil menyanyikan lagu tentang kebebasan,\"\n\"Dan kamu melesat jauh ke atas langit, melihat dunia ini dari angkasa sana.\n\"Saat ini dunia terlihat sangat indah, tidak ada angin dan salju yang menerpa langit, dan rumput-rumput hijau menghiasi seluruh daratan.\"\n\"Aku yakin kamu juga akan mengerti, jika kamu pernah berjalan di atas tanah subur ini, mendengar suara gembala domba dan lonceng angin dari kejauhan, atau mencicipi anggur yang manis bagaikan madu.\n\"Alangkah baiknya kalau kamu bisa menjadi diriku, melihat wujudmu yang begitu mulia dan indah itu terbang bebas di langit yang biru.\"\n\"Dengan begitu kamu akan menyadari, bahwa langit ini dan bumi ini... Keduanya patut diperjuangkan.\"",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Dvalin's Plume",
+      "Dvalin's Claw",
+      "Dvalin's Sigh"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Dvalin.png"
+  },
+  {
+    "id": "the-doctor",
+    "name": "The Doctor",
+    "nameEn": "The Doctor",
+    "bossKind": "weekly",
+    "bossKindLabel": "Weekly Boss (Trounce Domain)",
+    "categoryText": "Musuh Kuat",
+    "title": "Il Dottore",
+    "description": "Di daratan, dia dikenal sebagai seorang penista. Namun, The Doctor, Harbinger Fatui nomor dua, telah merebut kekuasaan tiga rembulan, sekarang dia menapaki tangga menuju ke tahta suci \"dunia baru\".\nSegala sesuatu harusnya menjadi milik kita.\nNamun akal sehat mengusir segala sesuatu yang melampaui batasnya, membuat manusia buta akan hakikat aslinya.\nHidup dan mati kemudian membelenggu kita dalam cangkang yang fana, membelenggu setiap percikan aspirasi.\nDan waktu dan ruang akhirnya tertutup, memagari pikiran dalam kepatuhan yang lemah lembut, sehingga tak seorang pun berani membayangkan bisa terbebas.\nSejak saat itu, dewa-dewa palsu menguasai dunia, setiap dewa meneriakkan kebenaran mereka sebagai satu-satunya kebenaran, meskipun tak seorang pun pantas menyandang gelar yang mereka akui dengan lantang.\nTidak ada struktur alami dalam aliran kehidupan, keteraturan hanya dipaksakan padanya. Singkirkan setiap belenggu yang diletakkan di dunia ini, dan hakikat segala sesuatu pada akhirnya akan terungkap.\nDan wahyu itu ... adalah cahaya pertama dunia baru. \"Jadi aku bertanya kepadamu: apakah kamu akan terus menderita di dunia yang runtuh dan kuno ini?\"",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Mask of the Virtuous Doctor",
+      "Madman's Restraint",
+      "Elixir of the Heretic"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Dotorre_Moon.png"
+  },
+  {
+    "id": "the-game-before-the-gate",
+    "name": "The Game Before the Gate",
+    "nameEn": "The Game Before the Gate",
+    "bossKind": "weekly",
+    "bossKindLabel": "Weekly Boss (Trounce Domain)",
+    "categoryText": "Musuh Kuat",
+    "title": "Musuh Kuat",
+    "description": "Pasukan yang diciptakan dengan kemampuan berbagai anggota Hexenzirkel.\nMeskipun dasar-dasar teknologinya jauh dari kata lemah, dan tidak menyentuh kearifan mendalam di inti alam semesta, namun sebagai penjaga ambang akhir gerbang, mereka merupakan metafora dalam dirinya sendiri.\nDunia ini mungkin diatur oleh hukumnya sendiri, tetapi bagi mereka yang berhasil melewati batasnya, batasan seperti itu tidak lagi berlaku.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Ascended Sample: Knight",
+      "Ascended Sample: Rook",
+      "Ascended Sample: Queen"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_GiantChess.png"
+  },
+  {
+    "id": "the-knave",
+    "name": "The Knave",
+    "nameEn": "The Knave",
+    "bossKind": "weekly",
+    "bossKindLabel": "Weekly Boss (Trounce Domain)",
+    "categoryText": "Musuh Kuat",
+    "title": "Fatui Harbinger ke-4",
+    "description": "The Knave, Harbinger ke-4 dari Fatui Harbinger",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Fading Candle",
+      "Silken Feather",
+      "Denial of Judgment"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Nihil.png"
+  },
+  {
+    "id": "aeonblight-drake",
+    "name": "Aeonblight Drake",
+    "nameEn": "Aeonblight Drake",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Automaton",
+    "title": "Perpetual Motion GL-Faf",
+    "description": "Mesin tempur berbentuk naga ini adalah makhluk yang menimbulkan ketakutan, sama seperti raja yang pernah memerintah negeri yang luas ini.\nDikatakan bahwa kerajaan yang kini hancur, dulu pernah mencari pengetahuan terlarang dan berusaha menciptakan mesin berkelanjutan yang dapat menandingi atau bahkan melampaui bentuk kehidupan abadi. Monster mekanis yang tidak kenal lelah dan misterius ini tampaknya telah membuktikan bahwa mereka memang telah mencapai ranah yang seharusnya tidak pernah terjangkau oleh manusia.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Perpetual Caliber",
+      "Shivada Jade Gemstone",
+      "Shivada Jade Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Gargoyle_Fafnir.png"
+  },
+  {
+    "id": "algorithm-of-semi-intransient-matrix-of-overseer-network",
+    "name": "Algorithm of Semi-Intransient Matrix of Overseer Network",
+    "nameEn": "Algorithm of Semi-Intransient Matrix of Overseer Network",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Automaton",
+    "title": "Penjaga Makam Raja Padang Pasir",
+    "description": "Mekanisme abadi yang menguasai banyak bangunan peninggalan yang tersebar di padang pasir. Dari dalamnya masih terasa adanya aura-aura dari obsesi raja yang kesepian.\nMungkin karena ajaran seorang teman dalam mimpinya, atau karena mendambakan kekuatan para suci di langit, raja tersebut menciptakan mekanisme misterius yang seharusnya tidak ada di dunia ini, dan mendirikan kerajaannya di negeri-negeri ini.\nDi tengah reruntuhan Kota Beribu Pilar, kristal-kristal kuno masih mencerminkan kejayaan tanah kegembiraan emas, meski kini sudah tiada lagi dari seorang yang masih hidup pun yang masih akan mengingat mimpi sang raja.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Light Guiding Tetrahedron",
+      "Agnidus Agate Gemstone",
+      "Agnidus Agate Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Monolith_Starchild.png"
+  },
+  {
+    "id": "anemo-hypostasis",
+    "name": "Anemo Hypostasis",
+    "nameEn": "Anemo Hypostasis",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Elemental",
+    "title": "Beth",
+    "description": "Code name: Beth. Sebuah organisme Anemo dengan tingkat kemurnian tinggi.\nElemental Hypostasis adalah makhluk hidup yang telah meninggalkan struktur biologi dan wujud sebelumnya, membuat mereka dapat mencapai level kemurnian elemental tertinggi.\nPenelitian terhadap organisme hypostasis ini sebagian besar dipimpin oleh para sarjana Sumeru Akademiya, namun berhubung tingkat bahaya yang mereka miliki, tidak banyak hal lain yang diketahui tentang mereka selain nama ilmiah dan code name mereka.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Hurricane Seed",
+      "Vayuda Turquoise Gemstone",
+      "Vayuda Turquoise Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Effigy_Wind.png"
+  },
+  {
+    "id": "bolteater-bathysmal-vishap",
+    "name": "Bolteater Bathysmal Vishap",
+    "nameEn": "Bolteater Bathysmal Vishap",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Mistis",
+    "title": "Deep Sea-Dwelling Beast",
+    "description": "Vishap yang hidup di bawah dasar laut. Karena pembagian kerja dalam komunitas, muncul vishap dengan wujud Electro.\nSetelah kejatuhan tujuh raja kuno, tujuh raja generasi baru mulai bermunculan satu demi satu. Hanya Bathysmal Vishap yang kehilangan kemurniannya karena evolusi yang dilaluinya. Naga laut tidak akan terlahir lagi di antara kelompok mereka. Menurut ramalan, naga laut yang baru pasti akan datang dalam wujud manusia ....",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Dragonheir's False Fin",
+      "Shivada Jade Gemstone",
+      "Shivada Jade Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Drake_Deepsea_Electric.png"
+  },
+  {
+    "id": "chimeric-winged-lion",
+    "name": "Chimeric Winged Lion",
+    "nameEn": "Chimeric Winged Lion",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Mistis",
+    "title": "Chimeric Winged Lion",
+    "description": "Makhluk hasil bio-alkimia, salah satu monster buatan yang ditinggalkan.\nDemi mewujudkan sebuah cita-cita agung, seorang alkimiawan menciptakan banyak tubuh primordial yang disebut \"Prototipe\" dengan teknik yang tidak dapat diulangi.\nDi antara semuanya, hanya satu yang berhasil bertumbuh menjadi ciptaan sempurna sesuai rencana, sedangkan prototipe lain yang hampir sempurna namun pada akhirnya gagal dijadikan berbagai makhluk berkepala dua secara sembarangan.\nMeski dianggap sebagai produk gagal, kekuatan yang dimiliki makhluk-makhluk berkepala dua yang istimewa ini tetaplah luar biasa. Dalam ranah monster buatan, sudah tidak ada hal lain yang mampu menandingi mereka.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Severed Tail of the Sky-Roamer",
+      "Vayuda Turquoise Gemstone",
+      "Vayuda Turquoise Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Chimera_Manticore.png"
+  },
+  {
+    "id": "cryo-hypostasis",
+    "name": "Cryo Hypostasis",
+    "nameEn": "Cryo Hypostasis",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Elemental",
+    "title": "Daleth",
+    "description": "Code name: Daleth. Entitas Cryo dengan kemurnian tinggi.\nPenelitian menunjukkan bahwa ada perbedaan tipis antara elemental hypostasis dan unsur elemen kehidupan lain dalam komposisi fisiknya. Mungkin perbedaan ini dapat menjelaskan tingkat homeostasis mereka yang tinggi dan pergerakannya yang bersifat mekanis.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Crystalline Bloom",
+      "Shivada Jade Gemstone",
+      "Shivada Jade Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Effigy_Ice.png"
+  },
+  {
+    "id": "cryo-regisvine",
+    "name": "Cryo Regisvine",
+    "nameEn": "Cryo Regisvine",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Mistis",
+    "title": "Evercold Iceflower",
+    "description": "Monster yang terbentuk dari tanaman merambat yang dijiwai oleh esensi embun beku menggigit yang ada di dalam Ley Line.\nBeberapa penelitian mengatakan bahwa tumbuhan adalah organ dunia, menyelaraskan energi elemen yang bergejolak dari Ley Line. Contoh paling nyata dari fenomena ini adalah Mist Flower, Whopperflower, dan tumbuhan-tumbuhan sejenisnya yang dipenuhi dengan energi elemental.\nDalam keadaan tertentu, beberapa tumbuhan akan berubah menjadi makhluk dengan ukuran dan tujuan yang mengerikan - seperti Cryo Regisvine.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Hoarfrost Core",
+      "Shivada Jade Gemstone",
+      "Shivada Jade Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Regisvine_Ice.png"
+  },
+  {
+    "id": "dendro-hypostasis",
+    "name": "Dendro Hypostasis",
+    "nameEn": "Dendro Hypostasis",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Elemental",
+    "title": "Zayin",
+    "description": "Code Name: \"Zayin\". Entitas Dendro dengan kemurnian tinggi.\nMenurut beberapa peneliti, Hypostasis adalah makhluk yang memiliki kemampuan untuk \"belajar\", dan buktinya adalah bentuk-bentuk serangan \"mimesis\" mereka. Namun, kemampuan untuk menyerap informasi mengindikasikan bahwa telah terjadi pencemaran informasi. Semakin makhluk ini belajar dan mengalami perubahan, semakin kabur pula tujuan awal dia diciptakan, bahkan sampai tujuan itu (yang sesungguhnya sulit dijelaskan secara ilmiah) menjadi tidak penting dan tidak relevan.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Quelled Creeper",
+      "Nagadus Emerald Gemstone",
+      "Nagadus Emerald Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Effigy_Grass.png"
+  },
+  {
+    "id": "electro-hypostasis",
+    "name": "Electro Hypostasis",
+    "nameEn": "Electro Hypostasis",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Elemental",
+    "title": "Aleph",
+    "description": "Code name: Aleph. Sebuah organisme Electro dengan tingkat kemurnian tinggi.\nElemental Hypostasis adalah wujud tertinggi struktur elemental yang biasanya terbentuk di lokasi dengan luapan energi elemental, atau lempengan bumi dengan aliran elemental yang tersendat.\nElemental Hypostasis telah mengembangkan beragam jenis serangan sesuai dengan atribut elemental mereka.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Lightning Prism",
+      "Vajrada Amethyst Gemstone",
+      "Vajrada Amethyst Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Effigy_Electric.png"
+  },
+  {
+    "id": "electro-regisvine",
+    "name": "Electro Regisvine",
+    "nameEn": "Electro Regisvine",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Mistis",
+    "title": "Thunderous Blast Bloom",
+    "description": "Monster yang terbentuk dari sebuah tanaman merambat raksasa yang telah menyerap arus listrik bertegangan tinggi dari ley line.\nEnergi listrik dilepaskan terus-menerus dari bagian atas tanamannya, seakan-akan sedang mengeluarkan amarah sang bumi.\nDulu ada seorang pelajar dari Kshahrewar yang mengusulkan untuk membangun sirkuit listrik kompleks mengelilingi monster ini, sehingga energi listrik yang dilepaskan bisa dialirkan ke kota dan dimanfaatkan. Usulan tersebut ditentang keras oleh para Spantamad yang telah mengorbankan sepuluh Shroomboar untuk membuktikan bahayanya kekuatan listrik.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Thunderclap Fruitcore",
+      "Vajrada Amethyst Gemstone",
+      "Vajrada Amethyst Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Regisvine_Electric.png"
+  },
+  {
+    "id": "emperor-of-fire-and-iron",
+    "name": "Emperor of Fire and Iron",
+    "nameEn": "Emperor of Fire and Iron",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Mistis",
+    "title": "Ombak Ganas di Bawah Pegunungan",
+    "description": "Salah satu dari dua penguasa yang berada di puncak spesies aberrant di Fontemer pernah menjadi sebuah anekdot di antara kalangan pelaut.\nTanpa memiliki musuh alami, Armored Crab yang dapat terus berburu dan melahap makanan akan terus mencari cangkang yang cocok sebagai tempat bernaung barunya saat mereka tumbuh dewasa. Namun akhirnya, tubuh mereka lagi-lagi terlalu besar untuk rumah barunya. Sebelum periode banjir pertama, pernah ada catatan tentang seekor Armored Crab yang menyerang kapal, namun akhirnya berhasil dipukul mundur oleh Laksamana Basil Elton yang saat itu belum bertugas kembali.\nCoba bayangkan dunia yang seperti ini: menyingkirkan semua orang yang ada di Teyvat, Emperor of Fire and Iron yang dapat terus bertumbuh besar akhirnya mengenakan Palais Mermonia di tubuhnya sebagai zirah batu putih yang terindah. Di dunia yang seperti itu, tentu saja tidak akan ada yang hanya mengaguminya setengah-setengah, apalagi berani menyebut istilah \"Emperor of Fire and Iron\" dengan nada bercanda.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Emperor's Resolution",
+      "Agnidus Agate Gemstone",
+      "Agnidus Agate Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_HermitCrab_Primo.png"
+  },
+  {
+    "id": "experimental-field-generator",
+    "name": "Experimental Field Generator",
+    "nameEn": "Experimental Field Generator",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Automaton",
+    "title": "Prototipe Cal. Breguet",
+    "description": "Perangkat besar yang dirancang oleh almarhum Edwin Eastinghouse. Ia berkemampuan untuk \"melawan\" efek gravitasi. Menurut rancangan awal desain, ini adalah langkah pertama dalam rencana untuk menjadikan Fontaine sebagai kota di langit, sehingga orang tidak perlu lagi khawatir tentang ombak yang pernah menyapu daratan. Bahkan sekalipun ketujuh bangsa ditelan oleh laut dalam, Court of Fontaine yang elegan tetap akan mengapung di udara layaknya Celestia. Bahkan misteri alam semesta kini tidak lagi tampak begitu jauh dan tak terengkuh.\nArkhium yang terdapat pada inti perangkat memiliki karakteristik \"membelah\" atau \"mengendap\". Ia dapat memisahkan materi, ataupun hal-hal tertentu di luar materi. Dikatakan bahwa proses ini dapat ditukar urutannya, namun Institut Penelitian Fontaine hanya tergila-gila dengan efek fisika yang mampu dihasilkannya.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "\"Tourbillon Device\"",
+      "Prithiva Topaz Gemstone",
+      "Prithiva Topaz Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_MachinaIustitia_Gravitas.png"
+  },
+  {
+    "id": "frostnight-herra",
+    "name": "Frostnight Herra",
+    "nameEn": "Frostnight Herra",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Elemental",
+    "title": "Frostnight Herra",
+    "description": "Makhluk-makhluk angkuh yang menjelajah di bawah cahaya bulan yang memudar, memegang kekuatan kuno yang kini telah dijinakkan oleh Penguasa Langit Yang Mahatinggi.\nLegenda mengatakan bahwa makhluk roh yang anggun ini lahir pada tahun-tahun saat Bulan Embun masih berputar, dan karena disayangi oleh para utusan suci, mereka kebal terhadap cahaya surgawi. Bahkan di antara para jemaat Bulan Embun saat ini, mereka dianggap sebagai makhluk suci yang bukan berasal dari dunia ini, bersembunyi melampaui batas dunia di sepanjang jalur rahasia cahaya bulan. Namun, seperti yang telah mereka lakukan selama berabad-abad, mereka masih menjelajahi bayang-bayang cahaya bulan, mengembara di perbatasan antara dua dunia, menjaga tanah yang diincar bencana dan orang-orang dari kedua dunia. Karena inilah sumpah yang awalnya mereka ucapkan kepada tokoh suci dari kota emas.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Radiant Antler",
+      "Shivada Jade Gemstone",
+      "Shivada Jade Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_HerraFrost.png"
+  },
+  {
+    "id": "geo-hypostasis",
+    "name": "Geo Hypostasis",
+    "nameEn": "Geo Hypostasis",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Elemental",
+    "title": "Gimel",
+    "description": "Code name: Gimel. Sebuah organisme Geo dengan tingkat kemurnian tinggi.\nElemental Hypostasis adalah perwujudan dari elemen murni dengan tingkat konsentrasi yang sangat tinggi.\nEnergi elemental berkumpul menjadi satu dan membentuk cangkang keras yang melindungi intinya. Inti elemental tersebut adalah satu-satunya bagian yang dapat terpengaruh oleh reaksi elemental.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Basalt Pillar",
+      "Prithiva Topaz Gemstone",
+      "Prithiva Topaz Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Effigy_Rock.png"
+  },
+  {
+    "id": "gluttonous-yumkasaur-mountain-king",
+    "name": "Gluttonous Yumkasaurus Mountain King",
+    "nameEn": "Gluttonous Yumkasaur Mountain King",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Mistis",
+    "title": "Penguasa Gunung",
+    "description": "Yumkasaurus tangguh yang telah bertahan hidup selama berabad-abad dan telah melewati banyak pertempuran.\nSang \"Raja Gunung\" yang pernah bertarung melawan Black Tide bersama para pahlawan dalam sejarah ini memiliki tempat khusus di hati suku Tirai Daun. Beberapa anggota suku percaya bahwa bentuk Yumkasaurus menjadi seperti sekarang ini karena mereka memiliki fisiologi yang spesial, seperti Qucusaurus \"Tyrant\". Pada faktanya, ini hanya karena mereka dapat hidup hingga lama sekali dan mereka makan hingga banyak sekali.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Overripe Flamegranate",
+      "Nagadus Emerald Gemstone",
+      "Nagadus Emerald Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Natsaurus_Hookwalker_Primo.png"
+  },
+  {
+    "id": "golden-wolflord",
+    "name": "Golden Wolflord",
+    "nameEn": "Golden Wolflord",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Abyss",
+    "title": "Nameless King of the Rift",
+    "description": "Berasal dari dunia yang gelap, si penguasa para Riftwolf ini punya kekuatan untuk memanggil pengikutnya, menggunakan cakarnya yang tersembunyi untuk melarutkan ruang dan membuka celah untuk dirinya masuk.\nSang Wolflord tidak memiliki nama, dia hanyalah salah satu dari banyak ciptaan \"Gold\" yang tak disengaja. Hal ini pulalah yang mendorong dirinya untuk menyerbu masuk ke dunia yang bukan miliknya dan mencari nama bagi dirinya.\nMeski demikian, kumpulan serigala ini tidaklah bodoh. Setelah menderita kekalahan pada serangan sebelumnya, sebuah pulau kosong yang tidak berpenghuni telah mereka persiapkan sebagai tempat untuk menyambut kedatangan tuan mereka.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Riftborn Regalia",
+      "Prithiva Topaz Gemstone",
+      "Prithiva Topaz Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Hound_Planelurker.png"
+  },
+  {
+    "id": "goldflame-qucusaur-tyrant",
+    "name": "Goldflame Qucusaurus Tyrant",
+    "nameEn": "Goldflame Qucusaur Tyrant",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Mistis",
+    "title": "Sayap Proklamasi",
+    "description": "Seekor Qucusaurus yang tubuhnya telah berubah melampaui batas normal karena harus menahan kekuatan yang tidak bisa ditahan oleh Qucusaurus biasa.\nMenurut legenda, Qucusaurus raksasa yang sering berdiam di kabut pegunungan selagi muda ini dulunya juga pernah mengikuti para pahlawan penyelamat Natlan dalam petualangan mereka. Konon salah satu pahlawan itu telah berjanji untuk berziarah bersama dengannya ke gunung berapi. Ziarah ini bertujuan untuk menyelamatkan pikirannya yang semakin menggila karena kekacauan yang ada di dalam darahnya. Tapi melihat julukan \"Tyrant\" yang diberikan pada Saurian ini ... sepertinya ziarah itu tidak berujung baik.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Mark of the Binding Blessing",
+      "Agnidus Agate Gemstone",
+      "Agnidus Agate Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Natsaurus_Flamingo_Primo.png"
+  },
+  {
+    "id": "guardian-blade-of-drifting-snow",
+    "name": "Guardian Blade of Drifting Snow",
+    "nameEn": "Guardian Blade of Drifting Snow",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Mistis",
+    "title": "Outcast Ice Shadow",
+    "description": "Snegovik kuno yang memiliki reputasi baik di antara sesama Snegovik.\nDulu pernah mengikuti Snegurochka Agung yang terkenal dengan reputasi buruknya, dan diberi tanggung jawab besar untuk \"menjaga kaum Snegovik seumur hidupnya\". Konon, dari tujuh yang diberi tanggung jawab ini, hanya dia yang tersisa kini. Dia wajib menyaksikan sendiri setiap pergantian Tuan Putri kaum Snegovik.\nSetelah Tuan Putri Snegurochka yang sekarang naik takhta, mungkin karena perbedaan prinsip, dia pun meninggalkan rumah di tengah gunung milik para Snegovik.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Vagabond's Cracked Armor",
+      "Shivada Jade Gemstone",
+      "Shivada Jade Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Snegurochka_Contessa_02.png"
+  },
+  {
+    "id": "hydro-hypostasis",
+    "name": "Hydro Hypostasis",
+    "nameEn": "Hydro Hypostasis",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Elemental",
+    "title": "He",
+    "description": "Code Name: He. Entitas Hydro dengan kemurnian tinggi.\nHypostasis memiliki naluri penolakan yang sangat kuat, dan akan mengusir siapa pun yang mencoba menyelidikinya.\nObjek penolakannya bahkan dapat meluas hingga ke elemen alam.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Dew of Repudiation",
+      "Varunada Lazurite Gemstone",
+      "Varunada Lazurite Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Effigy_Water.png"
+  },
+  {
+    "id": "hydro-tulpa",
+    "name": "Hydro Tulpa",
+    "nameEn": "Hydro Tulpa",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Elemental",
+    "title": "Makhluk Hidup yang Terbangun",
+    "description": "Monster berbentuk manusia yang terbentuk dari gabungan tetesan air.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Water That Failed To Transcend",
+      "Varunada Lazurite Gemstone",
+      "Varunada Lazurite Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Narcissusborn_Normal_01.png"
+  },
+  {
+    "id": "icewind-suite",
+    "name": "Icewind Suite",
+    "nameEn": "Icewind Suite",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Automaton",
+    "title": "Icewind Suite: Duality, Side B",
+    "description": "Penari roda gigi yang dikembangkan oleh Institut Penelitian Fontaine.\nDalam desain awal Bossuet, penari roda gigi adalah karya seni yang melampaui era replika mesin. Namun setelah Bossuet dipaksa untuk meninggalkan jabatannya, proyek ini kemudian diambil alih oleh Maillardet. Maillardet punya pemahamannya tersendiri tentang mesin dan penari. Oleh karena itu, berbagai fungsi penari roda gigi secara bertahap menyimpang dari desain awal Bossuet sepanjang proses penyempurnaannya.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Artificed Spare Clockwork Component — Coppelia",
+      "Artificed Spare Clockwork Component — Coppelius",
+      "Vayuda Turquoise Gemstone"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_MachinaIustitia_Nutcracker.png"
+  },
+  {
+    "id": "immortal-construct",
+    "name": "Immortal Construct",
+    "nameEn": "Immortal Construct",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Mistis",
+    "title": "Sisa Tubuh Flamefeather Abadi",
+    "description": "Hasil sampingan dari proses penciptaan individu bernama Firebird oleh alkemis bernama Koshchei.\nIni mungkin merupakan kebiasaan alkemis suram ini, begitu salah satu eksperimen dalam satu kelompok berhasil, yang lainnya akan dibuang atau diperlakukan seenaknya.\nMakhluk turunan yang seharusnya menyerap kekuatan tertentu demi menjadi wujud sempurna ini kini hanya bisa berkeliaran tanpa henti di antara lembah pegunungan sebagai makhluk buas yang cacat dan tanpa kecerdasan.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Unscorched Blossom Branch",
+      "Agnidus Agate Gemstone",
+      "Agnidus Agate Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Zharptitsa_02.png"
+  },
+  {
+    "id": "iniquitous-baptist",
+    "name": "Iniquitous Baptist",
+    "nameEn": "Iniquitous Baptist",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Abyss",
+    "title": "Pemandu Taman Kegelapan",
+    "description": "Monster dari Abyss yang bisa mengendalikan berbagai kekuatan elemen dan mendapatkan anggota tubuh tambahan dari \"evolusinya\".\n\n\"Pada dasarnya, sifat 'Abyss' sendiri tidak cocok dengan kekuatan elemen. Tapi bahkan kekuatan elemen para dewa pun bisa ditampung dan diubah menjadi alat untuk memenuhi kehendak Abyss. Kalau dilihat dari segi hasil dan manfaatnya, sebenarnya 'Abyss' ini tidak jauh berbeda dengan hal kecil seperti penampung kekuatan elemen milik Treasure Hoarder, atau bahkan dengan hal besar seperti Vision ....\"\n—Sebuah catatan yang ditinggalkan seseorang di Hangeh Afrasiyab",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Evergloom Ring",
+      "Vajrada Amethyst Gemstone",
+      "Vajrada Amethyst Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Invoker_Archdeacon.png"
+  },
+  {
+    "id": "jadeplume-terrorshroom",
+    "name": "Jadeplume Terrorshroom",
+    "nameEn": "Jadeplume Terrorshroom",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Mistis",
+    "title": "Raja Fungus yang Terkasih",
+    "description": "Setelah melewati waktu yang lama, makhluk ini berevolusi menjadi Fungus besar dengan karakteristik yang unik.\nTingkat kecerdasannya·sudah mendekati, bahkan melampaui hewan-hewan pada umumnya. Dapat memburu hewan lain untuk mendapatkan asupan nutrisi. Makhluk ini memiliki bulu hijau yang indah pada bagian ekornya, mirip dengan hewan suci kuno yang dipuja oleh para Spantamad. Kalau dilihat dari evolusi kamuflasenya, makhluk ini pasti dulu pernah hidup di permukaan bumi juga.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Majestic Hooked Beak",
+      "Nagadus Emerald Gemstone",
+      "Nagadus Emerald Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Fungus_Raptor.png"
+  },
+  {
+    "id": "knuckle-duckle",
+    "name": "Knuckle Duckle",
+    "nameEn": "Knuckle Duckle",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Automaton",
+    "title": "Knuckle Duckle",
+    "description": "Mekanisme kuuvahki berbentuk unik yang terbuat dari logam bekas dan bantalan mekanisme. Sepertinya karena preferensi penciptanya, sebagian karakteristik penampilannya ditandai dengan \"burung bebek\".\nKekuatan dan ketahanannya terhadap kerusakan sebanding dengan persenjataan perang milik Fatui yang paling canggih ... Meski demikian, mekanisme ini tetap hanya merupakan bebek mainan yang hanya dapat meninju lawannya dengan sangat keras. Preferensi seorang pencipta akan selalu menentukan penampilan hasil karyanya, begitu pula tanah liat yang tidak memiliki wewenang untuk mempertanyakan pilihan cetakan yang digunakan penciptanya. Dunia di bawah bulan telah lama dipahat menjadi bentuk yang dianggap biasa oleh orang-orang, tetapi di mata penduduk aslinya, bentuk ini pasti seperti bebek aneh itu, yang dibentuk oleh preferensi aneh sang pencipta.\nTentu saja, pelayan berambut biru itu tidak akan pernah mengatakan hal-hal di atas kepada nyonya pemilik Bengkel Krumkake. Bagaimanapun juga, bebek cukup menggemaskan, terutama jika dibandingkan dengan aspek dunia pada saat ini.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Precision Kuuvahki Stamping Die",
+      "Vajrada Amethyst Gemstone",
+      "Vajrada Amethyst Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Gastrobot_01.png"
+  },
+  {
+    "id": "lava-dragon-statue",
+    "name": "Lava Dragon Statue",
+    "nameEn": "Lava Dragon Statue",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Mistis",
+    "title": "Bentuk Akhir Hati Batu Api yang Mengalir",
+    "description": "Monster yang dapat terus menghasilkan energi panas untuk mempertahankan status aktifnya.\nKonon, monster yang memanfaatkan lava sebagai inti tubuhnya adalah produk sampingan dari penelitian yang berbeda mengenai Mekanisme Sumber. Penelitian mereka adalah, apakah api purba dapat digunakan untuk menciptakan ras baru yang didasarkan oleh manusia. Namun, penelitian ini jelas tidak berhasil. Karena setelah sang pemangsa turun dari takhta mereka di atas langit, api-api purba ini hanya dapat melahirkan monster yang hidup, tapi hanya seperti cangkang kosong tanpa kesadaran.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Sparkless Statue Core",
+      "Agnidus Agate Gemstone",
+      "Agnidus Agate Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_LavaTitan.png"
+  },
+  {
+    "id": "legatus-golem",
+    "name": "Legatus Golem",
+    "nameEn": "Legatus Golem",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Mistis",
+    "title": "Legatus dari Legion Athanatoi",
+    "description": "Golem berbentuk manusia setengah kuda yang terbuat dari marmer dan kuningan. Darah Ichor mengalir di balik wujudnya yang keras itu. Sambil berdiri tegak sebagai sang pemimpin pasukan, golem ini siap menginjak siapa pun yang berani mempertanyakan kehormatannya.\nPeradaban yang kini telah tenggelam dulunya percaya bahwa perang itu mirip seperti lagu, sebuah seni yang mengikuti ritme tertentu. Maka dari itu sang pemimpin pasukan bisa disamakan seperti seorang dirigen, membawa pedang dan perisai layaknya senar dan rangka dari sebuah lira.\n\"Perang adalah pengorbanan yang tak terelakkan demi mencapai kedamaian dunia\". Begitulah ucap Harmost, yang pernah memimpin pasukan para golem untuk menguasai seluruh lautan tinggi.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Fragment of a Golden Melody",
+      "Agnidus Agate Gemstone",
+      "Agnidus Agate Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Golem_Centaur.png"
+  },
+  {
+    "id": "lord-of-the-hidden-depths-whisperer-of-nightmares",
+    "name": "Lord of the Hidden Depths: Whisperer of Nightmares",
+    "nameEn": "Lord of the Hidden Depths: Whisperer of Nightmares",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Abyss",
+    "title": "Lord of the Hidden Depths: Whisperer of Nightmares",
+    "description": "Makhluk Abyss yang merayap melalui celah di kedalaman tersembunyi, diam-diam mengawasi dunia ini. Bentuknya yang menyeramkan dan tanpa wajah konon hanyalah sebuah proyeksi, sementara wujud aslinya hanya ada sebagai massa kekuatan Abyss murni yang tak berbentuk.\nBahkan para penyusup yang berusaha menguasai dunia ini harus mematuhi aturannya sampai batas tertentu. Kecuali langit terbelah dan pertahanan bumi runtuh, makhluk dari kumpulan bintang yang kehilangan kampung halamannya ini tidak bisa berbuat banyak selain berdiam di pinggiran dunia, membisikkan kegilaan mereka ke alam ini, tapi usaha mereka untuk meresap ke dalam berakhir sia-sia ... Tapi berapa lama stabilitas dan keteraturan ini benar-benar bisa bertahan?",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Remnant of the Dreadwing",
+      "Vajrada Amethyst Gemstone",
+      "Vajrada Amethyst Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Lloigor_Primo.png"
+  },
+  {
+    "id": "maguu-kenki",
+    "name": "Maguu Kenki",
+    "nameEn": "Maguu Kenki",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Automaton",
+    "title": "Robot Canggih: Boneka Pendekar Pedang",
+    "description": "Robot pendekar pedang yang patuh.\nSepertinya tidak bisa dan tidak memiliki keinginan untuk berbicara, tapi hanya ingin berkomunikasi menggunakan pedang.\nKonon mesin ini dibuat menggunakan memori milik guru generasi pertama dari suatu sekolah pedang. Tapi mesin ini tiba-tiba rusak, hilang kendali, dan akhirnya ditelantarkan.\nSebagian orang menyanyikan lagu tentang roh pedang yang bersemayam di tempat peristirahatan terakhir mesin ini, sedangkan wajah seram yang menjaganya sepertinya terinspirasi dari Oni ganas yang terkenal di zamannya dulu.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Marionette Core",
+      "Vayuda Turquoise Gemstone",
+      "Vayuda Turquoise Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Samurai_Ningyo.png"
+  },
+  {
+    "id": "millennial-pearl-seahorse",
+    "name": "Millennial Pearl Seahorse",
+    "nameEn": "Millennial Pearl Seahorse",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Mistis",
+    "title": "Nameless Lord of the Great Lake",
+    "description": "Salah satu dari dua penguasa yang berada di puncak Fontemer Aberrant.\nPenyair dan penulis sering menyatakannya sebagai kebanggaan dan keagungan karena kecenderungannya yang menyendiri. Namun alasan sesungguhnya di balik deskripsi pujian tersebut adalah tubuhnya yang anggun dan ramping. Karena itu, ia adalah \"Pearl Seahorse\", sedangkan penguasa dari Armored Crab adalah \"Emperor\".\nDalam legenda dan rumor Fontaine, perang brutal pernah terjadi di antara Fontemer Aberrant, sampai pada akhirnya yang tersisa tinggallah \"Millennial Pearl Seahorse\" dan \"Emperor of Fire and Iron\" yang membagi danau besar menjadi dua wilayah kekuasaan: satu memerintah di utara, satunya lagi di selatan. Dalam \"Lagu Dobharcu\", penulis menggambarkan kondisi pascaperang: Hunter's Ray hebat yang dikenal sebagai raja badai mengaduk ombak besar dalam proses kematiannya, menyebabkan apa yang sekarang orang kenal sebagai \"periode banjir pertama\" ....\nTentu saja, semua ini tidak ubahnya imajinasi romantis orang-orang yang tak rela menerima kenyataan dunia yang hambar tanpa legenda. Fontemer Aberrant sebenarnya hanyalah hewan air yang sederhana. Mereka tidak memiliki wilayah kekuasaan maupun kerajaan yang runtuh. Mereka pun tidak punya kata-kata yang menyanjung, maupun mengutuk.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Fontemer Unihorn",
+      "Vajrada Amethyst Gemstone",
+      "Vajrada Amethyst Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_SeaHorse_Primo_Electric.png"
+  },
+  {
+    "id": "oceanid",
+    "name": "Oceanid",
+    "nameEn": "Oceanid",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Elemental",
+    "title": "Acaste of Loch",
+    "description": "Bentuk kehidupan yang tercipta dari elemen Hydro yang terkondensasi dengan kemurnian luar biasa, sering ditemukan di badan air.\nAda yang mengatakan bahwa ketika badan air menjadi lebih murni, elemen Hydro di dalamnya bertambah banyak dan menyebabkan Oceanid tumbuh lebih kuat. Sebagian orang juga berpendapat bahwa Oceanid dulunya adalah makhluk laut yang datang dari tempat nan jauh seraya membawa pecahan Dewa yang sudah lama mati ke berbagai penjuru dunia ini. Mungkin mereka melakukan ini agar cinta Dewa itu dapat terbagi ke seluruh dunia melalui seluruh aliran air yang ada...",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Cleansing Heart",
+      "Varunada Lazurite Gemstone",
+      "Varunada Lazurite Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Oceanid.png"
+  },
+  {
+    "id": "perpetual-mechanical-array",
+    "name": "Perpetual Mechanical Array",
+    "nameEn": "Perpetual Mechanical Array",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Automaton",
+    "title": "Perpetual Resonance SI/Ald",
+    "description": "Mesin yang aneh dan asing.\nMenurut legenda, mesin ini dulunya adalah mesin perang peninggalan sebuah bangsa yang telah hancur. Mesin yang terdiri dari beberapa bagian berbeda ini bisa beradaptasi dengan lingkungan pertarungan dan melancarkan berbagai jenis serangan.\nBentuknya yang menyerupai kubus memiliki sedikit kemiripan dengan Elemental Hypostasis.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Perpetual Heart",
+      "Shivada Jade Gemstone",
+      "Shivada Jade Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Apparatus_Perpetual.png"
+  },
+  {
+    "id": "primo-geovishap",
+    "name": "Primo Geovishap",
+    "nameEn": "Primo Geovishap",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Mistis",
+    "title": "Geo Dragon Who Once Raged With the King",
+    "description": "Setelah hidup selama bertahun-tahun, Geovishap raksasa yang kuat ini bisa beradaptasi dengan perubahan elemen di sekitarnya.\nMenurut legenda rakyat, \"bencana naga\" yang telah menghancurkan Tianqiu Valley telah membuat Geovishap dan Primo Geovishap kabur dan berlindung di dalam tanah, sambil menunggu saat yang tepat untuk bangkit sekali lagi...",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Juvenile Jade",
+      "Prithiva Topaz Gemstone",
+      "Prithiva Topaz Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Drake_Primo_Rock.png"
+  },
+  {
+    "id": "pyro-hypostasis",
+    "name": "Pyro Hypostasis",
+    "nameEn": "Pyro Hypostasis",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Elemental",
+    "title": "Ayin",
+    "description": "Code Name: Ayin. Entitas Pyro dengan kemurnian tinggi.\nMenurut para peneliti, Elemental Hypostasis memiliki hubungan erat dengan anomali di nadi elemen sekitar. Tapi apakah kemunculan Elemental Hypostasis yang memengaruhi nadi elemen, atau Energi Elemental yang menciptakan Elemental Hypostasis? Masih belum ada yang bisa memberikan jawaban pasti.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Smoldering Pearl",
+      "Agnidus Agate Gemstone",
+      "Agnidus Agate Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Effigy_Fire.png"
+  },
+  {
+    "id": "pyro-regisvine",
+    "name": "Pyro Regisvine",
+    "nameEn": "Pyro Regisvine",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Mistis",
+    "title": "Raging Fireflower",
+    "description": "Tanaman merambat raksasa yang telah menyerap api kuno yang mengamuk di Ley Line.\nTerlihat gelisah, seolah dipenuhi dengan amukan yang tak ada habisnya.\nPenyair, penyanyi, dan bahkan para akademisi percaya bahwa elemen juga mengandung emosi dan harapan. Jika ini benar, maka orang hanya bisa bertanya-tanya emosi apa yang menyebabkan Pyro Regisvine terbakar selamanya, seperti ingin bebas dari kekangan dunia...",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Everflame Seed",
+      "Agnidus Agate Gemstone",
+      "Agnidus Agate Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Regisvine_Fire.png"
+  },
+  {
+    "id": "radiant-moonfly",
+    "name": "Radiant Moonfly",
+    "nameEn": "Radiant Moonfly",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Mistis",
+    "title": "Radiant Moonfly",
+    "description": "Kekuatan kuno bulan menembus sayap ilusi, monster berbentuk kupu-kupu itu menari di bawah sinar bulan.\nMenurut teori evolusi, setelah kekuatan ganas dan primitif itu dijinakkan oleh penguasa langit, monster jenis ini seharusnya tidak dapat mempertahankan ukuran seperti ini dan akan berubah menjadi lebih kecil dan lebih rapuh. Namun, anugerah cahaya bulan memungkinkannya menjelajahi dunia dalam kondisi terkuatnya, menunjukkan sisa-sisa dunia lama yang pernah diterangi oleh bulan kuno kepada semua orang.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Lightbearing Scale-Feather",
+      "Nagadus Emerald Gemstone",
+      "Nagadus Emerald Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Magbeast_Pergesa.png"
+  },
+  {
+    "id": "radiant-moongecko",
+    "name": "Radiant Moongecko",
+    "nameEn": "Radiant Moongecko",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Mistis",
+    "title": "Radiant Moongecko",
+    "description": "Monster kuno yang merindukan cahaya bulan dan bermukim jauh di kedalaman bebatuan.\nTubuhnya mengkristal karena akumulasi kuuvahki yang perlahan, sehingga membentuk segmen rumit yang menyerupai komponen mekanis. Bagian-bagian ini dapat berubah menjadi duri batu untuk menyerang musuh.\nAda pelajar yang menganggap bahwa nenek moyang kadal aneh ini awalnya hidup di permukaan, tetapi ribuan tahun perubahan geologis memaksa mereka untuk menggali ke bawah tanah. Sejak saat itu, mereka hidup dalam kegelapan selama generasi yang tak terhitung jumlahnya. Meski ingatan mereka akan cahaya bulan yang sesungguhnya telah memudar, naluri mereka tetap eksis dan mendorong mereka untuk memakan bebatuan dan tanah yang diselimuti cahaya bulan untuk melestarikan garis keturunan mereka hanya pada malam bulan purnama.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Prismatic Severed Tail",
+      "Prithiva Topaz Gemstone",
+      "Prithiva Topaz Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Magbeast_Gecko.png"
+  },
+  {
+    "id": "rimebiter-bathysmal-vishap",
+    "name": "Rimebiter Bathysmal Vishap",
+    "nameEn": "Rimebiter Bathysmal Vishap",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Mistis",
+    "title": "Deep Sea-Dwelling Beast",
+    "description": "Vishap yang hidup di bawah dasar laut. Karena pembagian kerja dalam komunitas, muncul vishap dengan wujud Cryo.\nKedatangan manusia menyebabkan perselisihan dan menyebabkan evolusi pada Bathysmal Vishap. Sama seperti semut yang menghasilkan wujud yang berbeda karena memiliki jenis kelamin dan pembagian kerja yang berbeda. Para vishap ini lebih kuat dari Bathysmal Vishap yang biasa.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Dragonheir's False Fin",
+      "Shivada Jade Gemstone",
+      "Shivada Jade Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Drake_Deepsea_Ice.png"
+  },
+  {
+    "id": "ruin-serpent",
+    "name": "Ruin Serpent",
+    "nameEn": "Ruin Serpent",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Automaton",
+    "title": "Excavator: SI/Glp",
+    "description": "Mesin otonom kuno dengan bentuk yang aneh.\nKonon katanya mesin ini adalah alat berat peninggalan sebuah bangsa yang telah hancur. Struktur gerigi di bagian \"kepala\"-nya dapat menggali bebatuan yang paling keras dengan mudah. Kalau memang demikian, maka mesin ini tentu mampu menggali terowongan bawah tanah yang tersambung ke seluruh benua, yang dapat dengan mudah digunakan sebagai jalur mobilisasi serdadu bangsa pemiliknya.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Runic Fang",
+      "Prithiva Topaz Gemstone",
+      "Prithiva Topaz Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Nithhoggr_None.png"
+  },
+  {
+    "id": "secret-source-automaton-configuration-device",
+    "name": "Secret Source Automaton: Configuration Device",
+    "nameEn": "Secret Source Automaton: Configuration Device",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Automaton",
+    "title": "Ancient Ruins Constructor",
+    "description": "Mesin manufaktur dari reruntuhan kuno. Para pemilik reruntuhan kuno menggunakan mesin yang bisa berubah bentuk ini untuk melakukan berbagai jenis pekerjaan manufaktur. Jadi, mereka tetap bisa membangun kota-kota yang luar biasa meski berada di lingkungan ekstrem seperti di dalam gunung berapi.\nSelain itu, sepertinya mesin ini juga digunakan sebagai senjata. Peradaban kuno itu memang telah lama menghilang, tapi di bawah kendali oleh ukiran emas, mesin yang berbentuk seperti cakar raksasa ini masih tetap bisa terlibat dalam pertempuran sesuai dengan instruksi yang ditetapkan sebelumnya.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Gold-Inscribed Secret Source Core",
+      "Vajrada Amethyst Gemstone",
+      "Vajrada Amethyst Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_DragonClaw.png"
+  },
+  {
+    "id": "secret-source-automaton-overseer-device",
+    "name": "Secret Source Automaton: Overseer Device",
+    "nameEn": "Secret Source Automaton: Overseer Device",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Automaton",
+    "title": "Ancient Ruins Master Terminal",
+    "description": "Sebuah mesin pengendali dari reruntuhan kuno.\nPada zaman kuno, bangsa-bangsa yang hebat menyisihkan sebagian kekuatan mereka untuk kecerdasan yang terbuat dari Phlogiston demi mengelola kota-kota raksasa mereka. Mesin-mesin ini mempunyai misi untuk mengatur kota-kota di daratan dengan segala mekanisme yang mereka miliki. Kini, peradaban kuno itu telah lama musnah oleh api peperangan melawan bangsa-bangsa yang baru. Mesin pengendali yang pernah memiliki kecerdasan tinggi ini pun kini hanya bisa menjalankan perintah yang paling sederhana.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Secret Source Airflow Accumulator",
+      "Varunada Lazurite Gemstone",
+      "Varunada Lazurite Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_DragonCollar.png"
+  },
+  {
+    "id": "setekh-wenut",
+    "name": "Setekh Wenut",
+    "nameEn": "Setekh Wenut",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Mistis",
+    "title": "Raja Terakhir yang Menggemparkan Butiran Pasir",
+    "description": "Predator tanpa mata dari kedalaman padang pasir yang menggunakan suara dan getaran untuk mencari mangsanya.\nLegenda mengatakan bahwa di masa lalu sebelum konsep waktu telah ada, tanah yang mereka kuasai dipenuhi oleh rerumputan harum dan pohon-pohon yang raksasa. Mereka serta keturunannya melalui tanah basah seperti ikan yang berenang di dalam air.\nSetelah ribuan tahun berlalu, anugerah yang diberikan oleh langit membuat tanah berubah menjadi pasir dan menyebabkan banyak makhluk ini menjadi punah. Cabang dari spesies mereka masih tetap mampu bertahan hidup dengan melakukan adaptasi ke kehidupan yang lebih mengarah ke tanah, dan dikenal sebagai \"Wenut\".\nBeberapa penduduk padang pasir masih percaya dengan keliru bahwa Wenut adalah titik akhir dari siklus hidup Quicksand Eel, mungkin karena adanya kesamaan yang sekilas antara perilaku kedua spesies ini.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Pseudo-Stamens",
+      "Vayuda Turquoise Gemstone",
+      "Vayuda Turquoise Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Sandworm.png"
+  },
+  {
+    "id": "solitary-suanni",
+    "name": "Solitary Suanni",
+    "nameEn": "Solitary Suanni",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Mistis",
+    "title": "Penguasa Pegunungan Kuno",
+    "description": "Hewan mistis yang elegan dan agung, hanya bermukim di kedalaman gunung yang diselimuti kekuatan Adeptus.\nSejak dulu kala, hewan mistis ini sudah dianggap sebagai pertanda keberuntungan, dan pilihannya untuk tetap hidup jauh dari warna-warni dunia fana sudah dipuja-puja oleh para intelektual dari generasi demi generasi. Dalam legenda kuno Lembah Chenyu, pemimpin Suanni ini dipanggil sebagai Mountain Lord (Penguasa Gunung) dan dianggap memiliki posisi yang sama dengan Adeptus.\nAda juga yang mengatakan kalau Xuanwen Beast yang menjelajah di gunung sekarang ini merupakan keturunan Suanni. Tapi karena sulit untuk meneruskan garis keturunan yang agung ini, ia berubah menjadi binatang buas. Meski ini bertolak belakang dengan teori lain tentang asal mula Xuanwen Beast, ada beberapa catatan yang menunjukkan bahwa kemunculan Suanni sering didampingi oleh Xuanwen Beast dalam jumlah besar.\nDi zaman sekarang, Tarian Wushou yang terkenal di Lembah Chenyu berasal dari gerakan Solitary Suanni. Tapi karena tidak banyak orang yang pernah melihat makhluk yang sebenarnya, kebanyakan orang hanya berimajinasi tentang bentuknya. Setelah perubahan dan interpretasi seni yang berbeda selama ribuan tahun, kostum kepala untuk Tarian Wushou akhirnya menjadi model yang sekarang ini.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Cloudseam Scale",
+      "Vayuda Turquoise Gemstone",
+      "Vayuda Turquoise Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Hermit.png"
+  },
+  {
+    "id": "super-heavy-landrover-mechanized-fortress",
+    "name": "Super-Heavy Landrover: Mechanized Fortress",
+    "nameEn": "Super-Heavy Landrover: Mechanized Fortress",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Fatui",
+    "title": "Mesin Perang Segala Medan",
+    "description": "Mekanisme super berat yang dikembangkan bersama oleh Kantor Persenjataan Kekaisaran dan Biro Desain Eksperimental Kuuvahki, disebut sebagai Tipe Drzislav dalam dokumen internal.\nTujuan awalnya sepertinya adalah untuk menciptakan perangkat transportasi umum segala medan yang bisa digunakan untuk mengangkut barang-barang. Oleh sebab itu, ditambahkan dengan alat pemotong dan penggali. Namun model produksi massal di kemudian hari dimodifikasi menjadi versi militer yang dilengkapi dengan senjata berat.\nSoalnya, dalam dunia di bawah rembulan, bahkan rencana paling sempurna dan suci pun akan menyimpang dari niat awalnya. Apalagi mesin tak sempurna yang diciptakan oleh manusia hanya dengan secuil kebaikannya.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Cyclic Military Kuuvahki Core",
+      "Agnidus Agate Gemstone",
+      "Agnidus Agate Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Fatuimecha_AMP.png"
+  },
+  {
+    "id": "tenebrous-papilla-type-i",
+    "name": "Tenebrous Papilla: Type I",
+    "nameEn": "Tenebrous Papilla: Type I",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Abyss",
+    "title": "Tanaman Fantasi Kehampaan",
+    "description": "Monster Abyssal yang datang dari dunia terdistorsi yang gelap, memiliki bentuk seperti tanaman.\nMonster-monster yang terdistorsi ini mampu menyusup jauh ke dalam perut bumi, mengekstrak memori untuk ditiru dan dikendalikan. Melalui proses distorsi memori masa lalu ke dalam bentuk yang lebih abstrak dan kotor, mereka perlahan-lahan semakin dekat ke inti Irminsul dan mengancam untuk merusak keberadaannya. Dikatakan bahwa mereka bekerja terus-menerus untuk merusak banyak warna cahaya dan hanya menyisakan informasi yang gelap gulita. Hipotesis semacam itu tampaknya diperkuat oleh bukti dari cabang-cabang yang mereka ulurkan ke luar, seolah-olah ingin menembus kekosongan itu sendiri ....",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Ensnaring Gaze",
+      "Agnidus Agate Gemstone",
+      "Agnidus Agate Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_TheAbyss_Dendrite.png"
+  },
+  {
+    "id": "thunder-manifestation",
+    "name": "Thunder Manifestation",
+    "nameEn": "Thunder Manifestation",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Makhluk Elemental",
+    "title": "Stormy Resentment",
+    "description": "Makhluk Electro yang abnormal. Meski dari luar terlihat mirip dengan Oceanid, namun makhluk ini tidak memiliki kepintaran atau ingatan seperti Oceanid.\nYang menggerakkan Thunder Manifestation justru adalah rasa amarah yang lebih primitif dan murni.\nDikatakan bahwa makhluk semacam ini hanya akan menyambar bagai petir di tempat yang memiliki kebencian kuat, seperti Amakumo Peak yang terpecah-pecah dan diselimuti awan petir. Selama kebencian di tanah itu berlanjut, gemuruh guntur juga tidak akan pernah reda.",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Storm Beads",
+      "Vajrada Amethyst Gemstone",
+      "Vajrada Amethyst Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Raijin.png"
+  },
+  {
+    "id": "watcher-fallen-vigil",
+    "name": "Watcher: Fallen Vigil",
+    "nameEn": "Watcher: Fallen Vigil",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Automaton",
+    "title": "Yang Matanya Terbuka",
+    "description": "Konstruksi bayangan yang terlahir dari luapan makhluk purba perkasa, Watcher yang pernah tinggal di angkasa tertinggi, namun dijatuhkan ke dunia karena membuka matanya.\nSang Watcher hanya bisa berjaga di Pillar Hall of the World dalam diam. Semua pertanyaan yang melampaui maksud yang sudah ditentukan ini dianggap sebagai dosa tak terampuni, sama seperti pencarian kehancuran dunia itu sendiri.\nSebagai penguasa menara pengawas dunia, dia memiliki otoritas yang diberikan oleh penciptanya, untuk memperbaiki semua \"inovasi\" dan \"evolusi\". Setelah melewati berbagai kebodohan, dia akhirnya memilih untuk membuka matanya dan menghadapi kebohongan dan kebenaran dunia, namun tindakan ini bertentangan dengan kehendak penciptanya.\nSang Watcher tidak tahu kenapa penciptanya pergi. Hanya hukuman abadi yang tersisa, memerangkapnya dalam celah-celah yang membeku ....",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Plume of the Fallen Watcher",
+      "Prithiva Topaz Gemstone",
+      "Prithiva Topaz Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Watcher_Primo_01.png"
+  },
+  {
+    "id": "wayward-hermetic-spiritspeaker",
+    "name": "Wayward Hermetic Spiritspeaker",
+    "nameEn": "Wayward Hermetic Spiritspeaker",
+    "bossKind": "world",
+    "bossKindLabel": "World Boss",
+    "categoryText": "Kelompok Manusia Lainnya",
+    "title": "Imam yang Mengasingkan Diri",
+    "description": "Seorang imam dari suku \"Penguasa Angin Malam\" yang hidup menyendiri di alam liar sambil mengasah ilmunya. Konon dia mendapatkan perlindungan dari Wayob Penguasa Angin Malam, sehingga dia memiliki kekuatan Spiritspeaking yang lebih kuat daripada para imam dan shaman biasa. Kekuatan seperti ini adalah berkah sekaligus kutukan, karena awalnya ia tidak bisa mengendalikan kekuatan ini, karena itulah dia memutuskan untuk berlatih sendirian di luar suku. Meskipun sekarang sudah mampu menguasainya, tapi dia tetap memutuskan untuk hidup menyendiri karena terbiasa, orang-orang pun menyebut dirinya sebagai orang yang tidak suka bersosialisasi dan terkucil. Tapi ada rumor beredar bahwa jika ada orang yang datang untuk meminta panduan darinya, dia tidak ragu untuk mengajarinya. Tapi tentu saja dengan caranya sendiri ....",
+    "rewards": [
+      "Adventure EXP",
+      "Mora",
+      "Companionship EXP",
+      "Talisman of the Enigmatic Land",
+      "Shivada Jade Gemstone",
+      "Shivada Jade Chunk"
+    ],
+    "iconUrl": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_TribalWarrior_Udugan.png"
+  }
+]

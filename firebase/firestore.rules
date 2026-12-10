@@ -1,0 +1,27 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Teori Komunitas: publik boleh baca yang sudah disetujui, kirim baru dengan status wajib 'pending'
+    match /community_lore/{docId} {
+      allow read: if resource.data.status == 'approved' || request.auth != null;
+      allow create: if request.resource.data.status == 'pending'
+                    && request.resource.data.title is string
+                    && request.resource.data.title.size() >= 5
+                    && request.resource.data.title.size() <= 200
+                    && request.resource.data.content is string
+                    && request.resource.data.content.size() >= 20;
+      // Moderasi (approve/reject/delete) hanya untuk admin yang terautentikasi di Firebase Auth
+      allow update, delete: if request.auth != null;
+    }
+
+    // Komentar Lore: publik boleh baca & tambah komentar dengan batas panjang wajar
+    match /lore_comments/{commentId} {
+      allow read: if true;
+      allow create: if request.resource.data.content is string
+                    && request.resource.data.content.size() >= 2
+                    && request.resource.data.content.size() <= 2000;
+      allow update: if request.resource.data.diff(resource.data).affectedKeys().hasOnly(['likesCount', 'replies']);
+      allow delete: if request.auth != null;
+    }
+  }
+}

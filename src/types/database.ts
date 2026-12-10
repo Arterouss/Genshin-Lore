@@ -1,5 +1,11 @@
 export type WeaponType = "Sword" | "Claymore" | "Polearm" | "Bow" | "Catalyst";
 
+export interface CharacterAscensionMaterial {
+  name: string;
+  category: string;
+  iconUrl: string;
+}
+
 export interface CharacterInfo {
   id: string;
   name: string;
@@ -14,6 +20,7 @@ export interface CharacterInfo {
   summary: string;
   loreDescription: string;
   iconUrl?: string;
+  ascensionMaterials?: CharacterAscensionMaterial[];
 }
 
 export interface WeaponInfo {
@@ -85,4 +92,41 @@ export interface QuestItemInfo {
   description: string;
   historicalSignificance: string;
   iconUrl?: string;
+}
+
+export interface ArtifactPiece {
+  slot: "flower" | "plume" | "sands" | "goblet" | "circlet" | string;
+  slotLabel: string;
+  name: string;
+  relicText: string;
+  description: string;
+  story: string;
+  iconUrl: string;
+}
+
+export interface ArtifactSetInfo {
+  id: string;
+  name: string;
+  nameEn: string;
+  rarityList: number[];
+  maxRarity: number;
+  minRarity: number;
+  effect1Pc?: string;
+  effect2Pc?: string;
+  effect4Pc?: string;
+  iconUrl: string;
+  pieces: ArtifactPiece[];
+}
+
+export interface BossInfo {
+  id: string;
+  name: string;
+  nameEn: string;
+  bossKind: "weekly" | "world";
+  bossKindLabel: string;
+  categoryText: string;
+  title: string;
+  description: string;
+  rewards: string[];
+  iconUrl: string;
 }

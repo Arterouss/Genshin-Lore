@@ -18,15 +18,26 @@ import {
   Scroll,
   Headphones,
   UserCheck,
-  ExternalLink
+  ExternalLink,
+  Search,
+  Bookmark,
+  Clock,
+  BookMarked,
+  Skull,
+  Crown,
 } from "lucide-react";
 import { useState, useRef, useEffect } from "react";
+import GlobalSearchModal from "./GlobalSearchModal";
+import { getBookmarks } from "@/lib/reader-prefs";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
   const [storyDropdownOpen, setStoryDropdownOpen] = useState(false);
   const [charDropdownOpen, setCharDropdownOpen] = useState(false);
   const [showDonateModal, setShowDonateModal] = useState(false);
+  const [searchModalOpen, setSearchModalOpen] = useState(false);
+  const [searchModalMode, setSearchModalMode] = useState<"search" | "bookmarks">("search");
+  const [bookmarkCount, setBookmarkCount] = useState(0);
   
   const storyDropdownRef = useRef<HTMLDivElement>(null);
   const charDropdownRef = useRef<HTMLDivElement>(null);
@@ -57,6 +68,26 @@ export default function Navbar() {
     };
     document.addEventListener("mousedown", handleClickOutside);
     return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, []);
+
+  // Global shortcut Ctrl+K / Cmd+K + sync bookmark count
+  useEffect(() => {
+    const syncBookmarks = () => setBookmarkCount(getBookmarks().length);
+    syncBookmarks();
+    window.addEventListener("teyvat-prefs-updated", syncBookmarks);
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        setSearchModalMode("search");
+        setSearchModalOpen((prev) => !prev);
+      }
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => {
+      window.removeEventListener("teyvat-prefs-updated", syncBookmarks);
+      window.removeEventListener("keydown", handleKeyDown);
+    };
   }, []);
 
   return (
@@ -168,6 +199,44 @@ export default function Navbar() {
                       <p className="text-[10px] text-parchment-muted">Khaenri&apos;ah &amp; Sejarah Kuno</p>
                     </div>
                   </Link>
+
+                  <div className="my-1.5 border-t border-gold-300/10" />
+
+                  <Link
+                    href="/timeline"
+                    onClick={() => setStoryDropdownOpen(false)}
+                    className="flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs text-parchment-dim hover:text-gold-200 hover:bg-celestia-800 transition-colors"
+                  >
+                    <Clock size={14} className="text-amber-300" />
+                    <div>
+                      <p className="font-semibold text-parchment">Timeline Sejarah Teyvat</p>
+                      <p className="text-[10px] text-parchment-muted">Urutan Era Purba s.d. Snezhnaya</p>
+                    </div>
+                  </Link>
+
+                  <Link
+                    href="/glosarium"
+                    onClick={() => setStoryDropdownOpen(false)}
+                    className="flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs text-parchment-dim hover:text-gold-200 hover:bg-celestia-800 transition-colors"
+                  >
+                    <BookMarked size={14} className="text-sky-300" />
+                    <div>
+                      <p className="font-semibold text-parchment">Faksi &amp; Glosarium</p>
+                      <p className="text-[10px] text-parchment-muted">Fatui, Hexenzirkel &amp; Istilah</p>
+                    </div>
+                  </Link>
+
+                  <Link
+                    href="/perpustakaan"
+                    onClick={() => setStoryDropdownOpen(false)}
+                    className="flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs text-parchment-dim hover:text-gold-200 hover:bg-celestia-800 transition-colors"
+                  >
+                    <Skull size={14} className="text-rose-300" />
+                    <div>
+                      <p className="font-semibold text-parchment">Perpustakaan &amp; Boss</p>
+                      <p className="text-[10px] text-parchment-muted">Kitab Terlarang &amp; 62 Boss</p>
+                    </div>
+                  </Link>
                 </div>
               )}
             </div>
@@ -209,7 +278,19 @@ export default function Navbar() {
                     <Database size={14} className="text-anemo" />
                     <div>
                       <p className="font-semibold text-parchment">Database Ensiklopedia</p>
-                      <p className="text-[10px] text-parchment-muted">126 Karakter &amp; 256 Senjata</p>
+                      <p className="text-[10px] text-parchment-muted">126 Karakter, 256 Senjata &amp; Item</p>
+                    </div>
+                  </Link>
+
+                  <Link
+                    href="/database?tab=artifacts"
+                    onClick={() => setCharDropdownOpen(false)}
+                    className="flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs text-parchment-dim hover:text-gold-200 hover:bg-celestia-800 transition-colors"
+                  >
+                    <Crown size={14} className="text-amber-300" />
+                    <div>
+                      <p className="font-semibold text-parchment">Set Artefak &amp; Lore 5 Bagian</p>
+                      <p className="text-[10px] text-parchment-muted">63 Set Artefak Lengkap</p>
                     </div>
                   </Link>
 
@@ -259,11 +340,42 @@ export default function Navbar() {
             </Link>
           </nav>
 
-          {/* ── Desktop Actions: Donate & Buat Lore ── */}
-          <div className="hidden lg:flex items-center gap-3">
+          {/* ── Desktop Actions: Global Search, Bookmarks, Donate & Buat Lore ── */}
+          <div className="hidden lg:flex items-center gap-2">
+            <button
+              onClick={() => {
+                setSearchModalMode("search");
+                setSearchModalOpen(true);
+              }}
+              className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-celestia-950/90 hover:bg-celestia-800 border border-gold-300/20 hover:border-gold-300/45 text-parchment-dim hover:text-gold-200 text-xs transition-all"
+              title="Pencarian Global Teyvat (Ctrl+K)"
+            >
+              <Search size={13} className="text-gold-300" />
+              <span className="hidden xl:inline">Cari...</span>
+              <kbd className="text-[10px] font-mono px-1.5 py-0.2 rounded bg-celestia-800 text-gold-300/90 border border-gold-300/20">
+                Ctrl K
+              </kbd>
+            </button>
+
+            <button
+              onClick={() => {
+                setSearchModalMode("bookmarks");
+                setSearchModalOpen(true);
+              }}
+              className="relative p-2 rounded-full bg-celestia-950/80 hover:bg-celestia-800 border border-gold-300/15 hover:border-gold-300/40 text-parchment-dim hover:text-gold-300 transition-all"
+              title="Daftar Bacaan Tersimpan & Lanjut Baca"
+            >
+              <Bookmark size={14} />
+              {bookmarkCount > 0 && (
+                <span className="absolute -top-1 -right-1 min-w-4 h-4 px-1 rounded-full bg-gold-400 text-celestia-950 text-[9px] font-black flex items-center justify-center">
+                  {bookmarkCount}
+                </span>
+              )}
+            </button>
+
             <button
               onClick={handleDonateClick}
-              className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-rose-500/40 bg-rose-500/10 hover:bg-rose-500/20 text-rose-300 hover:text-rose-200 text-xs font-semibold transition-all hover:scale-105 active:scale-95 shadow-sm"
+              className="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-rose-500/40 bg-rose-500/10 hover:bg-rose-500/20 text-rose-300 hover:text-rose-200 text-xs font-semibold transition-all hover:scale-105 active:scale-95 shadow-sm"
               title="Dukung pemeliharaan website Teyvat Lore"
             >
               <Heart size={14} className="text-rose-400 fill-rose-400/30" />
@@ -279,14 +391,26 @@ export default function Navbar() {
             </Link>
           </div>
 
-          {/* ── Mobile Hamburger Button ── */}
-          <button
-            onClick={() => setOpen(!open)}
-            className="lg:hidden p-2 text-parchment-dim hover:text-gold-300 rounded-lg hover:bg-celestia-800 transition-colors"
-            aria-label="Toggle navigation menu"
-          >
-            {open ? <X size={22} /> : <Menu size={22} />}
-          </button>
+          {/* ── Mobile Action & Hamburger Buttons ── */}
+          <div className="flex lg:hidden items-center gap-1.5">
+            <button
+              onClick={() => {
+                setSearchModalMode("search");
+                setSearchModalOpen(true);
+              }}
+              className="p-2 text-gold-300 hover:bg-celestia-800 rounded-lg transition-colors"
+              aria-label="Pencarian Global"
+            >
+              <Search size={19} />
+            </button>
+            <button
+              onClick={() => setOpen(!open)}
+              className="p-2 text-parchment-dim hover:text-gold-300 rounded-lg hover:bg-celestia-800 transition-colors"
+              aria-label="Toggle navigation menu"
+            >
+              {open ? <X size={22} /> : <Menu size={22} />}
+            </button>
+          </div>
         </div>
 
         {/* ── Mobile Drawer (Terpisah Rapi: Cerita vs Karakter) ── */}
@@ -342,6 +466,30 @@ export default function Navbar() {
                 <Compass size={14} className="text-purple-300" />
                 <span>World Lore &amp; Rahasia Dunia</span>
               </Link>
+              <Link
+                href="/timeline"
+                onClick={() => setOpen(false)}
+                className="flex items-center gap-2 text-xs text-parchment-dim hover:text-gold-200 py-1"
+              >
+                <Clock size={14} className="text-amber-300" />
+                <span>Timeline Sejarah Teyvat</span>
+              </Link>
+              <Link
+                href="/glosarium"
+                onClick={() => setOpen(false)}
+                className="flex items-center gap-2 text-xs text-parchment-dim hover:text-gold-200 py-1"
+              >
+                <BookMarked size={14} className="text-sky-300" />
+                <span>Faksi &amp; Glosarium Istilah</span>
+              </Link>
+              <Link
+                href="/perpustakaan"
+                onClick={() => setOpen(false)}
+                className="flex items-center gap-2 text-xs text-parchment-dim hover:text-gold-200 py-1"
+              >
+                <Skull size={14} className="text-rose-300" />
+                <span>Perpustakaan Kitab &amp; 62 Boss</span>
+              </Link>
             </div>
 
             {/* Block 2: Karakter & Database */}
@@ -363,7 +511,18 @@ export default function Navbar() {
               >
                 <div className="flex items-center gap-2">
                   <Database size={14} className="text-anemo" />
-                  <span>Database 126 Karakter &amp; 256 Senjata</span>
+                  <span>Database Karakter, Senjata &amp; Item</span>
+                </div>
+                <span>→</span>
+              </Link>
+              <Link
+                href="/database?tab=artifacts"
+                onClick={() => setOpen(false)}
+                className="flex items-center justify-between text-xs text-parchment-dim hover:text-gold-200 py-1"
+              >
+                <div className="flex items-center gap-2">
+                  <Crown size={14} className="text-amber-300" />
+                  <span>63 Set Artefak &amp; Lore 5 Bagian</span>
                 </div>
                 <span>→</span>
               </Link>
@@ -499,6 +658,12 @@ export default function Navbar() {
           </div>
         </div>
       )}
+      {/* Global Search & Bookmarks Modal (Ctrl+K) */}
+      <GlobalSearchModal
+        isOpen={searchModalOpen}
+        onClose={() => setSearchModalOpen(false)}
+        initialMode={searchModalMode}
+      />
     </>
   );
 }

@@ -1,0 +1,120 @@
+[
+  {
+    "id": "before-sun-and-moon",
+    "title": "Before Sun and Moon (Sebelum Matahari dan Bulan)",
+    "region": "Enkanomiya (Inazuma)",
+    "category": "Kitab Terlarang Kosmologi",
+    "volumes": "1 Jilid Utuh (5 Babak)",
+    "author": "Juru Tulis Kuno Enkanomiya",
+    "significance": "Sumber paling vital dalam seluruh lore Genshin Impact—kitab yang membuat Orobashi dihukum mati oleh Celestia karena membacanya.",
+    "summary": "Catatan sejarah paling tua tentang kedatangan The Primordial One (Phanes), penciptaan Empat Bayangan, perang 40 tahun melawan Tujuh Penguasa Naga, hingga jatuhnya Enkanomiya ke dasar laut.",
+    "keyExcerpts": [
+      "\"Ketika Doves membawa ranting pohon, Phanes sang Primordial One datang dengan mahkota dan sayap, terlahir dari sebutir telur, androgini dalam wujudnya.\"",
+      "\"Cangkang telur digunakan untuk memisahkan alam semesta dari mikrokosmos dunia agar umat manusia dapat bernapas di bawah kubah langit.\"",
+      "\"Pada tahun kegelapan, Yang Kedua (The Second Who Came) tiba, dan perang langit kembali pecah hingga tanah kami tenggelam ke kedalaman tanpa matahari.\""
+    ],
+    "loreAnalysis": "Buku ini membuktikan bahwa The Seven Archons bukanlah penguasa asli Teyvat, melainkan tatanan yang jauh lebih muda. Istaroth (Kairos / Bayangan Waktu) juga disebut secara eksplisit sebagai satu-satunya entitas langit yang tidak meninggalkan warga Enkanomiya saat mereka terisolasi di kegelapan."
+  },
+  {
+    "id": "the-boar-princess",
+    "title": "The Boar Princess (Putri Babi Hutan)",
+    "region": "Mondstadt",
+    "category": "Dongeng Alegori Hexenzirkel",
+    "volumes": "7 Jilid",
+    "author": "Andersdotter (Kode M — Hexenzirkel)",
+    "significance": "Meski tampak seperti dongeng anak-anak tentang kerajaan babi hutan, naskah ini penuh sindiran gelap tentang kutukan, pengorbanan, dan kebekuan abadi.",
+    "summary": "Mengisahkan Putri Babi Hutan yang baik hati melakukan perjalanan menuju dataran es demi menyelamatkan seekor anak serigala yang terperangkap dalam es keegoisan.",
+    "keyExcerpts": [
+      "\"Di negeri utara yang membeku oleh amarah badai, bahkan tawa paling hangat pun berubah menjadi serpihan kristal sunyi.\"",
+      "\"Untuk menyalakan api perjamuan persahabatan, dua sahabat paling bijak dan paling ramah rela mengorbankan diri mereka sendiri.\""
+    ],
+    "loreAnalysis": "Banyak teoretikus menghubungkan dongeng ciptaan penyihir M ini sebagai alegori sejarah kuno Mondstadt (Andrius/Boreas) sekaligus cara Hexenzirkel menyembunyikan sejarah agar tetap kebal dari penghapusan Irminsul."
+  },
+  {
+    "id": "pale-princess-six-pygmies",
+    "title": "The Pale Princess and the Six Pygmies",
+    "region": "Mondstadt / Lintas Wilayah",
+    "category": "Dongeng Alegori Rahasia",
+    "volumes": "7 Jilid (Tersebar & Terlarang)",
+    "author": "Anonim (Diincar Ordo Abyss)",
+    "significance": "Buku yang dicari-cari oleh Abyss Mage bahkan sejak Story Quest Lisa—sangat kuat diduga sebagai metafora sejarah Khaenri'ah, Five Sinners, dan Pangeran Cahaya.",
+    "summary": "Kisah Putri Pucat dari Kerajaan Cahaya Bulan dan Pangeran Cahaya yang dikhianati oleh Enam Kurcaci egois hingga sang Pangeran dibantai dan jiwanya terkurung di Hutan Gelap.",
+    "keyExcerpts": [
+      "\"Enam kurcaci merasa bersalah sekaligus tamak; alih-alih menolong sang pangeran dari cengkeraman Night Mother, mereka melarikan diri membawa potongan cahayanya.\"",
+      "\"Suatu hari nanti, Putri Pucat akan bangkit dari tidur panjangnya dan menuntut balas atas setiap pengkhianatan yang disembunyikan hutan malam.\""
+    ],
+    "loreAnalysis": "Paralelnya luar biasa kuat dengan tragedi Khaenri'ah: Enam Kurcaci sering dikaitkan dengan para Pendosa (Sinners) atau Tujuh Dewa/pengkhianat, sedangkan 'Night Mother' merujuk pada entitas penguasa Abyss."
+  },
+  {
+    "id": "perinheri",
+    "title": "Perinheri",
+    "region": "Fontaine / Khaenri'ah",
+    "category": "Kronik Dinasti Crimson Moon",
+    "volumes": "2 Jilid",
+    "author": "Arsiparis Kuno Fontaine",
+    "significance": "Kunci utama memahami Dinasti Crimson Moon (sebelum Dinasti Eclipse Khaenri'ah), panti asuhan eksperimen 'Descender', dan garis keturunan Arlecchino.",
+    "summary": "Kisah ksatria pengembara Perinheri yang tumbuh di panti asuhan gelap Khaenri'ah, tempat anak-anak dipaksa merangkak melewati perapian mati untuk melihat apakah mereka mampu menjadi 'orang luar yang melampaui dunia'.",
+    "keyExcerpts": [
+      "\"Ketika engkau merangkak melewati terowongan abu dan melihat Bulan Merah raksasa menatap balik padamu, maka engkau telah mati sekali dan lahir kembali.\"",
+      "\"Orang-orang yang meninggalkan tanah para dewa di Khaenri'ah tidak lagi dikutuk oleh langit—hanya mereka yang berdarah murni yang menanggung keabadian.\""
+    ],
+    "loreAnalysis": "Buku ini memperlihatkan bagaimana konsep House of the Hearth dan simbol mata bersilang Arlecchino berakar jauh ke zaman Dinasti Crimson Moon di Khaenri'ah kuno."
+  },
+  {
+    "id": "rex-incognito",
+    "title": "Rex Incognito (Penyamaran Sang Dewa Batu)",
+    "region": "Liyue",
+    "category": "Antologi Folklor Archon",
+    "volumes": "4 Jilid",
+    "author": "Pendongeng Pelabuhan Liyue",
+    "significance": "Memperlihatkan sisi humanis Morax (Zhongli) yang gemar menyamar menjadi berbagai kalangan manusia biasa jauh sebelum ia pensiun.",
+    "summary": "Kumpulan kisah pertemuan rakyat Liyue dengan sosok asing bermata emas—mulai dari wanita bangsawan, tukang giok tua, hingga cendekiawan bijak—yang diam-diam adalah Rex Lapis sendiri.",
+    "keyExcerpts": [
+      "\"Tidak peduli wujud apa yang ia kenakan—tua maupun muda, pria maupun wanita—keteguhan matanya selalu berkilau layaknya batu amber paling murni.\""
+    ],
+    "loreAnalysis": "Mengonfirmasi kemampuan perubahan wujud (shapeshifting) Morax serta kedekatannya dengan kehidupan sehari-hari rakyat Liyue selama ribuan tahun."
+  },
+  {
+    "id": "teyvat-travel-guide",
+    "title": "Teyvat Travel Guide (Panduan Wisata Teyvat)",
+    "region": "Mondstadt, Liyue, Inazuma",
+    "category": "Catatan Perjalanan Alice",
+    "volumes": "3 Jilid",
+    "author": "Alice (Ibu Klee — Hexenzirkel)",
+    "significance": "Memberi gambaran kepribadian eksentrik sekaligus mengerikan dari Alice—penyihir maha kuat yang santai meledakkan tebing demi pemandangan yang lebih rapi.",
+    "summary": "Buku panduan jalan-jalan jenaka namun penuh gagasan nekat dari Alice ketika menjelajahi Mondstadt, Liyue bersama Zhongli, dan Inazuma bersama Yae Miko.",
+    "keyExcerpts": [
+      "\"Tebing Starsnatch terlalu terjal untuk didaki wisatawan; aku sempat berencana meratakannya dengan bahan peledak, namun Jean melarangku dengan wajah panik.\"",
+      "\"Zhongli adalah pria paling kaku yang pernah kutemui, tetapi pengetahuannya tentang batu dan teh melampaui siapa pun di Liyue.\""
+    ],
+    "loreAnalysis": "Selain menghibur, catatan Alice menyimpan detail teknologi dunia lain (seperti konsep 'idol' yang ia kenalkan ke Barbara) dan membuktikan aksesnya keluar-masuk perbatasan Teyvat."
+  },
+  {
+    "id": "breeze-amidst-the-forest",
+    "title": "Breeze Amidst the Forest (Angin di Tengah Hutan)",
+    "region": "Mondstadt",
+    "category": "Sejarah & Balada",
+    "volumes": "3 Jilid",
+    "author": "Sejarawan Mondstadt",
+    "significance": "Menjelaskan pemberontakan melawan Decarabian, asal-usul Vennessa, dan kaitan sejarah Mondstadt dengan Dvalin serta Empat Angin.",
+    "summary": "Rangkuman sejarah berdirinya Mondstadt baru setelah runtuhnya menara angin Decarabian serta perjuangan para penyair menjaga kebebasan dari tirani bangsawan Lawrence.",
+    "keyExcerpts": [
+      "\"Dinding badai memang melindungi manusia dari serigala dingin, tetapi tidak ada satu pun burung yang sanggup bernyanyi di dalam sangkar.\""
+    ],
+    "loreAnalysis": "Menjadi dasar pemahaman atas ikatan emosional Venti dengan sahabat penyair tanpa nama yang wajah dan liranya ia warisi hingga hari ini."
+  },
+  {
+    "id": "scroll-of-streaming-song",
+    "title": "The Folio of Foliage & Kisah Gurun Raja Deshret",
+    "region": "Sumeru",
+    "category": "Kronik Gurun & Hutan",
+    "volumes": "3 Jilid",
+    "author": "Sarjana Kuno Akademiya",
+    "significance": "Mengurai persahabatan tragis antara Raja Deshret (Al-Ahmar), Dewi Bunga Nabu Malikata, dan Greater Lord Rukkhadevata.",
+    "summary": "Catatan puitis tentang masa keemasan oasis Ay-Khanoum sebelum kematian Dewi Bunga membuat Raja Deshret terobsesi menantang langit lewat Forbidden Knowledge.",
+    "keyExcerpts": [
+      "\"Di bawah langit gurun yang bermandikan emas, tiga sahabat bersulang dengan anggur delima, tak menyadari bahwa takdir telah menyiapkan perpisahan paling sunyi.\""
+    ],
+    "loreAnalysis": "Menjelaskan akar sejarah perpecahan budaya antara warga Hutan Hujan Sumeru dan kaum Eremite di padang pasir."
+  }
+]
