@@ -16,6 +16,7 @@ import {
   ChevronDown,
   Crown,
   Loader2,
+  SlidersHorizontal,
 } from "lucide-react";
 import charactersData from "@/data/database/characters.json";
 import type {
@@ -68,6 +69,7 @@ export default function DatabasePage() {
   const [activeTab, setActiveTab] = useState<TabKey>("characters");
   const [search, setSearch] = useState("");
   const [visibleCount, setVisibleCount] = useState<number>(36);
+  const [filtersOpen, setFiltersOpen] = useState(false);
 
   // Dynamic Lazy-Loaded Datasets per Tab (Menghemat beban JS & parsing awal di HP)
   const [weaponsList, setWeaponsList] = useState<WeaponInfo[] | null>(null);
@@ -351,8 +353,8 @@ export default function DatabasePage() {
         </p>
       </div>
 
-      {/* ── Tab Navigation (Dipisahkan secara Rapi & Lengkap) ── */}
-      <div className="flex flex-wrap items-center justify-center gap-2 mb-8 border-b border-gold-300/15 pb-4">
+      {/* ── Tab Navigation (Horizontal Swipe di HP, Wrap Rapi di Desktop) ── */}
+      <div className="flex overflow-x-auto no-scrollbar sm:flex-wrap sm:justify-center gap-2 mb-6 border-b border-gold-300/15 pb-4 -mx-4 px-4 sm:mx-0 sm:px-0">
         {[
           { key: "characters", label: "Karakter", icon: <Shield size={15} />, count: TAB_DEFAULT_COUNTS.characters },
           { key: "weapons", label: "Senjata", icon: <Swords size={15} />, count: weaponsList?.length ?? TAB_DEFAULT_COUNTS.weapons },
@@ -365,17 +367,17 @@ export default function DatabasePage() {
           <button
             key={tab.key}
             onClick={() => handleTabChange(tab.key as TabKey)}
-            className={`flex items-center gap-2 px-3.5 sm:px-4 py-2.5 rounded-xl font-semibold text-xs sm:text-sm transition-all shadow-sm ${
+            className={`shrink-0 flex items-center gap-2 px-3.5 sm:px-4 py-2.5 rounded-xl font-semibold text-xs sm:text-sm transition-colors shadow-sm ${
               activeTab === tab.key
-                ? "bg-gradient-to-r from-gold-500 to-gold-400 text-celestia-950 font-bold shadow-gold-500/20 scale-105"
-                : "bg-celestia-800/80 hover:bg-celestia-700/80 text-parchment-dim hover:text-gold-200 border border-gold-300/10"
+                ? "bg-gradient-to-r from-gold-400 to-gold-300 text-celestia-950 font-bold shadow-gold-500/20"
+                : "bg-celestia-800 hover:bg-celestia-750 text-parchment-dim hover:text-gold-100 border border-gold-300/15"
             }`}
           >
             {tab.icon}
-            <span>{tab.label}</span>
+            <span className="whitespace-nowrap">{tab.label}</span>
             <span
               className={`px-1.5 py-0.5 rounded-full text-[10px] ${
-                activeTab === tab.key ? "bg-celestia-950/25 text-celestia-950 font-black" : "bg-celestia-950 text-gold-300/80"
+                activeTab === tab.key ? "bg-celestia-950/25 text-celestia-950 font-black" : "bg-celestia-950 text-gold-300"
               }`}
             >
               {tab.count}
@@ -385,33 +387,51 @@ export default function DatabasePage() {
       </div>
 
       {/* ── Search & Filter Controls ── */}
-      <div className="bg-celestia-900/80 border border-gold-300/15 rounded-2xl p-4 sm:p-5 mb-8 shadow-xl backdrop-blur-sm">
-        <div className="flex flex-col md:flex-row gap-4 items-center justify-between">
-          {/* Search Bar */}
-          <div className="relative w-full md:w-80">
-            <Search size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-parchment-muted" />
-            <input
-              type="text"
-              value={search}
-              onChange={(e) => {
-                setSearch(e.target.value);
-                setVisibleCount(36);
-              }}
-              placeholder={`Cari nama, efek, atau deskripsi...`}
-              className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-celestia-950 border border-gold-300/20 text-parchment text-xs sm:text-sm placeholder:text-parchment-muted focus:outline-none focus:border-gold-400/60 transition-colors"
-            />
-            {search && (
+      <div className="bg-celestia-900/90 border border-gold-300/20 rounded-2xl p-3.5 sm:p-5 mb-7 shadow-xl backdrop-blur-sm">
+        <div className="flex flex-col md:flex-row gap-3 items-stretch md:items-center justify-between">
+          {/* Search Bar + Mobile Filter Toggle */}
+          <div className="flex items-center gap-2 w-full md:w-80">
+            <div className="relative flex-1">
+              <Search size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-parchment-muted" />
+              <input
+                type="text"
+                value={search}
+                onChange={(e) => {
+                  setSearch(e.target.value);
+                  setVisibleCount(36);
+                }}
+                placeholder={`Cari nama, efek, atau deskripsi...`}
+                className="w-full pl-10 pr-8 py-2.5 rounded-xl bg-celestia-950 border border-gold-300/25 text-parchment text-xs sm:text-sm placeholder:text-parchment-muted focus:outline-none focus:border-gold-300 transition-colors"
+              />
+              {search && (
+                <button
+                  onClick={() => setSearch("")}
+                  className="absolute right-2.5 top-1/2 -translate-y-1/2 text-parchment-muted hover:text-parchment p-1"
+                  aria-label="Hapus pencarian"
+                >
+                  <X size={14} />
+                </button>
+              )}
+            </div>
+
+            {activeTab !== "quest-items" && (
               <button
-                onClick={() => setSearch("")}
-                className="absolute right-3 top-1/2 -translate-y-1/2 text-parchment-muted hover:text-parchment"
+                type="button"
+                onClick={() => setFiltersOpen((prev) => !prev)}
+                className={`md:hidden inline-flex items-center gap-1.5 px-3 py-2.5 rounded-xl border text-xs font-bold shrink-0 transition-colors ${
+                  filtersOpen
+                    ? "bg-gold-400/20 border-gold-300/50 text-gold-200"
+                    : "bg-celestia-950 border-gold-300/20 text-parchment-dim"
+                }`}
               >
-                <X size={14} />
+                <SlidersHorizontal size={14} />
+                <span>Filter</span>
               </button>
             )}
           </div>
 
           {/* Tab Specific Filter Controls */}
-          <div className="flex flex-wrap items-center gap-2 w-full md:w-auto">
+          <div className={`${filtersOpen ? "flex" : "hidden"} md:flex flex-wrap items-center gap-2 w-full md:w-auto`}>
             {/* 1. FILTER KARAKTER */}
             {activeTab === "characters" && (
               <>
@@ -674,12 +694,12 @@ export default function DatabasePage() {
 
       {/* 1. TAB: CHARACTERS */}
       {activeTab === "characters" && (
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+        <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-5">
           {filteredCharacters.slice(0, visibleCount).map((c) => (
             <article
               key={c.id}
               onClick={() => setModalItem({ type: "characters", data: c })}
-              className="primogem-corner group cursor-pointer relative flex flex-col bg-scroll-800 border border-gold-300/15 rounded-xl overflow-hidden hover:border-gold-300/40 transition-all duration-300 hover:glow-gold"
+              className="primogem-corner group cursor-pointer relative flex flex-col bg-scroll-800 border border-gold-300/20 rounded-xl overflow-hidden hover:border-gold-300/50 transition-all duration-300 hover:glow-gold"
             >
               {/* Character Card Image */}
               <div className="relative w-full aspect-[16/11] overflow-hidden bg-celestia-950/90 border-b border-gold-300/15">
@@ -696,18 +716,18 @@ export default function DatabasePage() {
                     }
                   }}
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-scroll-800 via-transparent to-black/40 pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-scroll-800 via-transparent to-black/35 pointer-events-none" />
 
                 {/* ⭐ Star Rarity Badge in the TOP-LEFT of character photo */}
-                <div className="absolute top-2.5 left-2.5 z-10">
+                <div className="absolute top-2 left-2 z-10">
                   <span
-                    className={`inline-flex items-center gap-1.5 text-xs font-black px-2.5 py-1 rounded-lg border shadow-xl backdrop-blur-md transition-transform group-hover:scale-105 ${
+                    className={`inline-flex items-center gap-1 text-[10px] sm:text-xs font-black px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg border shadow-xl backdrop-blur-md ${
                       c.rarity === 5
-                        ? "bg-amber-950/90 text-gold-300 border-gold-400/80 shadow-[0_0_12px_rgba(229,186,105,0.4)]"
-                        : "bg-purple-950/90 text-purple-200 border-purple-400/80 shadow-[0_0_12px_rgba(198,123,242,0.4)]"
+                        ? "bg-amber-950/90 text-gold-300 border-gold-400/80"
+                        : "bg-purple-950/90 text-purple-200 border-purple-400/80"
                     }`}
                   >
-                    <span className="text-[10px] tracking-tight text-gold-300">
+                    <span className="hidden sm:inline text-[10px] tracking-tight text-gold-300">
                       {c.rarity === 5 ? "★★★★★" : "★★★★"}
                     </span>
                     <span>{c.rarity}★</span>
@@ -715,32 +735,32 @@ export default function DatabasePage() {
                 </div>
 
                 {/* Element Badge in TOP-RIGHT */}
-                <div className="absolute top-2.5 right-2.5 z-10 drop-shadow-md">
+                <div className="absolute top-2 right-2 z-10 drop-shadow-md">
                   <ElementBadge element={c.element} />
                 </div>
               </div>
 
-              <div className="p-5 flex flex-col gap-2.5 flex-1">
+              <div className="p-3 sm:p-5 flex flex-col gap-1.5 sm:gap-2.5 flex-1">
                 <h3
-                  className="text-parchment font-bold text-lg group-hover:text-gold-200 transition-colors"
+                  className="text-parchment font-bold text-sm sm:text-lg group-hover:text-gold-200 transition-colors line-clamp-1"
                   style={{ fontFamily: "Cinzel, Georgia, serif" }}
                 >
                   {c.name}
                 </h3>
-                <p className="text-xs text-gold-300/80 italic mb-1">{c.title}</p>
+                <p className="text-[11px] sm:text-xs text-gold-300/90 italic line-clamp-1">{c.title}</p>
 
-                <div className="text-xs text-parchment-muted space-y-1 mb-2">
-                  <p>📍 <span className="text-parchment-dim">{c.region}</span></p>
-                  <p>⚔️ <span className="text-parchment-dim">{c.weapon}</span></p>
-                  <p>🏛️ <span className="text-parchment-dim line-clamp-1">{c.affiliation}</span></p>
+                <div className="text-[11px] sm:text-xs text-parchment-muted space-y-0.5 sm:space-y-1 mb-1">
+                  <p className="truncate">📍 <span className="text-parchment-dim">{c.region}</span></p>
+                  <p className="truncate">⚔️ <span className="text-parchment-dim">{c.weapon}</span></p>
+                  <p className="hidden sm:block truncate">🏛️ <span className="text-parchment-dim">{c.affiliation}</span></p>
                 </div>
 
-                <p className="text-xs text-parchment-dim line-clamp-3 leading-relaxed mb-3 flex-1">
+                <p className="hidden sm:line-clamp-3 text-xs text-parchment-dim leading-relaxed mb-2 flex-1">
                   {c.summary}
                 </p>
 
-                <div className="pt-3 border-t border-gold-300/10 flex items-center justify-between text-xs text-gold-300 font-semibold">
-                  <span>Rincian Profil &amp; Lore</span>
+                <div className="mt-auto pt-2 sm:pt-3 border-t border-gold-300/10 flex items-center justify-between text-[11px] sm:text-xs text-gold-300 font-semibold">
+                  <span>Lihat Profil</span>
                   <span className="text-parchment-muted group-hover:text-gold-300 transition-colors">→</span>
                 </div>
               </div>
@@ -1260,12 +1280,19 @@ export default function DatabasePage() {
 
       {/* ── Detail Modal Dialog ── */}
       {modalItem && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md animate-fade-in">
-          <div className="bg-celestia-900 border border-gold-300/30 rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/80 backdrop-blur-md animate-fade-in"
+          onClick={() => setModalItem(null)}
+        >
+          <div
+            className="bg-celestia-900 border border-gold-300/35 rounded-2xl max-w-2xl w-full p-5 sm:p-8 shadow-2xl relative max-h-[88vh] overflow-y-auto"
+            onClick={(e) => e.stopPropagation()}
+          >
             {/* Close Button */}
             <button
               onClick={() => setModalItem(null)}
-              className="absolute top-5 right-5 text-parchment-muted hover:text-parchment p-1 rounded-lg hover:bg-celestia-800 transition-colors"
+              aria-label="Tutup jendela detail"
+              className="absolute top-4 right-4 text-parchment-dim hover:text-parchment p-1.5 rounded-lg bg-celestia-800/80 hover:bg-celestia-700 transition-colors"
             >
               <X size={20} />
             </button>

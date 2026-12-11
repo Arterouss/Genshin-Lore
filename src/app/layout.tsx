@@ -4,6 +4,7 @@ import "./globals.css";
 import { AudioProvider } from "@/context/AudioContext";
 import AudioPlayerBar from "@/components/AudioPlayerBar";
 import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 
 const cinzel = Cinzel({
   subsets: ["latin"],
@@ -31,10 +32,11 @@ export default function RootLayout({
       <head>
         <meta name="google" content="notranslate" />
       </head>
-      <body className="min-h-full flex flex-col pb-20 notranslate" translate="no">
+      <body className="min-h-full flex flex-col notranslate" translate="no">
         <AudioProvider>
           <Navbar />
           <main className="flex-1">{children}</main>
+          <Footer />
           <AudioPlayerBar />
         </AudioProvider>
       </body>

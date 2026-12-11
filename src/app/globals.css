@@ -1,48 +1,50 @@
-@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cinzel+Decorative:wght@400;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cinzel+Decorative:wght@400;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap");
 @import "tailwindcss";
 
-/* ─── Teyvat Lore Design System ────────────────────── */
+/* ─── Teyvat Lore Design System: Celestia Clean Dark ────────────────────── */
 @theme inline {
-  /* Background tones */
-  --color-celestia-950:  #060810;
-  --color-celestia-900:  #0B0E1B;
-  --color-celestia-800:  #101627;
-  --color-celestia-700:  #141C33;
-  --color-celestia-600:  #1C2540;
-  --color-celestia-500:  #243050;
+  /* Background tones (complete scale so every shade compiles cleanly) */
+  --color-celestia-950:  #070A14;
+  --color-celestia-900:  #0D1221;
+  --color-celestia-850:  #12182B;
+  --color-celestia-800:  #161E35;
+  --color-celestia-750:  #1B2541;
+  --color-celestia-700:  #202C4C;
+  --color-celestia-600:  #28375E;
+  --color-celestia-500:  #334574;
 
   /* Card / surface tones */
-  --color-scroll-900:    #131929;
-  --color-scroll-800:    #1A2238;
-  --color-scroll-700:    #1E2A45;
+  --color-scroll-900:    #111728;
+  --color-scroll-800:    #161F36;
+  --color-scroll-700:    #1C2844;
   --color-scroll-600:    #243356;
 
   /* Primogem Gold */
   --color-gold-50:       #FFF9EA;
   --color-gold-100:      #FAEEC8;
-  --color-gold-200:      #F3D797;
-  --color-gold-300:      #E5BA69;
-  --color-gold-400:      #D49A3C;
-  --color-gold-500:      #B87A1E;
+  --color-gold-200:      #F5DA9A;
+  --color-gold-300:      #EAC170;
+  --color-gold-400:      #D89F42;
+  --color-gold-500:      #BD8024;
 
-  /* Foreground */
-  --color-parchment:     #E8ECF2;
-  --color-parchment-dim: #9CA8BE;
-  --color-parchment-muted: #5A6480;
+  /* High-Contrast Readable Foreground */
+  --color-parchment:       #F2F5FA;
+  --color-parchment-dim:   #C5D0E3;
+  --color-parchment-muted: #93A1BC;
 
   /* 7 Elements */
   --color-anemo:   #72E2C4;
-  --color-geo:     #E3B342;
-  --color-electro: #C67BF2;
-  --color-dendro:  #8FD843;
-  --color-hydro:   #4CC2F8;
-  --color-pyro:    #EF7845;
-  --color-cryo:    #9CE8FF;
+  --color-geo:     #ECC050;
+  --color-electro: #CE89F8;
+  --color-dendro:  #99E14F;
+  --color-hydro:   #55C8FC;
+  --color-pyro:    #F48454;
+  --color-cryo:    #A6ECFF;
 
   /* Typography */
   --font-display: "Cinzel", "Georgia", serif;
   --font-display-deco: "Cinzel Decorative", serif;
-  --font-body:    "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-body: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
 
   /* Misc */
   --color-background: var(--color-celestia-900);
@@ -52,53 +54,62 @@
 /* ─── Base Styles ───────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
 
 body {
-  background-color: #0B0E1B;
-  color: #E8ECF2;
-  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  background-color: #0D1221;
+  color: #F2F5FA;
+  font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  line-height: 1.6;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
 }
 
 /* ─── Scrollbar Teyvat ──────────────────────────────── */
-::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: #0B0E1B; }
-::-webkit-scrollbar-thumb { background: #E5BA69; border-radius: 3px; }
-::-webkit-scrollbar-thumb:hover { background: #F3D797; }
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #0D1221; }
+::-webkit-scrollbar-thumb { background: #C89B4B; border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: #EAC170; }
 
-/* ─── Primogem Corner Ornament ──────────────────────── */
-.primogem-corner { position: relative; }
-.primogem-corner::before,
-.primogem-corner::after {
-  content: "✦";
-  position: absolute;
-  color: #E5BA69;
-  font-size: 10px;
-  opacity: 0.7;
+/* Hide scrollbars cleanly on horizontal swipe containers */
+.no-scrollbar,
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
-.primogem-corner::before { top: 6px; left: 8px; }
-.primogem-corner::after  { bottom: 6px; right: 8px; }
+.no-scrollbar::-webkit-scrollbar,
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* ─── Clean Card Accent (tanpa tumpang tindih dengan badge/teks) ────── */
+.primogem-corner {
+  position: relative;
+  box-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.55);
+}
 
 /* ─── Gold Divider ──────────────────────────────────── */
 .gold-divider {
   height: 1px;
-  background: linear-gradient(to right, transparent, #E5BA69, #F3D797, #E5BA69, transparent);
-  opacity: 0.5;
+  background: linear-gradient(to right, transparent, rgba(234, 193, 112, 0.7), rgba(245, 218, 154, 0.9), rgba(234, 193, 112, 0.7), transparent);
+  opacity: 0.65;
 }
 
-/* ─── Glow effects ──────────────────────────────────── */
+/* ─── Glow effects (subtle & clean) ─────────────────── */
 .glow-gold {
-  box-shadow: 0 0 20px rgba(229,186,105,0.15), 0 0 60px rgba(229,186,105,0.05);
+  box-shadow: 0 10px 30px -10px rgba(234, 193, 112, 0.22), 0 0 0 1px rgba(234, 193, 112, 0.2);
 }
 .glow-gold-text {
-  text-shadow: 0 0 20px rgba(229,186,105,0.4);
+  text-shadow: 0 2px 18px rgba(234, 193, 112, 0.25);
 }
 
-/* ─── Star animation ────────────────────────────────── */
+/* ─── Animations ────────────────────────────────────── */
 @keyframes twinkle {
-  0%, 100% { opacity: 0.3; transform: scale(1); }
-  50%       { opacity: 1;   transform: scale(1.3); }
+  0%, 100% { opacity: 0.25; transform: scale(1); }
+  50%       { opacity: 0.85; transform: scale(1.25); }
 }
 .star {
   position: absolute;
@@ -109,71 +120,77 @@ body {
   animation: twinkle var(--duration, 3s) var(--delay, 0s) ease-in-out infinite;
 }
 
-/* ─── Audio player slide-up ─────────────────────────── */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in {
+  animation: fadeIn 0.18s ease-out forwards;
+}
+
 @keyframes slideUp {
   from { transform: translateY(100%); opacity: 0; }
   to   { transform: translateY(0);    opacity: 1; }
 }
-.audio-bar-enter { animation: slideUp 0.4s cubic-bezier(0.16,1,0.3,1) forwards; }
+.audio-bar-enter { animation: slideUp 0.35s cubic-bezier(0.16,1,0.3,1) forwards; }
 
 /* ─── Element badges ────────────────────────────────── */
-.badge-anemo   { background: rgba(114,226,196,0.15); color: #72E2C4; border-color: rgba(114,226,196,0.3); }
-.badge-geo     { background: rgba(227,179, 66,0.15); color: #E3B342; border-color: rgba(227,179, 66,0.3); }
-.badge-electro { background: rgba(198,123,242,0.15); color: #C67BF2; border-color: rgba(198,123,242,0.3); }
-.badge-dendro  { background: rgba(143,216, 67,0.15); color: #8FD843; border-color: rgba(143,216, 67,0.3); }
-.badge-hydro   { background: rgba( 76,194,248,0.15); color: #4CC2F8; border-color: rgba( 76,194,248,0.3); }
-.badge-pyro    { background: rgba(239,120, 69,0.15); color: #EF7845; border-color: rgba(239,120, 69,0.3); }
-.badge-cryo    { background: rgba(156,232,255,0.15); color: #9CE8FF; border-color: rgba(156,232,255,0.3); }
+.badge-anemo   { background: rgba(114,226,196,0.16); color: #8AEBD1; border-color: rgba(114,226,196,0.38); }
+.badge-geo     { background: rgba(236,192, 80,0.16); color: #F5CE6B; border-color: rgba(236,192, 80,0.38); }
+.badge-electro { background: rgba(206,137,248,0.16); color: #DCA8FF; border-color: rgba(206,137,248,0.38); }
+.badge-dendro  { background: rgba(153,225, 79,0.16); color: #B0EE6E; border-color: rgba(153,225, 79,0.38); }
+.badge-hydro   { background: rgba( 85,200,252,0.16); color: #7CD8FF; border-color: rgba( 85,200,252,0.38); }
+.badge-pyro    { background: rgba(244,132, 84,0.16); color: #FF9F77; border-color: rgba(244,132, 84,0.38); }
+.badge-cryo    { background: rgba(166,236,255,0.16); color: #BEF2FF; border-color: rgba(166,236,255,0.38); }
 
-/* ─── Prose Teyvat (halaman baca lore) ──────────────── */
+/* ─── Prose Teyvat (halaman baca lore — kontras tinggi & nyaman) ─────── */
 .prose-teyvat {
-  color: #9CA8BE;
-  line-height: 1.9;
-  font-size: 1rem;
+  color: #D2DCEB;
+  line-height: 1.85;
+  overflow-wrap: break-word;
 }
 
 .prose-teyvat h2 {
   font-family: "Cinzel", Georgia, serif;
-  font-size: 1.25rem;
+  font-size: clamp(1.15rem, 2vw, 1.4rem);
   font-weight: 700;
-  color: #E5BA69;
-  margin-top: 2.5rem;
-  margin-bottom: 1rem;
+  color: #F5DA9A;
+  margin-top: 2.25rem;
+  margin-bottom: 0.9rem;
   padding-bottom: 0.5rem;
-  border-bottom: 1px solid rgba(229,186,105,0.2);
-  text-shadow: 0 0 15px rgba(229,186,105,0.3);
+  border-bottom: 1px solid rgba(234,193,112,0.25);
 }
 
 .prose-teyvat h3 {
   font-family: "Cinzel", Georgia, serif;
-  font-size: 1.05rem;
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
   font-weight: 600;
-  color: #F3D797;
-  margin-top: 2rem;
-  margin-bottom: 0.75rem;
+  color: #EAC170;
+  margin-top: 1.75rem;
+  margin-bottom: 0.65rem;
 }
 
 .prose-teyvat p {
-  margin-bottom: 1.25rem;
+  margin-bottom: 1.2rem;
 }
 
 .prose-teyvat strong {
-  color: #E8ECF2;
+  color: #FFFFFF;
   font-weight: 600;
 }
 
 .prose-teyvat em {
-  color: #9CE8FF;
+  color: #B4EEFF;
   font-style: italic;
 }
 
 .prose-teyvat blockquote {
-  border-left: 3px solid #E5BA69;
-  background: rgba(229,186,105,0.05);
-  border-radius: 0 0.5rem 0.5rem 0;
+  border-left: 3px solid #EAC170;
+  background: rgba(234,193,112,0.08);
+  border-radius: 0 0.75rem 0.75rem 0;
   padding: 1rem 1.25rem;
   margin: 1.5rem 0;
-  color: #E8ECF2;
+  color: #F2F5FA;
   font-style: italic;
 }
 
@@ -187,7 +204,7 @@ body {
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: 0.55rem;
 }
 
 .prose-teyvat ul li {
@@ -198,9 +215,9 @@ body {
 
 .prose-teyvat ul li::before {
   content: "✦";
-  color: #E5BA69;
+  color: #EAC170;
   font-size: 0.65rem;
-  margin-top: 0.4rem;
+  margin-top: 0.45rem;
   flex-shrink: 0;
 }
 
@@ -225,46 +242,26 @@ body {
   content: counter(ol-counter);
   min-width: 1.5rem;
   height: 1.5rem;
-  background: rgba(229,186,105,0.15);
-  border: 1px solid rgba(229,186,105,0.3);
+  background: rgba(234,193,112,0.18);
+  border: 1px solid rgba(234,193,112,0.4);
   border-radius: 50%;
-  color: #E5BA69;
+  color: #F5DA9A;
   font-size: 0.7rem;
   font-weight: 700;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  margin-top: 0.1rem;
+  margin-top: 0.15rem;
 }
 
 /* CN context callout */
 .prose-teyvat .cn-context {
-  background: rgba(76,194,248,0.07);
-  border: 1px solid rgba(76,194,248,0.2);
+  background: rgba(85,200,252,0.09);
+  border: 1px solid rgba(85,200,252,0.28);
   border-radius: 0.75rem;
   padding: 1rem 1.25rem;
   margin: 1.5rem 0;
-  font-size: 0.9rem;
-  color: #9CA8BE;
+  font-size: 0.92rem;
+  color: #C5D0E3;
 }
-
-.prose-teyvat .cn-context-title {
-  color: #4CC2F8;
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  margin-bottom: 0.4rem;
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-}
-
-hr.section-break {
-  border: none;
-  height: 1px;
-  background: linear-gradient(to right, transparent, rgba(229,186,105,0.3), transparent);
-  margin: 2.5rem 0;
-}
-

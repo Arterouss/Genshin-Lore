@@ -151,28 +151,24 @@ export default function HomePage() {
 
           {/* Title */}
           <h1
-            className="text-4xl sm:text-6xl lg:text-7xl font-black text-transparent bg-clip-text mb-6"
-            style={{
-              fontFamily: "Cinzel Decorative, Cinzel, Georgia, serif",
-              backgroundImage: "linear-gradient(135deg, #FFF1CE 0%, #E5BA69 45%, #C48E2E 100%)",
-              filter: "drop-shadow(0 0 25px rgba(229,186,105,0.25))",
-            }}
+            className="text-4xl sm:text-6xl lg:text-7xl font-black text-gold-100 mb-5 glow-gold-text"
+            style={{ fontFamily: "Cinzel Decorative, Cinzel, Georgia, serif" }}
           >
             Teyvat Lore
           </h1>
 
           {/* Subtitle */}
-          <p className="text-parchment-dim text-base sm:text-xl max-w-3xl mx-auto leading-relaxed mb-10">
-            Pusat ensiklopedia resmi dan arsip naskah sejarah dunia{" "}
+          <p className="text-parchment-dim text-sm sm:text-lg max-w-2xl mx-auto leading-relaxed mb-8">
+            Pusat ensiklopedia dan arsip naskah sejarah dunia{" "}
             <span className="text-gold-300 font-semibold">Genshin Impact</span>: telusuri rahasia kejatuhan Khaenri&apos;ah,
-            kronik epik Archon Quest, biografi dan suara karakter dalam bahasa Jepang, hingga ensiklopedia 126 karakter terlengkap.
+            kronik Archon Quest, biografi &amp; suara karakter Jepang, hingga database 1.700+ item dan artefak.
           </p>
 
           {/* CTA Actions Utama */}
-          <div className="flex flex-wrap items-center justify-center gap-4 mb-14">
+          <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4 mb-12 max-w-md sm:max-w-none mx-auto">
             <Link
               href="/database"
-              className="inline-flex items-center gap-2.5 bg-gradient-to-r from-gold-500 to-gold-300 hover:from-gold-400 hover:to-gold-200 text-celestia-900 font-bold text-sm sm:text-base px-8 py-3.5 rounded-full transition-all hover:scale-105 active:scale-95 shadow-xl shadow-gold-500/10 group"
+              className="inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-gold-400 to-gold-300 hover:from-gold-300 hover:to-gold-200 text-celestia-950 font-bold text-sm sm:text-base px-7 py-3.5 rounded-full transition-all shadow-lg shadow-gold-500/15 group"
             >
               <Database size={18} className="group-hover:rotate-6 transition-transform" />
               Buka Database (126 Karakter)
@@ -180,7 +176,7 @@ export default function HomePage() {
 
             <Link
               href="/katalog"
-              className="inline-flex items-center gap-2.5 bg-celestia-800/90 hover:bg-celestia-700 text-gold-300 border border-gold-300/30 font-bold text-sm sm:text-base px-8 py-3.5 rounded-full transition-all hover:scale-105 active:scale-95 shadow-lg group"
+              className="inline-flex items-center justify-center gap-2.5 bg-celestia-800 hover:bg-celestia-750 text-gold-200 border border-gold-300/35 font-bold text-sm sm:text-base px-7 py-3.5 rounded-full transition-all shadow-lg group"
             >
               <BookOpen size={18} className="group-hover:scale-110 transition-transform" />
               Jelajahi Cerita &amp; Quest
@@ -188,7 +184,7 @@ export default function HomePage() {
           </div>
 
           {/* ── 3. Pintu Masuk Eksplorasi (Feature Hub Grid - 4 Portal Utama) ── */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 text-left mb-16">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 text-left mb-12">
             {/* Card 1: Database Ensiklopedia */}
             <Link
               href="/database"
@@ -473,11 +469,8 @@ export default function HomePage() {
               </span>
             </div>
             <h2
-              className="text-2xl sm:text-3xl font-bold text-transparent bg-clip-text"
-              style={{
-                fontFamily: "Cinzel, Georgia, serif",
-                backgroundImage: "linear-gradient(135deg, #FFF1CE 0%, #E5BA69 50%, #C48E2E 100%)",
-              }}
+              className="text-2xl sm:text-3xl font-bold text-gold-200 glow-gold-text"
+              style={{ fontFamily: "Cinzel, Georgia, serif" }}
             >
               Sorotan Archon Quest &amp; Kronik Utama
             </h2>
@@ -551,11 +544,8 @@ export default function HomePage() {
               </span>
             </div>
             <h2
-              className="text-2xl sm:text-3xl font-bold text-transparent bg-clip-text"
-              style={{
-                fontFamily: "Cinzel, Georgia, serif",
-                backgroundImage: "linear-gradient(135deg, #FFF1CE 0%, #E5BA69 50%, #C48E2E 100%)",
-              }}
+              className="text-2xl sm:text-3xl font-bold text-gold-200 glow-gold-text"
+              style={{ fontFamily: "Cinzel, Georgia, serif" }}
             >
               Teori Terpopuler Komunitas
             </h2>
@@ -651,11 +641,8 @@ export default function HomePage() {
             </div>
 
             <h2
-              className="text-2xl sm:text-4xl font-bold text-transparent bg-clip-text mb-4"
-              style={{
-                fontFamily: "Cinzel, Georgia, serif",
-                backgroundImage: "linear-gradient(135deg, #FFF1CE 0%, #E5BA69 50%, #C48E2E 100%)",
-              }}
+              className="text-2xl sm:text-4xl font-bold text-gold-100 mb-4 glow-gold-text"
+              style={{ fontFamily: "Cinzel, Georgia, serif" }}
             >
               Punya Analisis atau Teori Lore Sendiri?
             </h2>
@@ -696,45 +683,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── 9. Footer ── */}
-      <footer className="border-t border-gold-300/10 py-10 text-center text-parchment-muted text-sm bg-celestia-950">
-        <div className="max-w-7xl mx-auto px-4 flex flex-col items-center">
-          <div className="flex items-center justify-center gap-2 mb-3">
-            <Sparkles size={15} className="text-gold-300" />
-            <span
-              className="text-gold-300 font-bold tracking-widest text-sm"
-              style={{ fontFamily: "Cinzel, Georgia, serif" }}
-            >
-              Teyvat Lore
-            </span>
-          </div>
-
-          <p className="text-xs text-parchment-dim max-w-md mx-auto mb-4">
-            Arsip independen naskah cerita, database karakter 5★ &amp; 4★, suara karakter Jepang, dan forum teori Genshin Impact.
-          </p>
-
-          <div className="flex flex-wrap justify-center gap-6 text-xs text-parchment-muted mb-6">
-            <Link href="/" className="hover:text-gold-300 transition-colors">Beranda</Link>
-            <Link href="/database" className="hover:text-gold-300 transition-colors">Database (126 Char &amp; 256 Senjata)</Link>
-            <Link href="/katalog" className="hover:text-gold-300 transition-colors">Katalog Cerita</Link>
-            <Link href="/community" className="hover:text-gold-300 transition-colors">Komunitas</Link>
-            <Link href="/tentang" className="hover:text-gold-300 transition-colors">Tentang Proyek</Link>
-            <a
-              href="https://sociabuzz.com/yulverynth76"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-rose-400 hover:text-rose-300 transition-colors flex items-center gap-1 font-semibold"
-            >
-              <Heart size={12} className="fill-rose-400" />
-              <span>Donasi (SociaBuzz)</span>
-            </a>
-          </div>
-
-          <p className="text-[11px] text-parchment-muted/60">
-            Dibuat dengan ✦ oleh komunitas pengelana Teyvat Indonesia. Genshin Impact dan seluruh materi hak cipta milik HoYoverse.
-          </p>
-        </div>
-      </footer>
     </>
   );
 }

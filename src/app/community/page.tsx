@@ -210,7 +210,7 @@ export default function CommunityPage() {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       {/* Hero Banner */}
-      <div className="relative mb-10 p-8 sm:p-12 rounded-3xl bg-celestia-900/80 border border-gold-300/20 backdrop-blur-md overflow-hidden text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div className="relative mb-8 p-5 sm:p-10 rounded-3xl bg-celestia-900/90 border border-gold-300/20 backdrop-blur-md overflow-hidden text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-5">
         <div className="absolute top-0 right-0 w-96 h-96 bg-gold-300/5 rounded-full blur-3xl pointer-events-none" />
 
         <div className="space-y-3 max-w-2xl">
@@ -239,8 +239,8 @@ export default function CommunityPage() {
       </div>
 
       {/* Navigasi Tab */}
-      <div className="flex items-center justify-between border-b border-gold-300/15 mb-8 flex-wrap gap-4">
-        <div className="flex items-center gap-3">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b border-gold-300/15 mb-7 gap-3">
+        <div className="flex items-center gap-4 overflow-x-auto no-scrollbar">
           <button
             onClick={() => setActiveTab("theories")}
             className={`flex items-center gap-2 pb-3 px-2 text-sm font-semibold tracking-wide border-b-2 transition-all ${

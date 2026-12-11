@@ -105,17 +105,17 @@ export default function StoryCatalog({
     <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
       {/* ── 1. Tab Pemisah Utama (Cerita vs Karakter) ── */}
       {!hideTabs && (
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mb-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 max-w-2xl mx-auto gap-3 mb-8">
           <button
             onClick={() => {
               setActiveTab("stories");
               setActiveCategory("all");
               setSelectedRarity("all");
             }}
-            className={`flex items-center gap-2.5 px-6 py-3 rounded-2xl font-bold text-sm transition-all duration-300 shadow-md ${
+            className={`flex items-center justify-center gap-2.5 px-5 py-3 rounded-2xl font-bold text-sm transition-all shadow-md ${
               activeTab === "stories"
-                ? "bg-gradient-to-r from-gold-500 to-gold-400 text-celestia-950 border border-gold-300 shadow-gold-500/20 scale-105"
-                : "bg-celestia-900/80 hover:bg-celestia-850 text-parchment-dim hover:text-gold-200 border border-gold-300/20"
+                ? "bg-gradient-to-r from-gold-400 to-gold-300 text-celestia-950 border border-gold-200 shadow-gold-500/20"
+                : "bg-celestia-900 hover:bg-celestia-800 text-parchment-dim hover:text-gold-200 border border-gold-300/20"
             }`}
           >
             <Scroll size={17} />
@@ -124,7 +124,7 @@ export default function StoryCatalog({
               className={`text-xs px-2 py-0.5 rounded-full ${
                 activeTab === "stories"
                   ? "bg-celestia-950/20 text-celestia-950 font-black"
-                  : "bg-gold-400/10 text-gold-300 border border-gold-400/20"
+                  : "bg-gold-400/15 text-gold-300 border border-gold-400/25"
               }`}
             >
               {pureStories.length} Naskah
@@ -137,22 +137,22 @@ export default function StoryCatalog({
               setActiveCategory("all");
               setSelectedRarity("all");
             }}
-            className={`flex items-center gap-2.5 px-6 py-3 rounded-2xl font-bold text-sm transition-all duration-300 shadow-md ${
+            className={`flex items-center justify-center gap-2.5 px-5 py-3 rounded-2xl font-bold text-sm transition-all shadow-md ${
               activeTab === "characters"
-                ? "bg-gradient-to-r from-gold-500 to-gold-400 text-celestia-950 border border-gold-300 shadow-gold-500/20 scale-105"
-                : "bg-celestia-900/80 hover:bg-celestia-850 text-parchment-dim hover:text-gold-200 border border-gold-300/20"
+                ? "bg-gradient-to-r from-gold-400 to-gold-300 text-celestia-950 border border-gold-200 shadow-gold-500/20"
+                : "bg-celestia-900 hover:bg-celestia-800 text-parchment-dim hover:text-gold-200 border border-gold-300/20"
             }`}
           >
             <Headphones size={17} />
-            <span>Biografi &amp; Suara Karakter JP</span>
+            <span>Biografi &amp; Suara JP</span>
             <span
               className={`text-xs px-2 py-0.5 rounded-full ${
                 activeTab === "characters"
                   ? "bg-celestia-950/20 text-celestia-950 font-black"
-                  : "bg-gold-400/10 text-gold-300 border border-gold-400/20"
+                  : "bg-gold-400/15 text-gold-300 border border-gold-400/25"
               }`}
             >
-              {characterStories.length} Karakter
+              {characterStories.length} Char
             </span>
           </button>
         </div>
@@ -258,16 +258,16 @@ export default function StoryCatalog({
         )}
       </div>
 
-      {/* ── 3. Region Filter Tabs ── */}
-      <div className="flex flex-wrap justify-center gap-2 mb-8">
+      {/* ── 3. Region Filter Tabs (Horizontal swipe di HP, Wrap di Desktop) ── */}
+      <div className="flex overflow-x-auto no-scrollbar sm:flex-wrap sm:justify-center gap-2 mb-7 pb-1 -mx-4 px-4 sm:mx-0 sm:px-0">
         {REGIONS.map((r) => (
           <button
             key={r}
             onClick={() => setActiveRegion(r)}
-            className={`flex items-center gap-1.5 text-xs sm:text-sm px-3.5 py-1.5 rounded-full border transition-all duration-200 ${
+            className={`shrink-0 flex items-center gap-1.5 text-xs sm:text-sm px-3.5 py-1.5 rounded-full border transition-colors ${
               activeRegion === r
-                ? "bg-gold-300/20 border-gold-300/60 text-gold-200 font-semibold shadow-sm"
-                : "border-celestia-500 bg-celestia-800/40 text-parchment-muted hover:border-gold-300/30 hover:text-parchment"
+                ? "bg-gold-300/20 border-gold-300/60 text-gold-100 font-semibold shadow-sm"
+                : "border-celestia-500 bg-celestia-800/70 text-parchment-dim hover:border-gold-300/35 hover:text-parchment"
             }`}
           >
             <span>{REGION_EMOJI[r]}</span>

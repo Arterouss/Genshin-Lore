@@ -10,7 +10,7 @@ import {
   Film,
   ChevronLeft,
   ChevronRight,
-  ChevronDown
+  ChevronDown,
 } from "lucide-react";
 
 interface Scene {
@@ -26,7 +26,7 @@ interface Scene {
 const SCENES: Scene[] = [
   {
     id: "scene-1",
-    tag: "Benua Teyvat: Natlan & Fontaine",
+    tag: "Natlan & Fontaine",
     region: "Perang & Keadilan",
     title: "Saksikan Kobaran Api Suci & Rahasia Air Primordial",
     subtitle:
@@ -36,7 +36,7 @@ const SCENES: Scene[] = [
   },
   {
     id: "scene-2",
-    tag: "Benua Teyvat: Liyue & Mondstadt",
+    tag: "Liyue & Mondstadt",
     region: "Kontrak & Kebebasan",
     title: "Lentera Emas Pelabuhan Liyue & Angin Kebebasan",
     subtitle:
@@ -46,7 +46,7 @@ const SCENES: Scene[] = [
   },
   {
     id: "scene-3",
-    tag: "Benua Teyvat: Inazuma & Sumeru",
+    tag: "Inazuma & Sumeru",
     region: "Keabadian & Kebijaksanaan",
     title: "Kilatan Petir Keabadian & Rahasia Pohon Irminsul",
     subtitle:
@@ -56,7 +56,7 @@ const SCENES: Scene[] = [
   },
   {
     id: "scene-4",
-    tag: "Gerbang Surgawi: Celestia & Pengelana",
+    tag: "Celestia & Pengelana",
     region: "Takdir Dunia",
     title: "Membuka Gerbang Takdir & Misteri Benua Teyvat",
     subtitle:
@@ -77,7 +77,6 @@ export default function HeroCinematicBanner() {
 
   const scene = SCENES[currentSceneIdx];
 
-  // Ganti video source ketika scene berubah
   useEffect(() => {
     if (videoRef.current) {
       videoRef.current.load();
@@ -88,7 +87,6 @@ export default function HeroCinematicBanner() {
     setProgress(0);
   }, [currentSceneIdx]);
 
-  // Otomatis berpindah scene setiap 6 detik dengan progress bar
   useEffect(() => {
     if (!isPlaying) return;
     const intervalTime = 60;
@@ -142,15 +140,16 @@ export default function HeroCinematicBanner() {
   };
 
   return (
-    <div className="relative w-full min-h-[92vh] sm:min-h-screen flex flex-col justify-between overflow-hidden border-b border-gold-300/20 bg-celestia-950">
-      {/* ── Auto-Slide Gold Progress Bar di Paling Atas ── */}
-      <div className="absolute top-0 left-0 right-0 h-1 bg-celestia-900/60 z-30 overflow-hidden">
+    <div className="relative w-full min-h-[68vh] sm:min-h-[80vh] lg:min-h-[88vh] flex flex-col justify-between overflow-hidden border-b border-gold-300/20 bg-celestia-950">
+      {/* ── Auto-Slide Gold Progress Bar ── */}
+      <div className="absolute top-0 left-0 right-0 h-1 bg-celestia-900/70 z-30 overflow-hidden">
         <div
-          className="h-full bg-gradient-to-r from-gold-500 via-gold-300 to-amber-300 shadow-[0_0_10px_rgba(229,186,105,0.8)] transition-all ease-linear"
+          className="h-full bg-gradient-to-r from-gold-500 via-gold-300 to-amber-200 transition-all ease-linear"
           style={{ width: `${progress}%` }}
         />
       </div>
-      {/* ── Background Video Container (Full Selayar) ── */}
+
+      {/* ── Background Video Container ── */}
       <div className="absolute inset-0 w-full h-full overflow-hidden">
         <video
           ref={videoRef}
@@ -160,31 +159,31 @@ export default function HeroCinematicBanner() {
           loop
           muted={isMuted}
           playsInline
-          className="w-full h-full object-cover object-center filter brightness-90 contrast-[1.05] transition-opacity duration-1000"
+          className="w-full h-full object-cover object-center filter brightness-75 contrast-[1.05] transition-opacity duration-700"
         />
 
-        {/* Cinematic Multi-layered Vignette Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-t from-celestia-950 via-celestia-950/40 to-black/60 pointer-events-none" />
-        <div className="absolute inset-0 bg-radial-gradient from-transparent via-transparent to-black/70 pointer-events-none" />
+        {/* High-Contrast Vignette Overlay so text is ALWAYS sharp & readable */}
+        <div className="absolute inset-0 bg-gradient-to-t from-celestia-950 via-celestia-950/55 to-celestia-950/65 pointer-events-none" />
       </div>
 
       {/* ── Top Header Strip / Scene Badge ── */}
-      <div className="relative z-20 px-4 sm:px-8 pt-6 flex items-center justify-between">
-        <div className="flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-celestia-950/80 backdrop-blur-md border border-gold-300/30 text-gold-300 text-xs font-semibold shadow-xl">
-          <Film size={13} className="text-gold-300 animate-pulse" />
-          <span className="tracking-widest uppercase text-[11px] font-bold">
+      <div className="relative z-20 px-4 sm:px-8 pt-4 sm:pt-6 flex items-center justify-between gap-2 flex-wrap">
+        <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-celestia-950/85 backdrop-blur-md border border-gold-300/30 text-gold-200 text-xs font-semibold shadow-lg max-w-full">
+          <Film size={13} className="text-gold-300 shrink-0" />
+          <span className="tracking-wider uppercase text-[10px] sm:text-[11px] font-bold truncate">
             {scene.tag}
           </span>
-          <span className="text-parchment-muted">•</span>
-          <span className="text-parchment-dim">{scene.region}</span>
+          <span className="text-parchment-muted hidden sm:inline">•</span>
+          <span className="text-parchment-dim text-[11px] hidden sm:inline">{scene.region}</span>
         </div>
 
         {/* Controls: Play & Sound Toggle */}
-        <div className="flex items-center gap-2 bg-celestia-950/80 backdrop-blur-md p-1 rounded-full border border-gold-300/25 shadow-xl">
+        <div className="flex items-center gap-1 bg-celestia-950/85 backdrop-blur-md p-1 rounded-full border border-gold-300/25 shadow-lg">
           <button
             onClick={togglePlay}
-            className="flex items-center gap-1.5 px-3 py-1.5 rounded-full hover:bg-celestia-800 text-parchment hover:text-gold-200 text-xs font-semibold transition-all"
+            className="flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-full hover:bg-celestia-800 text-parchment hover:text-gold-200 text-xs font-semibold transition-colors"
             title={isPlaying ? "Jeda Video" : "Putar Video"}
+            aria-label={isPlaying ? "Jeda Video" : "Putar Video"}
           >
             {isPlaying ? (
               <>
@@ -201,22 +200,23 @@ export default function HeroCinematicBanner() {
 
           <button
             onClick={toggleMute}
-            className="p-1.5 rounded-full hover:bg-celestia-800 text-parchment hover:text-gold-200 transition-all"
+            className="p-1.5 rounded-full hover:bg-celestia-800 text-parchment hover:text-gold-200 transition-colors"
             title={isMuted ? "Buka Suara" : "Bisukan"}
+            aria-label={isMuted ? "Buka Suara" : "Bisukan"}
           >
             {isMuted ? (
-              <VolumeX size={15} className="text-parchment-muted" />
+              <VolumeX size={15} className="text-parchment-dim" />
             ) : (
-              <Volume2 size={15} className="text-emerald-400" />
+              <Volume2 size={15} className="text-emerald-300" />
             )}
           </button>
         </div>
       </div>
 
-      {/* ── Navigation Arrows (Kiri & Kanan Layar) ── */}
+      {/* ── Desktop Floating Arrows (hidden on narrow mobile to prevent text overlap) ── */}
       <button
         onClick={prevScene}
-        className="absolute left-4 top-1/2 -translate-y-1/2 z-20 p-2.5 rounded-full bg-celestia-950/70 hover:bg-celestia-800 text-parchment hover:text-gold-300 border border-gold-300/20 backdrop-blur-md transition-all shadow-xl hover:scale-110 active:scale-95"
+        className="hidden md:flex absolute left-4 lg:left-6 top-1/2 -translate-y-1/2 z-20 p-2.5 rounded-full bg-celestia-950/75 hover:bg-celestia-800 text-parchment hover:text-gold-300 border border-gold-300/25 backdrop-blur-md transition-all shadow-xl"
         aria-label="Scene Sebelumnya"
         title="Scene Sebelumnya"
       >
@@ -225,69 +225,77 @@ export default function HeroCinematicBanner() {
 
       <button
         onClick={nextScene}
-        className="absolute right-4 top-1/2 -translate-y-1/2 z-20 p-2.5 rounded-full bg-celestia-950/70 hover:bg-celestia-800 text-parchment hover:text-gold-300 border border-gold-300/20 backdrop-blur-md transition-all shadow-xl hover:scale-110 active:scale-95"
+        className="hidden md:flex absolute right-4 lg:right-6 top-1/2 -translate-y-1/2 z-20 p-2.5 rounded-full bg-celestia-950/75 hover:bg-celestia-800 text-parchment hover:text-gold-300 border border-gold-300/25 backdrop-blur-md transition-all shadow-xl"
         aria-label="Scene Berikutnya"
         title="Scene Berikutnya"
       >
         <ChevronRight size={22} />
       </button>
 
-      {/* ── Bottom Content: Title, Subtitle, Scene Indicator, & Scroll Prompt ── */}
-      <div className="relative z-20 px-4 sm:px-12 pb-8 max-w-5xl mx-auto text-center flex flex-col items-center">
-        {/* Decorative divider */}
-        <div className="flex items-center justify-center gap-2 mb-3">
-          <div className="gold-divider w-12" />
-          <span className="text-gold-300 text-xs tracking-[0.3em] uppercase font-bold flex items-center gap-1.5">
-            <Sparkles size={12} />
+      {/* ── Bottom Content: Clear High-Contrast Title, Subtitle, Controls ── */}
+      <div className="relative z-20 px-4 sm:px-10 pb-6 sm:pb-10 pt-10 max-w-4xl mx-auto text-center flex flex-col items-center">
+        <div className="flex items-center justify-center gap-2 mb-2.5">
+          <div className="gold-divider w-8 sm:w-12" />
+          <span className="text-gold-200 text-[10px] sm:text-xs tracking-[0.22em] sm:tracking-[0.28em] uppercase font-bold flex items-center gap-1.5">
+            <Sparkles size={12} className="text-gold-300" />
             Benua Teyvat Terbuka
           </span>
-          <div className="gold-divider w-12" />
+          <div className="gold-divider w-8 sm:w-12" />
         </div>
 
-        {/* Scene Title */}
         <h2
-          className="text-2xl sm:text-4xl md:text-5xl font-black text-transparent bg-clip-text mb-4 leading-tight glow-gold-text"
-          style={{
-            fontFamily: "Cinzel, Georgia, serif",
-            backgroundImage: "linear-gradient(135deg, #FFF1CE 0%, #E5BA69 50%, #C48E2E 100%)",
-          }}
+          className="text-2xl sm:text-4xl lg:text-5xl font-black text-gold-100 mb-3 leading-snug drop-shadow-[0_2px_16px_rgba(0,0,0,0.85)]"
+          style={{ fontFamily: "Cinzel, Georgia, serif" }}
         >
           {scene.title}
         </h2>
 
-        {/* Scene Subtitle */}
-        <p className="text-parchment-dim text-sm sm:text-base max-w-2xl mx-auto leading-relaxed mb-6 drop-shadow-md">
+        <p className="text-parchment text-xs sm:text-base max-w-2xl mx-auto leading-relaxed mb-5 drop-shadow-[0_1px_10px_rgba(0,0,0,0.9)]">
           {scene.subtitle}
         </p>
 
-        {/* Scene Selector Dots */}
-        <div className="flex items-center gap-2.5 mb-8 bg-celestia-950/70 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-gold-300/20">
-          {SCENES.map((s, idx) => (
-            <button
-              key={s.id}
-              onClick={() => setCurrentSceneIdx(idx)}
-              className={`transition-all rounded-full ${
-                currentSceneIdx === idx
-                  ? "w-8 h-2.5 bg-gradient-to-r from-gold-400 to-gold-200 shadow-[0_0_10px_rgba(229,186,105,0.6)]"
-                  : "w-2.5 h-2.5 bg-celestia-600 hover:bg-gold-400/60"
-              }`}
-              title={`Pindah ke Scene ${idx + 1}: ${s.region}`}
-              aria-label={`Scene ${idx + 1}`}
-            />
-          ))}
+        {/* Scene Switcher Bar (Mobile & Desktop accessible) */}
+        <div className="flex items-center gap-2 mb-5 bg-celestia-950/85 backdrop-blur-md px-3 py-1.5 rounded-full border border-gold-300/25 shadow-lg">
+          <button
+            onClick={prevScene}
+            className="md:hidden p-1 text-parchment-dim hover:text-gold-200"
+            aria-label="Scene Sebelumnya"
+          >
+            <ChevronLeft size={15} />
+          </button>
+
+          <div className="flex items-center gap-2 px-1">
+            {SCENES.map((s, idx) => (
+              <button
+                key={s.id}
+                onClick={() => setCurrentSceneIdx(idx)}
+                className={`transition-all rounded-full ${
+                  currentSceneIdx === idx
+                    ? "w-7 h-2 bg-gradient-to-r from-gold-400 to-gold-200"
+                    : "w-2 h-2 bg-celestia-600 hover:bg-gold-300/70"
+                }`}
+                title={`Pindah ke Scene ${idx + 1}: ${s.region}`}
+                aria-label={`Scene ${idx + 1}`}
+              />
+            ))}
+          </div>
+
+          <button
+            onClick={nextScene}
+            className="md:hidden p-1 text-parchment-dim hover:text-gold-200"
+            aria-label="Scene Berikutnya"
+          >
+            <ChevronRight size={15} />
+          </button>
         </div>
 
-        {/* Smooth Scroll Down Indicator */}
+        {/* Scroll Down Prompt */}
         <button
           onClick={scrollToContent}
-          className="group flex flex-col items-center gap-1 text-gold-300 hover:text-gold-200 transition-all cursor-pointer"
+          className="group inline-flex items-center gap-2 px-4 py-2 rounded-full bg-celestia-900/90 hover:bg-celestia-800 border border-gold-300/35 text-gold-200 text-xs font-bold transition-all shadow-lg"
         >
-          <span className="text-xs uppercase tracking-widest font-bold group-hover:tracking-[0.2em] transition-all">
-            Gulir ke Bawah untuk Membaca Arsip
-          </span>
-          <div className="w-8 h-8 rounded-full border border-gold-300/30 flex items-center justify-center bg-celestia-950/60 backdrop-blur-sm group-hover:border-gold-300 animate-bounce">
-            <ChevronDown size={18} />
-          </div>
+          <span>Jelajahi Arsip di Bawah</span>
+          <ChevronDown size={15} className="group-hover:translate-y-0.5 transition-transform" />
         </button>
       </div>
     </div>

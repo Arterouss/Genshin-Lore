@@ -194,9 +194,9 @@ export default function AudioPlayerBar() {
         </div>
 
         {/* Controls row */}
-        <div className="flex items-center justify-between gap-3 max-w-5xl mx-auto">
+        <div className="flex items-center justify-between gap-2 sm:gap-3 max-w-5xl mx-auto">
           {/* Info Judul & Mode */}
-          <div className="flex items-center gap-3 min-w-0 max-w-[40%] sm:max-w-[45%]">
+          <div className="flex items-center gap-2.5 sm:gap-3 min-w-0 flex-1">
             <div className="w-9 h-9 rounded-lg bg-gold-400/15 border border-gold-400/30 flex items-center justify-center text-gold-300 shrink-0">
               {isAiVoice ? <Headphones size={18} /> : <Sparkles size={18} />}
             </div>

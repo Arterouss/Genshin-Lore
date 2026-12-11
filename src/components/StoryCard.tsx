@@ -126,10 +126,10 @@ export default function StoryCard({ story }: { story: StoryMeta }) {
       <div className="p-5 flex flex-col gap-3 flex-1">
         {/* Category & Region badges */}
         <div className="flex items-center gap-2 flex-wrap">
-          <span className="text-xs text-parchment-muted bg-celestia-700/80 px-2.5 py-0.5 rounded-full border border-celestia-500">
+          <span className="text-xs text-parchment-dim bg-celestia-700/80 px-2.5 py-0.5 rounded-full border border-celestia-500">
             {CATEGORY_LABEL[story.category] ?? story.category}
           </span>
-          <span className="text-xs text-parchment-muted">{story.region}</span>
+          <span className="text-xs text-parchment-dim font-medium">{story.region}</span>
           {!story.coverImage && story.element && story.element !== "none" && (
             <ElementBadge element={story.element} />
           )}
@@ -151,7 +151,7 @@ export default function StoryCard({ story }: { story: StoryMeta }) {
         )}
 
         {/* Summary */}
-        <p className="text-parchment-muted text-xs leading-relaxed line-clamp-3 flex-1">
+        <p className="text-parchment-dim text-xs leading-relaxed line-clamp-3 flex-1">
           {story.summary}
         </p>
 

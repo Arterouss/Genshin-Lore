@@ -392,7 +392,7 @@ export default function Navbar() {
           </div>
 
           {/* ── Mobile Action & Hamburger Buttons ── */}
-          <div className="flex lg:hidden items-center gap-1.5">
+          <div className="flex lg:hidden items-center gap-1">
             <button
               onClick={() => {
                 setSearchModalMode("search");
@@ -400,8 +400,25 @@ export default function Navbar() {
               }}
               className="p-2 text-gold-300 hover:bg-celestia-800 rounded-lg transition-colors"
               aria-label="Pencarian Global"
+              title="Pencarian Global"
             >
               <Search size={19} />
+            </button>
+            <button
+              onClick={() => {
+                setSearchModalMode("bookmarks");
+                setSearchModalOpen(true);
+              }}
+              className="relative p-2 text-parchment-dim hover:text-gold-300 hover:bg-celestia-800 rounded-lg transition-colors"
+              aria-label="Bookmark & Lanjut Baca"
+              title="Daftar Bacaan Tersimpan"
+            >
+              <Bookmark size={18} />
+              {bookmarkCount > 0 && (
+                <span className="absolute top-1 right-1 min-w-3.5 h-3.5 px-1 rounded-full bg-gold-400 text-celestia-950 text-[9px] font-black flex items-center justify-center">
+                  {bookmarkCount}
+                </span>
+              )}
             </button>
             <button
               onClick={() => setOpen(!open)}
@@ -413,9 +430,9 @@ export default function Navbar() {
           </div>
         </div>
 
-        {/* ── Mobile Drawer (Terpisah Rapi: Cerita vs Karakter) ── */}
+        {/* ── Mobile Drawer (Scrollable & Terpisah Rapi: Cerita vs Karakter) ── */}
         {open && (
-          <div className="lg:hidden border-t border-gold-300/15 bg-celestia-900/98 px-4 pt-4 pb-6 space-y-4 animate-fade-in shadow-2xl backdrop-blur-xl">
+          <div className="lg:hidden max-h-[calc(100vh-4rem)] overflow-y-auto overscroll-contain border-t border-gold-300/20 bg-celestia-900/98 px-4 pt-4 pb-8 space-y-3.5 animate-fade-in shadow-2xl backdrop-blur-xl">
             {/* Beranda */}
             <Link
               href="/"
