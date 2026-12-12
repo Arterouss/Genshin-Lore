@@ -1,7 +1,8 @@
 "use client";
 
-import { useState, useRef, useEffect } from "react";
+import { useState, useRef, useEffect, useCallback } from "react";
 import Link from "next/link";
+import { AnimatePresence, motion } from "framer-motion";
 import {
   Play,
   Pause,
@@ -13,14 +14,16 @@ import {
   BookOpen,
   ArrowRight,
   Film,
+  ChevronLeft,
+  ChevronRight,
+  ChevronDown,
 } from "lucide-react";
 
 interface Scene {
   id: string;
   shortName: string;
-  tag: string;
-  title: string;
-  subtitle: string;
+  regionTag: string;
+  atmosphere: string;
   videoSrc: string;
   poster: string;
 }
@@ -29,96 +32,163 @@ const SCENES: Scene[] = [
   {
     id: "scene-1",
     shortName: "Natlan & Fontaine",
-    tag: "Perang & Keadilan",
-    title: "Kobaran Api Suci & Rahasia Samudera Primordial",
-    subtitle: "Perjuangan pahlawan Natlan di Night Kingdom dan pengorbanan 500 tahun Focalors di Fontaine.",
+    regionTag: "Babak Perang & Keadilan",
+    atmosphere: "Kobaran Api Suci Night Kingdom & Samudera Primordial Fontaine",
     videoSrc: "/media/teyvat-scene-1.webm",
     poster: "/media/teyvat-hero-poster.webp",
   },
   {
     id: "scene-2",
     shortName: "Liyue & Mondstadt",
-    tag: "Kontrak & Kebebasan",
-    title: "Lentera Pelabuhan Liyue & Nyanyian Angin",
-    subtitle: "Warisan ribuan tahun Rex Lapis dan semilir angin kebebasan Barbatos.",
+    regionTag: "Babak Kontrak & Kebebasan",
+    atmosphere: "Cahaya Ribuan Lentera Pelabuhan Liyue & Semilir Angin Anemo",
     videoSrc: "/media/teyvat-scene-2.webm",
     poster: "/media/teyvat-hero-poster.webp",
   },
   {
     id: "scene-3",
     shortName: "Inazuma & Sumeru",
-    tag: "Keabadian & Irminsul",
-    title: "Petir Tenshukaku & Akar Pohon Dunia Irminsul",
-    subtitle: "Dari isolasi keabadian Raiden Ei hingga terkuaknya rahasia Langit Palsu di Sumeru.",
+    regionTag: "Babak Keabadian & Irminsul",
+    atmosphere: "Kilatan Petir Tenshukaku & Memori Agung Pohon Dunia Irminsul",
     videoSrc: "/media/teyvat-scene-3.webm",
     poster: "/media/teyvat-hero-poster.webp",
   },
   {
     id: "scene-4",
-    shortName: "Celestia & Takdir",
-    tag: "Pengembara Bintang",
-    title: "Gerbang Langit Celestia & Jejak Sang Kembaran",
-    subtitle: "Awal mula perjalanan melintasi tujuh bangsa demi menemukan kebenaran dunia Teyvat.",
-    videoSrc: "/media/teyvat-hero.webm",
+    shortName: "Festival Lentera",
+    regionTag: "Malam Perayaan Teyvat",
+    atmosphere: "Gemilang Malam Perayaan Para Adepti & Harapan Manusia Fana",
+    videoSrc: "/media/teyvat-scene-4.webm",
+    poster: "/media/teyvat-hero-poster.webp",
+  },
+  {
+    id: "scene-5",
+    shortName: "Jejak Bintang Utara",
+    regionTag: "Perbatasan Salju & Rembulan",
+    atmosphere: "Misteri Perbatasan Dingin Menuju Snezhnaya & Takdir Langit Palsu",
+    videoSrc: "/media/teyvat-scene-5.webm",
+    poster: "/media/teyvat-hero-poster.webp",
+  },
+  {
+    id: "scene-6",
+    shortName: "Cakrawala Pengelana",
+    regionTag: "Melintasi Lautan Bintang",
+    atmosphere: "Perjalanan Sang Descender Menyingkap Kebenaran Dunia Teyvat",
+    videoSrc: "/media/teyvat-scene-6.webm",
     poster: "/media/teyvat-hero-poster.webp",
   },
 ];
 
-const AUTO_ROTATE_MS = 6500;
+const AUTO_ROTATE_MS = 7500;
+const CROSSFADE_MS = 1150;
 
 export default function HeroCinematicBanner() {
-  const [currentSceneIdx, setCurrentSceneIdx] = useState(0);
+  // Base visible video layer
+  const [activeIdx, setActiveIdx] = useState(0);
+  // Incoming video layer during smooth crossfade
+  const [incomingIdx, setIncomingIdx] = useState<number | null>(null);
+  const [incomingReady, setIncomingReady] = useState(false);
+
   const [isPlaying, setIsPlaying] = useState(true);
   const [isMuted, setIsMuted] = useState(true);
   const [progress, setProgress] = useState(0);
-  const videoRef = useRef<HTMLVideoElement>(null);
 
-  const scene = SCENES[currentSceneIdx];
+  const activeVideoRef = useRef<HTMLVideoElement>(null);
+  const incomingVideoRef = useRef<HTMLVideoElement>(null);
+  const fadeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const committedIncomingRef = useRef<number | null>(null);
 
-  useEffect(() => {
-    if (videoRef.current) {
-      videoRef.current.load();
-      if (isPlaying) {
-        videoRef.current.play().catch(() => {});
+  // Displayed UI index reflects the incoming target immediately for snappy feedback
+  const displayIdx = incomingIdx !== null ? incomingIdx : activeIdx;
+  const currentScene = SCENES[displayIdx];
+  const preloadNextIdx = (displayIdx + 1) % SCENES.length;
+
+  const startTransitionTo = useCallback(
+    (targetIdx: number) => {
+      const normalized = (targetIdx + SCENES.length) % SCENES.length;
+      if (normalized === activeIdx && incomingIdx === null) return;
+      if (normalized === incomingIdx) return;
+
+      if (fadeTimerRef.current) {
+        clearTimeout(fadeTimerRef.current);
+        fadeTimerRef.current = null;
       }
-    }
-    setProgress(0);
-  }, [currentSceneIdx]);
 
+      committedIncomingRef.current = null;
+      setProgress(0);
+      setIncomingReady(false);
+      setIncomingIdx(normalized);
+    },
+    [activeIdx, incomingIdx]
+  );
+
+  // Trigger smooth crossfade once incoming video buffer has decoded first frame
+  const commitIncomingReady = useCallback(() => {
+    if (incomingIdx === null) return;
+    if (committedIncomingRef.current === incomingIdx) return;
+    committedIncomingRef.current = incomingIdx;
+
+    setIncomingReady(true);
+    if (incomingVideoRef.current && isPlaying) {
+      incomingVideoRef.current.play().catch(() => {});
+    }
+
+    if (fadeTimerRef.current) clearTimeout(fadeTimerRef.current);
+    const targetToCommit = incomingIdx;
+    fadeTimerRef.current = setTimeout(() => {
+      setActiveIdx(targetToCommit);
+      setIncomingIdx(null);
+      setIncomingReady(false);
+      committedIncomingRef.current = null;
+    }, CROSSFADE_MS);
+  }, [incomingIdx, isPlaying]);
+
+  // Safety fallback in case browser delays onCanPlay event on background tab
   useEffect(() => {
-    if (!isPlaying) return;
-    const intervalTime = 65;
-    const totalSteps = AUTO_ROTATE_MS / intervalTime;
+    if (incomingIdx === null || incomingReady) return;
+    const safety = setTimeout(() => {
+      commitIncomingReady();
+    }, 900);
+    return () => clearTimeout(safety);
+  }, [incomingIdx, incomingReady, commitIncomingReady]);
+
+  // Sync play/pause & mute state across both video layers
+  useEffect(() => {
+    [activeVideoRef.current, incomingVideoRef.current].forEach((v) => {
+      if (!v) return;
+      v.muted = isMuted;
+      if (isPlaying) {
+        v.play().catch(() => {});
+      } else {
+        v.pause();
+      }
+    });
+  }, [isPlaying, isMuted, activeIdx, incomingIdx]);
+
+  // Auto-advance timer with smooth progress bar (pauses while crossfading)
+  useEffect(() => {
+    if (!isPlaying || incomingIdx !== null) return;
+    const stepMs = 60;
+    const totalSteps = AUTO_ROTATE_MS / stepMs;
     let step = 0;
 
-    const timer = setInterval(() => {
+    const interval = setInterval(() => {
       step++;
-      setProgress((step / totalSteps) * 100);
+      setProgress(Math.min(100, (step / totalSteps) * 100));
       if (step >= totalSteps) {
-        step = 0;
-        setCurrentSceneIdx((prev) => (prev + 1) % SCENES.length);
-        setProgress(0);
+        clearInterval(interval);
+        startTransitionTo((activeIdx + 1) % SCENES.length);
       }
-    }, intervalTime);
+    }, stepMs);
 
-    return () => clearInterval(timer);
-  }, [isPlaying, currentSceneIdx]);
+    return () => clearInterval(interval);
+  }, [isPlaying, activeIdx, incomingIdx, startTransitionTo]);
 
-  const togglePlay = () => {
-    if (!videoRef.current) return;
-    if (isPlaying) {
-      videoRef.current.pause();
-      setIsPlaying(false);
-    } else {
-      videoRef.current.play().then(() => setIsPlaying(true)).catch(() => {});
-    }
-  };
-
-  const toggleMute = () => {
-    if (!videoRef.current) return;
-    videoRef.current.muted = !isMuted;
-    setIsMuted(!isMuted);
-  };
+  useEffect(() => {
+    return () => {
+      if (fadeTimerRef.current) clearTimeout(fadeTimerRef.current);
+    };
+  }, []);
 
   const triggerGlobalSearch = () => {
     if (typeof window !== "undefined") {
@@ -126,187 +196,258 @@ export default function HeroCinematicBanner() {
     }
   };
 
+  const scrollToContent = () => {
+    const el = document.getElementById("arsip-konten");
+    if (el) el.scrollIntoView({ behavior: "smooth" });
+  };
+
   return (
-    <section className="relative overflow-hidden border-b border-gold-300/15 bg-gradient-to-b from-celestia-950 via-celestia-900 to-celestia-900">
-      {/* Subtle Modern Ambient Mesh Glow */}
-      <div className="absolute -top-28 -left-24 w-96 h-96 rounded-full bg-gold-400/10 blur-3xl pointer-events-none" />
-      <div className="absolute -bottom-28 right-0 w-96 h-96 rounded-full bg-sky-500/10 blur-3xl pointer-events-none" />
+    <section className="relative w-full min-h-[88vh] sm:min-h-[91vh] flex flex-col justify-between overflow-hidden bg-[#060B16] border-b border-gold-300/20">
+      {/* ── Top Auto-Rotate Progress Strip ── */}
+      <div className="absolute top-0 left-0 right-0 h-1 bg-black/45 z-30">
+        <div
+          className="h-full bg-gradient-to-r from-gold-400 via-gold-300 to-teal-200 transition-[width] duration-75 ease-linear"
+          style={{ width: `${incomingIdx !== null ? 100 : progress}%` }}
+        />
+      </div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 lg:py-16">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-          {/* ── Left Column: Editorial Headline, Instant Search & Primary Actions ── */}
-          <div className="lg:col-span-6 space-y-5 text-left">
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-gold-400/12 border border-gold-300/30 text-gold-300 text-xs font-bold">
-              <Sparkles size={13} />
-              <span>Portal Ensiklopedia &amp; Arsip Genshin Impact Indonesia</span>
-            </div>
+      {/* ── Full-Screen Dual-Buffer Video Background (Smooth Crossfade + Ken Burns) ── */}
+      <div className="absolute inset-0 w-full h-full overflow-hidden select-none pointer-events-none">
+        {/* Layer A: Active Base Video */}
+        <video
+          key={`base-${SCENES[activeIdx].id}`}
+          ref={activeVideoRef}
+          src={SCENES[activeIdx].videoSrc}
+          poster={SCENES[activeIdx].poster}
+          autoPlay
+          loop
+          muted={isMuted}
+          playsInline
+          className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-[8000ms] ease-out scale-[1.03]"
+        />
 
-            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-parchment leading-[1.15]">
-              Jelajahi Sejarah,{" "}
-              <span className="text-gold-300">126 Karakter</span> &amp; Misteri Dunia Teyvat
-            </h1>
+        {/* Layer B: Incoming Crossfade Video (fades + unblurs + scales smoothly over Layer A) */}
+        {incomingIdx !== null && (
+          <video
+            key={`incoming-${SCENES[incomingIdx].id}`}
+            ref={incomingVideoRef}
+            src={SCENES[incomingIdx].videoSrc}
+            autoPlay
+            loop
+            muted={isMuted}
+            playsInline
+            onLoadedData={commitIncomingReady}
+            onCanPlay={commitIncomingReady}
+            style={{
+              transition: `opacity ${CROSSFADE_MS}ms cubic-bezier(0.22, 1, 0.36, 1), transform ${CROSSFADE_MS}ms cubic-bezier(0.22, 1, 0.36, 1), filter ${CROSSFADE_MS}ms ease-out`,
+              opacity: incomingReady ? 1 : 0,
+              transform: incomingReady ? "scale(1.02)" : "scale(1.08)",
+              filter: incomingReady ? "blur(0px)" : "blur(10px)",
+            }}
+            className="absolute inset-0 w-full h-full object-cover object-center z-10"
+          />
+        )}
 
-            <p className="text-sm sm:text-base text-parchment-dim leading-relaxed max-w-xl">
-              Baca ringkasan kronologis Archon Quest, dengarkan suara karakter bahasa Jepang &amp; Narator AI,
-              atau telusuri database lengkap senjata, kuliner, set artefak, hingga 62 boss dalam satu tempat yang bersih dan cepat.
-            </p>
+        {/* Hidden Metadata Preloader for Next Scene so transitions fire with 0 lag */}
+        <video
+          key={`preload-${SCENES[preloadNextIdx].id}`}
+          src={SCENES[preloadNextIdx].videoSrc}
+          preload="metadata"
+          muted
+          playsInline
+          className="hidden"
+        />
 
-            {/* Instant Search Bar Trigger */}
-            <button
-              type="button"
-              onClick={triggerGlobalSearch}
-              className="w-full max-w-xl flex items-center justify-between gap-3 px-4 py-3.5 rounded-2xl bg-scroll-800 hover:bg-scroll-700 border border-gold-300/25 hover:border-gold-300/55 shadow-md transition-all text-left group"
-            >
-              <span className="flex items-center gap-3 text-xs sm:text-sm text-parchment-muted group-hover:text-parchment truncate">
-                <Search size={17} className="text-gold-300 shrink-0" />
-                <span className="truncate">
-                  Cari karakter, senjata, artefak, atau istilah lore...
-                </span>
+        {/* Multi-Layered Cinematic Overlay: Clear Text Readability + Seamless Bottom Blend */}
+        <div className="absolute inset-0 z-20 bg-gradient-to-r from-[#050A14]/88 via-[#050A14]/55 to-[#050A14]/30" />
+        <div className="absolute inset-0 z-20 bg-gradient-to-t from-celestia-900 via-[#050A14]/30 to-[#050A14]/55" />
+      </div>
+
+      {/* ── Top Bar Inside Hero: Dynamic Animated Scene Badge & Playback Controls ── */}
+      <div className="relative z-30 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-5 sm:pt-7 flex items-center justify-between gap-3 flex-wrap">
+        <AnimatePresence mode="wait">
+          <motion.div
+            key={currentScene.id}
+            initial={{ opacity: 0, y: -8, filter: "blur(4px)" }}
+            animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+            exit={{ opacity: 0, y: 8, filter: "blur(4px)" }}
+            transition={{ duration: 0.45, ease: "easeOut" }}
+            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-black/55 backdrop-blur-md border border-white/15 text-xs font-semibold text-teal-200 shadow-lg max-w-full"
+          >
+            <Film size={13} className="text-teal-300 shrink-0" />
+            <span className="font-bold tracking-wide truncate">
+              {currentScene.regionTag}
+            </span>
+            <span className="hidden md:inline text-white/35">•</span>
+            <span className="hidden md:inline text-slate-200/90 truncate">
+              {currentScene.atmosphere}
+            </span>
+          </motion.div>
+        </AnimatePresence>
+
+        {/* Video Controls (Prev / Play-Pause / Mute / Next) */}
+        <div className="flex items-center gap-1 bg-black/55 backdrop-blur-md p-1 rounded-full border border-white/15 shadow-lg">
+          <button
+            type="button"
+            onClick={() => startTransitionTo(displayIdx - 1)}
+            className="p-1.5 rounded-full text-slate-200 hover:text-white hover:bg-white/15 transition-colors"
+            title="Video Sebelumnya"
+            aria-label="Video Sebelumnya"
+          >
+            <ChevronLeft size={15} />
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setIsPlaying((p) => !p)}
+            className="flex items-center gap-1.5 px-2.5 py-1 rounded-full text-white hover:bg-white/15 text-xs font-bold transition-colors"
+            title={isPlaying ? "Jeda Rotasi Video" : "Putar Video"}
+          >
+            {isPlaying ? (
+              <>
+                <Pause size={13} className="text-teal-300" />
+                <span className="hidden sm:inline">Jeda</span>
+              </>
+            ) : (
+              <>
+                <Play size={13} className="text-teal-300 fill-teal-300" />
+                <span className="hidden sm:inline">Putar</span>
+              </>
+            )}
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setIsMuted((m) => !m)}
+            className="p-1.5 rounded-full text-slate-200 hover:text-white hover:bg-white/15 transition-colors"
+            title={isMuted ? "Buka Suara Video" : "Bisukan Video"}
+            aria-label={isMuted ? "Buka Suara Video" : "Bisukan Video"}
+          >
+            {isMuted ? (
+              <VolumeX size={14} className="text-slate-300" />
+            ) : (
+              <Volume2 size={14} className="text-emerald-300" />
+            )}
+          </button>
+
+          <button
+            type="button"
+            onClick={() => startTransitionTo(displayIdx + 1)}
+            className="p-1.5 rounded-full text-slate-200 hover:text-white hover:bg-white/15 transition-colors"
+            title="Video Berikutnya"
+            aria-label="Video Berikutnya"
+          >
+            <ChevronRight size={15} />
+          </button>
+        </div>
+      </div>
+
+      {/* ── Center Overlay Content: Main Title, Instant Search, CTAs & Stats Over Video ── */}
+      <div className="relative z-30 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 my-auto py-10 sm:py-14">
+        <div className="max-w-2xl space-y-5">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-400/15 backdrop-blur-md border border-teal-300/35 text-teal-200 text-xs font-bold">
+            <Sparkles size={13} />
+            <span>Portal Ensiklopedia &amp; Arsip Genshin Impact Indonesia</span>
+          </div>
+
+          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.12] drop-shadow-[0_4px_24px_rgba(0,0,0,0.65)]">
+            Jelajahi Sejarah,{" "}
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-200 via-cyan-200 to-amber-200">
+              126 Karakter
+            </span>{" "}
+            &amp; Misteri Dunia Teyvat
+          </h1>
+
+          {/* Smooth Animated Sub-caption synced with Video Scene */}
+          <p className="text-sm sm:text-base lg:text-lg text-slate-200/95 leading-relaxed drop-shadow-[0_2px_12px_rgba(0,0,0,0.75)]">
+            Baca ringkasan kronologis Archon Quest, dengarkan rekaman suara karakter Jepang &amp; Narator AI,
+            serta telusuri 256 senjata, 63 set artefak, kuliner, hingga 62 boss Teyvat.
+          </p>
+
+          {/* Frosted Glass Search Trigger Over Video */}
+          <button
+            type="button"
+            onClick={triggerGlobalSearch}
+            className="w-full max-w-xl flex items-center justify-between gap-3 px-4 py-3.5 rounded-2xl bg-black/55 hover:bg-black/70 backdrop-blur-xl border border-white/20 hover:border-teal-300/60 shadow-2xl transition-all text-left group"
+          >
+            <span className="flex items-center gap-3 text-xs sm:text-sm text-slate-200/90 group-hover:text-white truncate">
+              <Search size={17} className="text-teal-300 shrink-0" />
+              <span className="truncate">
+                Cari karakter, senjata, artefak, atau istilah lore...
               </span>
-              <kbd className="hidden sm:inline-block shrink-0 text-[11px] font-mono font-bold px-2 py-0.5 rounded-lg bg-celestia-950 text-gold-300 border border-gold-300/20">
-                Ctrl + K
-              </kbd>
-            </button>
+            </span>
+            <kbd className="hidden sm:inline-block shrink-0 text-[11px] font-mono font-bold px-2 py-0.5 rounded-lg bg-white/10 text-teal-200 border border-white/15">
+              Ctrl + K
+            </kbd>
+          </button>
 
-            {/* Primary CTA Buttons */}
-            <div className="flex flex-col xs:flex-row flex-wrap items-stretch xs:items-center gap-3 pt-1">
-              <Link
-                href="/database"
-                className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-gold-400 to-gold-500 hover:from-gold-300 hover:to-gold-400 text-celestia-950 font-extrabold text-sm shadow-lg shadow-gold-400/20 transition-all"
-              >
-                <Database size={16} />
-                <span>Buka Database</span>
-                <ArrowRight size={15} />
-              </Link>
+          {/* Primary CTA Buttons */}
+          <div className="flex flex-col xs:flex-row flex-wrap items-stretch xs:items-center gap-3 pt-1">
+            <Link
+              href="/database"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-teal-400 to-cyan-400 hover:from-teal-300 hover:to-cyan-300 text-slate-950 font-extrabold text-sm shadow-xl shadow-teal-500/25 transition-all"
+            >
+              <Database size={16} />
+              <span>Buka Database (1.7K+ Item)</span>
+              <ArrowRight size={15} />
+            </Link>
 
-              <Link
-                href="/katalog"
-                className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-scroll-800 hover:bg-scroll-700 text-parchment border border-gold-300/25 font-bold text-sm transition-all"
-              >
-                <BookOpen size={16} className="text-gold-300" />
-                <span>Katalog Cerita &amp; Audio</span>
-              </Link>
-            </div>
-
-            {/* Compact Live Metrics */}
-            <div className="grid grid-cols-4 gap-2 sm:gap-3 pt-2 max-w-xl">
-              {[
-                { num: "126", label: "Karakter" },
-                { num: "256", label: "Senjata" },
-                { num: "63", label: "Set Artefak" },
-                { num: "62", label: "Boss" },
-              ].map((stat) => (
-                <div
-                  key={stat.label}
-                  className="p-2.5 sm:p-3 rounded-xl bg-scroll-800/80 border border-gold-300/15 text-center"
-                >
-                  <p className="text-base sm:text-xl font-extrabold text-gold-300 leading-none">
-                    {stat.num}
-                  </p>
-                  <p className="text-[10px] sm:text-xs text-parchment-muted font-medium mt-1">
-                    {stat.label}
-                  </p>
-                </div>
-              ))}
-            </div>
+            <Link
+              href="/katalog"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-black/55 hover:bg-black/75 backdrop-blur-md text-white border border-white/25 hover:border-teal-300/50 font-bold text-sm transition-all shadow-lg"
+            >
+              <BookOpen size={16} className="text-teal-300" />
+              <span>Katalog Cerita &amp; Audio</span>
+            </Link>
           </div>
+        </div>
+      </div>
 
-          {/* ── Right Column: Framed Cinematic Video Showcase Card ── */}
-          <div className="lg:col-span-6 space-y-3">
-            <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-gold-300/30 bg-[#070E1A] shadow-2xl aspect-[16/10]">
-              {/* Top Progress Bar */}
-              <div className="absolute top-0 left-0 right-0 h-1 bg-black/50 z-30">
-                <div
-                  className="h-full bg-gradient-to-r from-gold-400 to-gold-200 transition-all ease-linear"
-                  style={{ width: `${progress}%` }}
-                />
-              </div>
-
-              {/* Video */}
-              <video
-                ref={videoRef}
-                src={scene.videoSrc}
-                poster={scene.poster}
-                autoPlay
-                loop
-                muted={isMuted}
-                playsInline
-                className="w-full h-full object-cover object-center"
-              />
-
-              {/* Dark Gradient Overlay inside Video Card (always dark regardless of light/dark page theme) */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#050A14] via-[#050A14]/35 to-black/35 pointer-events-none" />
-
-              {/* Top Controls inside Video Frame */}
-              <div className="absolute top-3 left-3 right-3 z-20 flex items-center justify-between gap-2">
-                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/65 backdrop-blur-md border border-white/15 text-[11px] font-bold text-teal-200">
-                  <Film size={12} />
-                  <span>{scene.tag}</span>
+      {/* ── Bottom Bar Inside Hero: 6-Video Interactive Scene Switcher + Scroll Cue ── */}
+      <div className="relative z-30 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pb-6 sm:pb-8 space-y-4">
+        <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+          {SCENES.map((s, idx) => {
+            const isSelected = displayIdx === idx;
+            return (
+              <button
+                key={s.id}
+                type="button"
+                onClick={() => startTransitionTo(idx)}
+                className={`relative shrink-0 px-3.5 py-2 rounded-xl text-left backdrop-blur-md border transition-all overflow-hidden min-w-[138px] sm:min-w-[156px] ${
+                  isSelected
+                    ? "bg-black/75 border-teal-300/70 text-white shadow-lg shadow-teal-500/15"
+                    : "bg-black/45 hover:bg-black/65 border-white/15 text-slate-300 hover:text-white"
+                }`}
+              >
+                <span className="block text-[10px] font-bold uppercase tracking-wider text-teal-300/90">
+                  Video 0{idx + 1}
                 </span>
+                <span className="block text-xs font-extrabold truncate mt-0.5">
+                  {s.shortName}
+                </span>
+                {isSelected && (
+                  <span
+                    className="absolute bottom-0 left-0 h-0.5 bg-gradient-to-r from-teal-300 to-cyan-200 transition-[width] duration-75"
+                    style={{ width: `${incomingIdx !== null ? 100 : progress}%` }}
+                  />
+                )}
+              </button>
+            );
+          })}
+        </div>
 
-                <div className="flex items-center gap-1 bg-black/65 backdrop-blur-md p-1 rounded-full border border-white/15">
-                  <button
-                    type="button"
-                    onClick={togglePlay}
-                    className="p-1.5 rounded-full text-white hover:bg-white/15 transition-colors"
-                    title={isPlaying ? "Jeda Video" : "Putar Video"}
-                    aria-label={isPlaying ? "Jeda Video" : "Putar Video"}
-                  >
-                    {isPlaying ? <Pause size={13} /> : <Play size={13} />}
-                  </button>
-                  <button
-                    type="button"
-                    onClick={toggleMute}
-                    className="p-1.5 rounded-full text-white hover:bg-white/15 transition-colors"
-                    title={isMuted ? "Nyalakan Suara" : "Bisukan"}
-                    aria-label={isMuted ? "Nyalakan Suara" : "Bisukan"}
-                  >
-                    {isMuted ? (
-                      <VolumeX size={13} className="text-slate-300" />
-                    ) : (
-                      <Volume2 size={13} className="text-emerald-300" />
-                    )}
-                  </button>
-                </div>
-              </div>
-
-              {/* Bottom Caption inside Video Frame */}
-              <div className="absolute bottom-0 left-0 right-0 z-20 p-4 sm:p-6">
-                <h2 className="text-base sm:text-xl font-extrabold text-white leading-snug mb-1 drop-shadow">
-                  {scene.title}
-                </h2>
-                <p className="text-xs text-slate-200/90 line-clamp-2 leading-relaxed">
-                  {scene.subtitle}
-                </p>
-              </div>
-            </div>
-
-            {/* Scene Selector Pills Below Video Frame */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-              {SCENES.map((s, idx) => (
-                <button
-                  key={s.id}
-                  type="button"
-                  onClick={() => {
-                    setCurrentSceneIdx(idx);
-                    setProgress(0);
-                  }}
-                  className={`px-3 py-2 rounded-xl text-left border transition-all ${
-                    currentSceneIdx === idx
-                      ? "bg-gold-400/15 border-gold-300/50 text-gold-300 font-bold shadow-sm"
-                      : "bg-scroll-800 hover:bg-scroll-700 border-gold-300/15 text-parchment-dim"
-                  }`}
-                >
-                  <span className="block text-[10px] uppercase tracking-wider opacity-75">
-                    Scene 0{idx + 1}
-                  </span>
-                  <span className="block text-xs font-bold truncate text-parchment">
-                    {s.shortName}
-                  </span>
-                </button>
-              ))}
-            </div>
-          </div>
+        <div className="flex items-center justify-between text-xs text-slate-300/80">
+          <span className="hidden sm:inline">
+            ✦ 6 latar sinematik Teyvat berganti otomatis dengan transisi crossfade halus
+          </span>
+          <button
+            type="button"
+            onClick={scrollToContent}
+            className="inline-flex items-center gap-1.5 text-teal-200 hover:text-white font-bold transition-colors ml-auto sm:ml-0"
+          >
+            <span>Gulir ke Pusat Ensiklopedia</span>
+            <ChevronDown size={15} className="animate-bounce" />
+          </button>
         </div>
       </div>
     </section>
