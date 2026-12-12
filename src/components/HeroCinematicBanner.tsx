@@ -6,8 +6,6 @@ import { AnimatePresence, motion } from "framer-motion";
 import {
   Play,
   Pause,
-  Volume2,
-  VolumeX,
   Sparkles,
   Search,
   Database,
@@ -90,7 +88,6 @@ export default function HeroCinematicBanner() {
   const [incomingReady, setIncomingReady] = useState(false);
 
   const [isPlaying, setIsPlaying] = useState(true);
-  const [isMuted, setIsMuted] = useState(true);
   const [progress, setProgress] = useState(0);
 
   const activeVideoRef = useRef<HTMLVideoElement>(null);
@@ -152,18 +149,18 @@ export default function HeroCinematicBanner() {
     return () => clearTimeout(safety);
   }, [incomingIdx, incomingReady, commitIncomingReady]);
 
-  // Sync play/pause & mute state across both video layers
+  // Sync play/pause state across both video layers
   useEffect(() => {
     [activeVideoRef.current, incomingVideoRef.current].forEach((v) => {
       if (!v) return;
-      v.muted = isMuted;
+      v.muted = true;
       if (isPlaying) {
         v.play().catch(() => {});
       } else {
         v.pause();
       }
     });
-  }, [isPlaying, isMuted, activeIdx, incomingIdx]);
+  }, [isPlaying, activeIdx, incomingIdx]);
 
   // Auto-advance timer with smooth progress bar (pauses while crossfading)
   useEffect(() => {
@@ -221,7 +218,7 @@ export default function HeroCinematicBanner() {
           poster={SCENES[activeIdx].poster}
           autoPlay
           loop
-          muted={isMuted}
+          muted
           playsInline
           className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-[8000ms] ease-out scale-[1.03]"
         />
@@ -234,7 +231,7 @@ export default function HeroCinematicBanner() {
             src={SCENES[incomingIdx].videoSrc}
             autoPlay
             loop
-            muted={isMuted}
+            muted
             playsInline
             onLoadedData={commitIncomingReady}
             onCanPlay={commitIncomingReady}
@@ -318,20 +315,6 @@ export default function HeroCinematicBanner() {
 
           <button
             type="button"
-            onClick={() => setIsMuted((m) => !m)}
-            className="p-1.5 rounded-full text-slate-200 hover:text-white hover:bg-white/15 transition-colors"
-            title={isMuted ? "Buka Suara Video" : "Bisukan Video"}
-            aria-label={isMuted ? "Buka Suara Video" : "Bisukan Video"}
-          >
-            {isMuted ? (
-              <VolumeX size={14} className="text-slate-300" />
-            ) : (
-              <Volume2 size={14} className="text-emerald-300" />
-            )}
-          </button>
-
-          <button
-            type="button"
             onClick={() => startTransitionTo(displayIdx + 1)}
             className="p-1.5 rounded-full text-slate-200 hover:text-white hover:bg-white/15 transition-colors"
             title="Video Berikutnya"
@@ -360,8 +343,8 @@ export default function HeroCinematicBanner() {
 
           {/* Smooth Animated Sub-caption synced with Video Scene */}
           <p className="text-sm sm:text-base lg:text-lg text-slate-200/95 leading-relaxed drop-shadow-[0_2px_12px_rgba(0,0,0,0.75)]">
-            Baca ringkasan kronologis Archon Quest, dengarkan rekaman suara karakter Jepang &amp; Narator AI,
-            serta telusuri 256 senjata, 63 set artefak, kuliner, hingga 62 boss Teyvat.
+            Baca ringkasan kronologis Archon Quest, biografi masa lalu tiap karakter,
+            serta telusuri ensiklopedia 256 senjata, 63 set artefak, kuliner, hingga 62 boss Teyvat.
           </p>
 
           {/* Frosted Glass Search Trigger Over Video */}
@@ -397,7 +380,7 @@ export default function HeroCinematicBanner() {
               className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-black/55 hover:bg-black/75 backdrop-blur-md text-white border border-white/25 hover:border-teal-300/50 font-bold text-sm transition-all shadow-lg"
             >
               <BookOpen size={16} className="text-teal-300" />
-              <span>Katalog Cerita &amp; Audio</span>
+              <span>Katalog Cerita &amp; Biografi</span>
             </Link>
           </div>
         </div>

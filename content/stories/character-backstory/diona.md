@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "cryo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang wanita muda yang mewarisi darah yang bukan manusia. Dia adalah bartender terkenal di Cat's Tail."
 tags: ["Mondstadt", "Diona", "cryo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

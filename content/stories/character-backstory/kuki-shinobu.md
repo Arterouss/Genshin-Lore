@@ -5,8 +5,6 @@ region: "Inazuma"
 element: "electro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Orang nomor dua di Geng Arataki yang hebat dan bisa diandalkan. Catatan: yang hebat dan bisa diandalkan itu si orang nomor duanya, bukan kelompoknya. Tolong jangan keliru."
 tags: ["Inazuma", "Kuki Shinobu", "electro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

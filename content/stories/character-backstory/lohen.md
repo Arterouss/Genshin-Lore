@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "cryo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Wakil Kapten Pasukan Jarak Jauh Knights of Favonius, seorang knight yang bertindak tanpa terikat aturan dan menyukai taktik yang tidak biasa."
 tags: ["Mondstadt", "Lohen", "cryo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

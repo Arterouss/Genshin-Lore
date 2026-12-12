@@ -16,14 +16,11 @@ import {
   Calendar,
   User,
   Tag,
-  Headphones,
-  Pause,
   ExternalLink,
 } from "lucide-react";
 import { getApprovedLores, likeLore, getLoreBySlug } from "@/lib/community";
 import { CommunityLore } from "@/types/community";
 import communityTheories from "@/data/community-theories.json";
-import { useAudio } from "@/context/AudioContext";
 import CommentSection from "@/components/CommentSection";
 import { renderFormattedContent } from "@/components/CommunityLoreReader";
 
@@ -59,25 +56,6 @@ export default function CommunityPage() {
 
   // State Pembaca Modal Naskah
   const [selectedLore, setSelectedLore] = useState<CommunityLore | null>(null);
-
-  // Audio Context
-  const { play, togglePlay, isPlaying, track } = useAudio();
-  const isThisPlaying = Boolean(isPlaying && track?.title === selectedLore?.title);
-
-  const handleAudioNarration = (lore: CommunityLore) => {
-    if (track?.title === lore.title) {
-      togglePlay();
-    } else {
-      play({
-        title: lore.title,
-        character: lore.authorName,
-        region: lore.topic,
-        speechText: `${lore.title}. Topik ${lore.topic}. Disusun oleh ${lore.authorName}. ${lore.content}`,
-        duration: "Narasi AI",
-        isAiVoice: true,
-      });
-    }
-  };
 
   // Load karya komunitas pengguna & cek query parameter
   useEffect(() => {
@@ -552,18 +530,6 @@ export default function CommunityPage() {
                 </div>
 
                 <div className="flex items-center gap-2">
-                  <button
-                    onClick={() => handleAudioNarration(selectedLore)}
-                    className={`flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-semibold transition-all border ${
-                      isThisPlaying
-                        ? "bg-gold-400 text-celestia-950 border-gold-300 font-bold animate-pulse"
-                        : "bg-celestia-850 hover:bg-celestia-800 text-gold-300 border-gold-300/25"
-                    }`}
-                  >
-                    {isThisPlaying ? <Pause size={14} /> : <Headphones size={14} />}
-                    <span>{isThisPlaying ? "Jeda Narasi" : "Narasi AI"}</span>
-                  </button>
-
                   <button
                     onClick={(e) => handleLike(e, selectedLore.id!)}
                     className={`flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-semibold transition-all border ${

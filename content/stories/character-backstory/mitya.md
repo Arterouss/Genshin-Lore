@@ -5,8 +5,6 @@ region: "Snezhnaya"
 element: "electro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang pakar spesialis energi yang jenius dan ahli dalam \"menghindari jadwal\"."
 tags: ["Snezhnaya", "Mitya", "electro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

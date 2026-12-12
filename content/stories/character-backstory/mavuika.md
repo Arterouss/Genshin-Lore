@@ -5,8 +5,6 @@ region: "Natlan"
 element: "pyro"
 category: "character-backstory"
 readingTime: "23 Menit"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/1/12/VO_JA_Mavuika_Hello.ogg/revision/latest?cb=20250101190146"
-audioDuration: "Suara Karakter (JP)"
 summary: "Now, how to introduce her? The bearer of \"Kiongozi,\" Mavuika, a leader completely worthy of leading the people of Natlan."
 tags: ["Natlan", "Mavuika", "Pyro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

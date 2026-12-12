@@ -4,8 +4,6 @@ region: "Inazuma"
 element: "none"
 category: "archon-quest"
 readingTime: "35 Menit"
-audioUrl: ""
-audioDuration: ""
 summary: "While overlooking Liyue Harbor, the Traveler takes a moment to stop and think over the recent revelations about their sibling and the Abyss Order. Paimon comforts and encourages them to keep going, and the Traveler regains their resolve to look for and confront the Unknown God an"
 tags: ["Inazuma", "Archon Quest", "Main Story", "Teyvat History"]
 publishedAt: "2026-11-04"

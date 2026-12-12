@@ -5,8 +5,6 @@ region: "Snezhnaya"
 element: "hydro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Prima Donna Rombongan Teater Korolevskiy, sang Imp Air yang terpisahkan dari sesamanya."
 tags: ["Snezhnaya", "Vodyanitsa", "hydro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

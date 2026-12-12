@@ -5,8 +5,6 @@ region: "Inazuma"
 element: "dendro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang kurir di Komaniya Express, sebuah perusahaan jasa ekspedisi yang ada di Inazuma. Seekor Nekomata yang mencintai pekerjaannya dan juga komunitas manusia."
 tags: ["Inazuma", "Kirara", "dendro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

@@ -5,8 +5,6 @@ region: "Natlan"
 element: "dendro"
 category: "character-backstory"
 readingTime: "24 Menit"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/6/6f/VO_JA_Kinich_Hello.ogg/revision/latest?cb=20240918154351"
-audioDuration: "Suara Karakter (JP)"
 summary: "\"It's one thing to charge a fee for delivering a letter, but charging for being a flame bearer on Turnfire Night? It's outrageous! Is this really a hero of ours?\""
 tags: ["Natlan", "Kinich", "Dendro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

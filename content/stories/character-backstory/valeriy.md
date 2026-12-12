@@ -5,8 +5,6 @@ region: "Snezhnaya"
 element: "electro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Ketua Batalyon Penugasan Khusus. Seorang prajurit yang mahir melindungi orang penting dan memastikan rencana berjalan lancar."
 tags: ["Snezhnaya", "Valeriy", "electro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "pyro"
 category: "character-backstory"
 readingTime: "13 Menit"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/4/41/VO_JA_Klee_Hello.ogg/revision/latest?cb=20210526232411"
-audioDuration: "Suara Karakter (JP)"
 summary: "Spark Knight yang ceria dari Knights of Favonius. Putri dari penyihir legendaris Alice Hexenzirkel, gemar meledakkan ikan di Cider Lake dan menjadi langganan ruang isolasi Jean."
 tags: ["Mondstadt","Klee","Spark Knight","Hexenzirkel","Pyro"]
 publishedAt: "2026-11-04"

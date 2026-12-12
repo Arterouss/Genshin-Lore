@@ -5,8 +5,6 @@ region: "Liyue"
 element: "geo"
 category: "character-backstory"
 readingTime: "15 Menit"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/c/c0/VO_JA_Zhongli_Hello.ogg/revision/latest?cb=20210218060452"
-audioDuration: "Suara Karakter (JP)"
 summary: "Wangsheng Funeral Parolor's [sic] mysterious consultant. Handsome, elegant, and surpassingly learned."
 tags: ["Liyue", "Zhongli", "Geo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

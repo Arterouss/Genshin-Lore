@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "cryo"
 category: "character-backstory"
 readingTime: "9 Menit"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/2/27/VO_JA_Kaeya_Hello.ogg/revision/latest?cb=20210526224740"
-audioDuration: "Suara Karakter (JP)"
 summary: "Kaeya Alberich is an adopted son to the Ragnvindr Family, the renowned wine tycoon."
 tags: ["Mondstadt", "Kaeya", "Cryo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

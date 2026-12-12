@@ -5,8 +5,6 @@ region: "Inazuma"
 element: "electro"
 category: "character-backstory"
 readingTime: "12 Menit"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/a/a8/VO_JA_Raiden_Shogun_Hello.ogg/revision/latest?cb=20210902185602"
-audioDuration: "Suara Karakter (JP)"
 summary: "Her Excellency, the Almighty Narukami Ogosho, promised the people of Inazuma an unchanging eternity to last throughout the ages."
 tags: ["Inazuma", "Raiden Shogun", "Electro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

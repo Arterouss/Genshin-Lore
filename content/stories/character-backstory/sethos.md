@@ -5,8 +5,6 @@ region: "Sumeru"
 element: "electro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Penerus Temple of Silence yang menjaga rahasia dan berasal dari padang pasir."
 tags: ["Sumeru", "Sethos", "electro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

@@ -5,8 +5,6 @@ region: "Liyue"
 element: "hydro"
 category: "character-backstory"
 readingTime: "15 Menit"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/4/49/VO_JA_Yelan_Hello.ogg/revision/latest?cb=20220601000544"
-audioDuration: "Suara Karakter (JP)"
 summary: "Yelan's identity has always been a mystery."
 tags: ["Liyue", "Yelan", "Hydro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

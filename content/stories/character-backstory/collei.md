@@ -5,8 +5,6 @@ region: "Sumeru"
 element: "dendro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang Penjaga Hutan Pemula yang aktif di Hutan Avidya. Tutur kata dan perbuatannya sangat lembut, namun kepribadiannya sedikit tertutup."
 tags: ["Sumeru", "Collei", "dendro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

@@ -5,8 +5,6 @@ region: "Sumeru"
 element: "electro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Pedagang keliling yang sulit dipahami dan paling suka dengan Mora yang berkilauan."
 tags: ["Sumeru", "Dori", "electro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

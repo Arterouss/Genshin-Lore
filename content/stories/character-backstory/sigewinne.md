@@ -5,8 +5,6 @@ region: "Fontaine"
 element: "hydro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang Melusine sekaligus suster kepala di Benteng Meropide. Dia memperlakukan setiap tahanan di penjara bawah air dengan adil."
 tags: ["Fontaine", "Sigewinne", "hydro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

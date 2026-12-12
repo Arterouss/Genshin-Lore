@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "anemo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang alkemis dipenuhi dengan rasa ingin tahu tentang semua hal. Dia meneliti bio-alkimia."
 tags: ["Mondstadt", "Sucrose", "anemo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

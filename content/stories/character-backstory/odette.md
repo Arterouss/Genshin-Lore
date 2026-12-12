@@ -5,8 +5,6 @@ region: "Snezhnaya"
 element: "cryo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Penari balet ternama dari Snezhnaya, bunga dingin yang mekar di tengah salju dan es."
 tags: ["Snezhnaya", "Odette", "cryo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

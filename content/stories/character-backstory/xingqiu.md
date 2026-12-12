@@ -5,8 +5,6 @@ region: "Liyue"
 element: "hydro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/b/bd/VO_JA_Xingqiu_Hello.ogg/revision/latest?cb=20210527195623"
-audioDuration: "Suara Karakter (JP)"
 summary: "Tuan muda kedua dari Asosiasi Perdagangan Feiyun yang tampak anggun dan terpelajar, namun memiliki jiwa pendekar pedang Guhua dan rasa keadilan yang membara."
 tags: ["Liyue","Xingqiu","Hydro","Backstory","Bintang 4","Feiyun Commerce Guild"]
 publishedAt: "2026-11-04"

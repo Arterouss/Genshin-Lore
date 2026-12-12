@@ -5,8 +5,6 @@ region: "Nod-Krai"
 element: "geo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Naturalis dan Konsultan Adventurers' Guild cabang Nod-Krai."
 tags: ["Nod-Krai", "Linnea", "geo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

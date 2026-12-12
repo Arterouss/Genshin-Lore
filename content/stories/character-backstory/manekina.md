@@ -5,8 +5,6 @@ region: "Teyvat"
 element: "none"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Manekin yang dihadiahkan kepadamu dan Paimon oleh seorang penyihir dengan nama pena \"Octavia\". Boneka ini pandai menjelajahi misteri penuh teka-teki di Miliastra Wonderland."
 tags: ["Teyvat", "Manekin Perempuan", "none", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

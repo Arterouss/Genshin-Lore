@@ -5,8 +5,6 @@ region: "Fontaine"
 element: "hydro"
 category: "story-quest"
 readingTime: "18 Menit"
-audioDuration: "Suara Karakter (JP)"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/6/62/VO_JA_Furina_Hello.ogg/revision/latest?cb=20231111062711"
 summary: "Kisah seorang manusia fana yang memikul beban kebohongan terbesar selama lima ratus tahun — menjadi tuhan palsu — demi menyelamatkan seluruh bangsa Fontaine dari kutukan profetatik Focalors."
 tags: ["Fontaine", "Furina", "Focalors", "Archon", "Hydro", "Pengorbanan"]
 publishedAt: "2026-11-04"

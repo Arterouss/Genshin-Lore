@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "geo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang pelayan yang bekerja di Knights of Favonius, memiliki impian untuk menjadi seorang Knight suatu hari kelak."
 tags: ["Mondstadt", "Noelle", "geo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

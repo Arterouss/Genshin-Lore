@@ -5,8 +5,6 @@ region: "Inazuma"
 element: "hydro"
 category: "character-backstory"
 readingTime: "15 Menit"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/5/5b/VO_JA_Kamisato_Ayato_Hello.ogg/revision/latest?cb=20220330112219"
-audioDuration: "Suara Karakter (JP)"
 summary: "Kepala Klan Kamisato yang penuh strategi dan intrik cerdas, mengendalikan Komisi Yashiro dan korps rahasia Shuumatsuban di balik bayang-bayang demi melindungi stabilitas Inazuma."
 tags: ["Inazuma","Kamisato Ayato","Yashiro Commission","Shuumatsuban","Hydro"]
 publishedAt: "2026-11-04"

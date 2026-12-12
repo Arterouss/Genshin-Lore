@@ -5,8 +5,6 @@ region: "Fontaine"
 element: "anemo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Asisten pesulap yang tidak banyak bicara. Emosinya sulit ditebak, persis seperti kucing."
 tags: ["Fontaine", "Lynette", "anemo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

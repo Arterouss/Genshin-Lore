@@ -4,8 +4,6 @@ region: "Liyue"
 element: "none"
 category: "archon-quest"
 readingTime: "22 Menit"
-audioUrl: ""
-audioDuration: ""
 summary: "After being informed by Venti that Rex Lapis is coming to Liyue this year to begin the Rite of Descension, the Traveler and Paimon quickly rush to Liyue to meet the Geo Archon before he leaves."
 tags: ["Liyue", "Archon Quest", "Main Story", "Teyvat History"]
 publishedAt: "2026-11-04"

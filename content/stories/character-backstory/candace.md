@@ -5,8 +5,6 @@ region: "Sumeru"
 element: "hydro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Keturunan Raja Deshret yang memiliki mata kiri berwarna kuning keemasan. Pelindung Desa Aaru."
 tags: ["Sumeru", "Candace", "hydro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

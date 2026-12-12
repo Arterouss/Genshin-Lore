@@ -1,10 +1,10 @@
 import Link from "next/link";
-import { Sparkles, BookOpen, Headphones, Globe, ArrowRight, Heart, Users, Database } from "lucide-react";
+import { Sparkles, BookOpen, Crown, ArrowRight, Heart, Users, Database } from "lucide-react";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Tentang Teyvat Lore — Visi & Komunitas Pengelana",
-  description: "Mengenal proyek arsip ensiklopedia, naskah cerita, dan suara karakter Genshin Impact untuk komunitas pengelana Indonesia.",
+  description: "Mengenal proyek arsip ensiklopedia, naskah cerita, dan sejarah dunia Genshin Impact untuk komunitas pengelana Indonesia.",
 };
 
 export default function AboutPage() {
@@ -60,13 +60,13 @@ export default function AboutPage() {
             </p>
           </div>
 
-          <div className="bg-celestia-800 border border-gold-300/15 rounded-xl p-5">
-            <div className="w-9 h-9 rounded-full bg-emerald-400/15 text-emerald-300 flex items-center justify-center mb-3">
-              <Headphones size={18} />
+          <div className="bg-scroll-800 border border-gold-300/15 rounded-xl p-5">
+            <div className="w-9 h-9 rounded-full bg-emerald-400/15 text-emerald-400 flex items-center justify-center mb-3">
+              <Crown size={18} />
             </div>
-            <h3 className="text-gold-200 font-semibold mb-2 font-display">Audio Karakter &amp; AI</h3>
+            <h3 className="text-gold-300 font-bold mb-2">Lore Artefak &amp; Sejarah</h3>
             <p className="text-xs text-parchment-muted leading-relaxed">
-              Dengarkan rekaman suara resmi seiyuu Jepang dari para karakter serta narator suara AI otomatis untuk menemani saat santai.
+              Telusuri 63 set artefak (5 bagian penuh), timeline sejarah purba hingga Snezhnaya, kitab terlarang, dan 62 boss Teyvat.
             </p>
           </div>
 

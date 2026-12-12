@@ -5,8 +5,6 @@ region: "Natlan"
 element: "electro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Pemuda dari Penguasa Angin Malam yang hidup di alam liar bersama segala jenis makhluk lainnya."
 tags: ["Natlan", "Ororon", "electro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

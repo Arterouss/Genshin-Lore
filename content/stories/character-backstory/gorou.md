@@ -5,8 +5,6 @@ region: "Inazuma"
 element: "geo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Jenderal pasukan di Pulau Watatsumi. Dia sangat dipercaya anak buahnya."
 tags: ["Inazuma", "Gorou", "geo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

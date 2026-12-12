@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "anemo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Grandmaster Knights of Favonius, Sang Knight of Boreas pelindung Mondstadt."
 tags: ["Mondstadt", "Varka", "anemo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

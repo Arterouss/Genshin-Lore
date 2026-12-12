@@ -5,8 +5,6 @@ region: "Nod-Krai"
 element: "electro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Robot serba bisa yang dibuat dengan kombinasi komponen mekanisme dari berbagai bangsa. Inti Sumber yang terletak di dadanya telah ada sejak waktu yang lama sekali."
 tags: ["Nod-Krai", "Ineffa", "electro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

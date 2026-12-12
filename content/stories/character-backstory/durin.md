@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "pyro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Naga yang lahir dari pena milik \"M\" akhirnya tiba di dunia manusia. Dan \"kisah\"-nya masih terus berlanjut."
 tags: ["Mondstadt", "Durin", "pyro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

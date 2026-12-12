@@ -5,8 +5,6 @@ region: "Fontaine"
 element: "cryo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Mantan Koki Kepala di Hotel Debord, pelopor \"Gastronomi Presisi\" yang terkenal dan memiliki gelar Patissiere Supreme di Fontaine, memiliki standar memasak yang sangat ketat."
 tags: ["Fontaine", "Escoffier", "cryo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

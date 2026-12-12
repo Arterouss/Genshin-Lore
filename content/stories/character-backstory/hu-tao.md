@@ -5,8 +5,6 @@ region: "Liyue"
 element: "pyro"
 category: "character-backstory"
 readingTime: "16 Menit"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/f/fe/VO_JA_Hu_Tao_Hello.ogg/revision/latest?cb=20210419212220"
-audioDuration: "Suara Karakter (JP)"
 summary: "At first glance, she appears to be a quirky and cheerful girl. No one would think that she is actually the renowned and illustrious Hu Tao."
 tags: ["Liyue", "Hu Tao", "Pyro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

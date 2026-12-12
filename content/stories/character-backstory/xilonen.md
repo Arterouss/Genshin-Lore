@@ -5,8 +5,6 @@ region: "Natlan"
 element: "geo"
 category: "character-backstory"
 readingTime: "23 Menit"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/3/39/VO_JA_Xilonen_Hello.ogg/revision/latest?cb=20241014021137"
-audioDuration: "Suara Karakter (JP)"
 summary: "Xilonen's skill with the forge is renowned throughout Natlan."
 tags: ["Natlan", "Xilonen", "Geo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

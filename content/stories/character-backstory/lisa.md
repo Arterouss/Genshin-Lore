@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "electro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Pustakawan Knights of Favonius yang sangat malas namun berwawasan sangat luas. Sumeru Akademiya menyatakan Lisa sebagai lulusan paling berbakat dalam 2 abad terakhir."
 tags: ["Mondstadt", "Lisa", "electro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

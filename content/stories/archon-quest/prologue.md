@@ -4,8 +4,6 @@ region: "Mondstadt"
 element: "none"
 category: "archon-quest"
 readingTime: "14 Menit"
-audioUrl: ""
-audioDuration: ""
 summary: "During their travels across the worlds, the Traveler and their twin sibling are confronted by an unknown entity as they were about to depart. In the ensuing battle, the unknown entity seals off the sibling, before doing the same to the Traveler, sealing their powers and putting b"
 tags: ["Mondstadt", "Archon Quest", "Main Story", "Teyvat History"]
 publishedAt: "2026-11-04"

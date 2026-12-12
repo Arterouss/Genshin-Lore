@@ -5,8 +5,6 @@ region: "Inazuma"
 element: "anemo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang detektif jenius dari Tenryou Commission. Mempunyai intuisi yang kuat dan pemikiran yang tajam."
 tags: ["Inazuma", "Shikanoin Heizou", "anemo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

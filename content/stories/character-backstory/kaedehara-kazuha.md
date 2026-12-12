@@ -5,8 +5,6 @@ region: "Inazuma"
 element: "anemo"
 category: "character-backstory"
 readingTime: "14 Menit"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/3/37/VO_JA_Kaedehara_Kazuha_Hello.ogg/revision/latest?cb=20210629115434"
-audioDuration: "Suara Karakter (JP)"
 summary: "A wandering samurai from Inazuma with a modest and gentle personality."
 tags: ["Inazuma", "Kaedehara Kazuha", "Anemo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

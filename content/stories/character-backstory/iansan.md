@@ -5,8 +5,6 @@ region: "Natlan"
 element: "electro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Kepala pelatih di klub fitnes suku Berlimpah Jaya, merupakan seorang ahli gizi yang terkenal di Natlan."
 tags: ["Natlan", "Iansan", "electro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

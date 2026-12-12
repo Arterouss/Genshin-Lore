@@ -5,8 +5,6 @@ region: "Nod-Krai"
 element: "dendro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang gadis suci yang diberkati oleh cahaya bulan dan hutan rimbun. Harapan yang lahir di antara Bani Bulan Embun."
 tags: ["Nod-Krai", "Lauma", "dendro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

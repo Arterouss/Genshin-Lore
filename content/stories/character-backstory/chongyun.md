@@ -5,8 +5,6 @@ region: "Liyue"
 element: "cryo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Anak muda pewaris klan pembasmi iblis. Dia telah melakukan segalanya yang bisa dia lakukan untuk menahan \"Luapan Energi Yang\" yang ada dalam dirinya."
 tags: ["Liyue", "Chongyun", "cryo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

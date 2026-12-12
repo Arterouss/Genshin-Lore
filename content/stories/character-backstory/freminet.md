@@ -5,8 +5,6 @@ region: "Fontaine"
 element: "cryo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Anak muda pendiam yang jago menyelam. Di balik pembawaannya yang dingin dan tidak ramah, tersembunyi hati yang murni penuh ketulusan."
 tags: ["Fontaine", "Freminet", "cryo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

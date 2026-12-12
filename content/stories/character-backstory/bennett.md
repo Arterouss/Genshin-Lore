@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "pyro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/c/ca/VO_JA_Bennett_Hello.ogg/revision/latest?cb=20210525221453"
-audioDuration: "Suara Karakter (JP)"
 summary: "Seorang petualang muda yang ramah dari Mondstadt dengan nasib malang yang legendaris, namun memiliki tekad pantang menyerah dan hati sehangat kobaran api api unggun petualangan."
 tags: ["Mondstadt","Bennett","Pyro","Backstory","Bintang 4","Adventurers Guild"]
 publishedAt: "2026-11-04"

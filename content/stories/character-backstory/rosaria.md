@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "cryo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang suster yang selain dari pakaiannya, tidak terlihat seperti seorang suster sama sekali. Dikenal karena kata-katanya yang tajam dan dingin. Sering terlihat bekerja sendiri."
 tags: ["Mondstadt", "Rosaria", "cryo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

@@ -5,8 +5,6 @@ region: "Liyue"
 element: "dendro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Murid Streetward Rambler yang paling muda. Usianya masih kecil tapi sudah seperti orang dewasa, pribadinya lemah lembut dan penuh perhatian."
 tags: ["Liyue", "Yaoyao", "dendro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

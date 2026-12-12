@@ -5,8 +5,6 @@ region: "Teyvat"
 element: "cryo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang pengunjung yang pernah muncul di celah Abyss dan Lautan Primordial. Petarung yang selalu menyendiri ini adalah guru Tartaglia dalam ilmu bela diri."
 tags: ["Teyvat", "Skirk", "cryo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

@@ -5,8 +5,6 @@ region: "Liyue"
 element: "electro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Pemimpin dari armada laut Crux Fleet. Bos wanita yang tegas dan berpendirian teguh."
 tags: ["Liyue", "Beidou", "electro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

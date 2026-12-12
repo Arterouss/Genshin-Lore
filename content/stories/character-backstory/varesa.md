@@ -5,8 +5,6 @@ region: "Natlan"
 element: "electro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang pemilik kebun yang santai dan pejuang dari Berlimpah Jaya. Calon pahlawan yang mendambakan keadilan ... dan banyak makanan!"
 tags: ["Natlan", "Varesa", "electro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

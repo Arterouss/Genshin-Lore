@@ -5,8 +5,6 @@ region: "Inazuma"
 element: "electro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang jenderal di Tenryou Commission. Sifatnya berani, tegas, dan sangat pandai bertarung."
 tags: ["Inazuma", "Kujou Sara", "electro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

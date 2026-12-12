@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "electro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/c/cb/VO_JA_Fischl_Hello.ogg/revision/latest?cb=20210526191431"
-audioDuration: "Suara Karakter (JP)"
 summary: "Prinzessin der Verurteilung dari kerajaan Immernachtreich, penjelajah misterius dari Adventurers Guild yang ditemani oleh burung gagak malam setia bernama Oz."
 tags: ["Mondstadt","Fischl","Electro","Backstory","Bintang 4","Adventurers Guild"]
 publishedAt: "2026-11-04"

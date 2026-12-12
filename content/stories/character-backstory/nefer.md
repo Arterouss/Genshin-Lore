@@ -5,8 +5,6 @@ region: "Nod-Krai"
 element: "dendro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Pemilik Curatorium of Secrets yang lihai dan penuh akal."
 tags: ["Nod-Krai", "Nefer", "dendro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

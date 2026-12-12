@@ -4,8 +4,6 @@ region: "Fontaine"
 element: "none"
 category: "archon-quest"
 readingTime: "77 Menit"
-audioUrl: ""
-audioDuration: ""
 summary: "Arriving at Caravan Ribat, Paimon reminiscences about the first time they arrived, helping free Nahida from the corrupt sages of the Sumeru Akademiya. As they prepare to go off to Fontaine, Dehya arrives and greets them, who had just finished a commission to transport some goods."
 tags: ["Fontaine", "Archon Quest", "Main Story", "Teyvat History"]
 publishedAt: "2026-11-04"

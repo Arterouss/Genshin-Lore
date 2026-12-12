@@ -5,8 +5,6 @@ region: "Liyue"
 element: "anemo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Penganyam rotan dari Chenyu Vale. Memiliki pola pikir jernih dan emosi yang baik, tangkas seperti sumber mata air pegunungan."
 tags: ["Liyue", "Lan Yan", "anemo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

@@ -3,7 +3,7 @@
 import { useState, useMemo } from "react";
 import type { StoryMeta, Region } from "@/types/story";
 import StoryCard from "./StoryCard";
-import { Search, Sparkles, SlidersHorizontal, BookOpen, Scroll, Headphones, Database, ArrowRight } from "lucide-react";
+import { Search, SlidersHorizontal, BookOpen, Scroll, UserCheck, Database, ArrowRight } from "lucide-react";
 import Link from "next/link";
 
 const REGIONS: Region[] = [
@@ -48,7 +48,7 @@ export default function StoryCatalog({
   defaultTab = "stories",
   hideTabs = false,
 }: StoryCatalogProps) {
-  // Tab utama: "stories" (Cerita & Quest) atau "characters" (Karakter & Suara JP)
+  // Tab utama: "stories" (Cerita & Quest) atau "characters" (Biografi Karakter)
   const [activeTab, setActiveTab] = useState<"stories" | "characters">(defaultTab);
   const [activeRegion, setActiveRegion] = useState<Region>("Semua");
   const [activeCategory, setActiveCategory] = useState<string>("all");
@@ -143,8 +143,8 @@ export default function StoryCatalog({
                 : "bg-celestia-900 hover:bg-celestia-800 text-parchment-dim hover:text-gold-200 border border-gold-300/20"
             }`}
           >
-            <Headphones size={17} />
-            <span>Biografi &amp; Suara JP</span>
+            <UserCheck size={17} />
+            <span>Biografi Karakter</span>
             <span
               className={`text-xs px-2 py-0.5 rounded-full ${
                 activeTab === "characters"

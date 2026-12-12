@@ -5,8 +5,6 @@ region: "Nod-Krai"
 element: "geo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Anggota tim penyelidik \"Nightmare Orioles\", kapten paling muda di satuan Lightkeeper."
 tags: ["Nod-Krai", "Illuga", "geo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

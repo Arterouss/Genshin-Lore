@@ -5,8 +5,6 @@ region: "Inazuma"
 element: "pyro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Pengurus rumah tangga Klan Kamisato. Seorang \"kepala\" yang terkenal di Inazuma."
 tags: ["Inazuma", "Thoma", "pyro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import { Cinzel } from "next/font/google";
 import "./globals.css";
-import { AudioProvider } from "@/context/AudioContext";
-import AudioPlayerBar from "@/components/AudioPlayerBar";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
@@ -13,10 +11,10 @@ const cinzel = Cinzel({
 });
 
 export const metadata: Metadata = {
-  title: "Teyvat Lore — Arsip & Audio Ringkasan Lore Genshin Impact Bahasa Indonesia",
+  title: "Teyvat Lore — Arsip Cerita & Ensiklopedia Lore Genshin Impact Bahasa Indonesia",
   description:
-    "Baca dan dengarkan ringkasan lore Genshin Impact dalam Bahasa Indonesia. Nikmati cerita backstory karakter, Archon Quest, World Quest, dan lebih banyak dalam 10–25 menit.",
-  keywords: ["Genshin Impact", "Lore", "Bahasa Indonesia", "Teyvat", "Ringkasan Cerita", "Audio"],
+    "Baca ringkasan alur cerita dan ensiklopedia lore Genshin Impact dalam Bahasa Indonesia: Archon Quest, Story Quest, World Lore, Biografi 126 Karakter, Senjata, dan Artefak.",
+  keywords: ["Genshin Impact", "Lore", "Bahasa Indonesia", "Teyvat", "Ringkasan Cerita", "Ensiklopedia"],
   other: {
     google: "notranslate",
   },
@@ -44,12 +42,9 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-full flex flex-col notranslate" translate="no">
-        <AudioProvider>
-          <Navbar />
-          <main className="flex-1">{children}</main>
-          <Footer />
-          <AudioPlayerBar />
-        </AudioProvider>
+        <Navbar />
+        <main className="flex-1">{children}</main>
+        <Footer />
       </body>
     </html>
   );

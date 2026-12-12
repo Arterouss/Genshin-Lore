@@ -5,8 +5,6 @@ region: "Liyue"
 element: "geo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang penyanyi opera Liyue yang mahir bernyanyi dan pintar menulis sandiwara. Gayanya lain dari yang lain — elegan dan lembut, persis seperti karakternya."
 tags: ["Liyue", "Yun Jin", "geo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

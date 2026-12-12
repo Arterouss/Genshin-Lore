@@ -5,8 +5,6 @@ region: "Teyvat"
 element: "pyro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "\"Penyihir\" yang Membisu, \"Malaikat\" Tanpa Suara."
 tags: ["Teyvat", "Nicole", "pyro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

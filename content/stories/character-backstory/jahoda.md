@@ -5,8 +5,6 @@ region: "Nod-Krai"
 element: "anemo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Karyawan Curatorium of Secrets yang sangat andal dan (mengaku) serba bisa!"
 tags: ["Nod-Krai", "Jahoda", "anemo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

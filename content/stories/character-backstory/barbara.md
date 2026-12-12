@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "hydro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Setiap penduduk Mondstadt mendambakan Barbara. Tetapi kata \"idola\" yang melekat padanya, dia hanya melihatnya dari majalah."
 tags: ["Mondstadt", "Barbara", "hydro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

@@ -5,8 +5,6 @@ region: "Teyvat"
 element: "geo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Adeptus kuda putih dalam legenda Liyue yang dikenal dengan nama Zibai, sosok paling misterius di dalam mitologi Liyue."
 tags: ["Teyvat", "Zibai", "geo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

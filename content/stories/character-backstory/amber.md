@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "pyro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Gadis periang yang selalu penuh semangat. Amber adalah Outrider terbaik (dan juga satu-satunya) di Knights of Favonius."
 tags: ["Mondstadt", "Amber", "pyro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

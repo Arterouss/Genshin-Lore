@@ -5,8 +5,6 @@ region: "Sumeru"
 element: "dendro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang arsitek terkenal dari Sumeru yang memedulikan terlalu banyak hal. Pecinta estetika yang terganggu oleh realita."
 tags: ["Sumeru", "Kaveh", "dendro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

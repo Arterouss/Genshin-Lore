@@ -5,8 +5,6 @@ region: "Nod-Krai"
 element: "electro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Lightkeeper dari Nod-Krai yang menjaga mercusuar dan kuburan di pulau kecil di utara. Seorang pria misterius dengan perilaku yang sangat sopan."
 tags: ["Nod-Krai", "Flins", "electro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

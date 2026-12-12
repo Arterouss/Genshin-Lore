@@ -5,8 +5,6 @@ region: "Liyue"
 element: "cryo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang murid di Bubu Pharmacy yang bertugas untuk memetik tanaman obat-obatan. Seorang zombie yang kulitnya teramat putih dan pucat, dia teramat pendiam, dan jarang menunjukkan ekspresi apa pun."
 tags: ["Liyue", "Qiqi", "cryo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

@@ -5,8 +5,6 @@ region: "Inazuma"
 element: "geo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Pemilik Chioriya Boutique. Penjahit yang namanya sangat terkenal di Fontaine."
 tags: ["Inazuma", "Chiori", "geo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

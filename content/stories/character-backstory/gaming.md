@@ -5,8 +5,6 @@ region: "Liyue"
 element: "pyro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Pengawal dari Kantor Pengawal \"Sword and Strongbox\", sekaligus ketua grup Wushou \"Wahana Dewata Kencana\"."
 tags: ["Liyue", "Gaming", "pyro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

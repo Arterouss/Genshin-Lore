@@ -4,8 +4,6 @@ region: "Sumeru"
 element: "none"
 category: "archon-quest"
 readingTime: "59 Menit"
-audioUrl: ""
-audioDuration: ""
 summary: "The Traveler and Paimon continue their search for answers in Sumeru by seeking an audience with the Dendro Archon. After passing through the tunnel from Cinnabar Cliff in The Chasm and emerging into the lush rainforest of Sumeru, they ask passing scholar Haypasia for directions, "
 tags: ["Sumeru", "Archon Quest", "Main Story", "Teyvat History"]
 publishedAt: "2026-11-04"

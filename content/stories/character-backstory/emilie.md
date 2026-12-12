@@ -5,8 +5,6 @@ region: "Fontaine"
 element: "dendro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Pembuat parfum dari Fontaine yang menyembunyikan rahasia di dalam botol parfumnya."
 tags: ["Fontaine", "Emilie", "dendro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

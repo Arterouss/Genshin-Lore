@@ -5,8 +5,6 @@ region: "Liyue"
 element: "pyro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Musisi rock 'n' roll satu-satunya di Liyue, kecintaannya yang unik terhadap musik dapat memutarbalikkan pemahaman-pemahaman masyarakat yang kaku."
 tags: ["Liyue", "Xinyan", "pyro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

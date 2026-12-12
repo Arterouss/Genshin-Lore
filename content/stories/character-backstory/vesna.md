@@ -5,8 +5,6 @@ region: "Snezhnaya"
 element: "anemo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Komandan tertinggi Druzhna, sang mata pedang Tsaritsa."
 tags: ["Snezhnaya", "Vesna", "anemo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

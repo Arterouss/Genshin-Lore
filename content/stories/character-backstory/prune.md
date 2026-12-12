@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "anemo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "\"Pemburu Penyihir\" cilik. Dia menempuh perjalanan jauh dari Nod-Krai hanya untuk menaklukkan penyihir yang, menurutnya, gemar menindas yang lemah dan melakukan segala macam kejahatan."
 tags: ["Mondstadt", "Prune", "anemo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

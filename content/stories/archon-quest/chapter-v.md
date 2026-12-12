@@ -4,8 +4,6 @@ region: "Natlan"
 element: "none"
 category: "archon-quest"
 readingTime: "87 Menit"
-audioUrl: ""
-audioDuration: ""
 summary: "Arriving at Romaritime Harbor, the Traveler and Paimon discuss heading to Natlan. Paimon remarks that they hadn't seen a single human from Natlan despite having done so from Inazuma, and thus worries if Natlan no longer has a human population. Suddenly, Charlotte appears and take"
 tags: ["Natlan", "Archon Quest", "Main Story", "Teyvat History"]
 publishedAt: "2026-11-04"

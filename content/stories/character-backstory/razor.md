@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "electro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang anak laki-laki yang tinggal di daerah Mondstadt. Jauh dari peradaban manusia dan tinggal di kalangan antara serigala di Wolvendom. Firasatnya tajam, tubuhnya lincah bagai kilat."
 tags: ["Mondstadt", "Razor", "electro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

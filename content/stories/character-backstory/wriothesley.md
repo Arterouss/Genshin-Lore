@@ -5,8 +5,6 @@ region: "Fontaine"
 element: "cryo"
 category: "character-backstory"
 readingTime: "16 Menit"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/4/4a/VO_JA_Wriothesley_Hello.ogg/revision/latest?cb=20231017201257"
-audioDuration: "Suara Karakter (JP)"
 summary: "Duke of the Fortress of Meropide. Mengubah penjara bawah air yang suram menjadi komunitas mandiri dengan hukum besi dan tinju dinginnya, serta menjaga gerbang Laut Primordial."
 tags: ["Fontaine","Wriothesley","Fortress of Meropide","Cryo","Duke"]
 publishedAt: "2026-11-04"

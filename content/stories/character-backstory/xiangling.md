@@ -5,8 +5,6 @@ region: "Liyue"
 element: "pyro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/d/d7/VO_JA_Xiangling_Hello.ogg/revision/latest?cb=20210527193949"
-audioDuration: "Suara Karakter (JP)"
 summary: "Koki kepala Restoran Wanmin yang penuh gairah di Pelabuhan Liyue, selalu berani bereksperimen dengan bahan-bahan unik demi menciptakan cita rasa kuliner baru yang tak terlupakan."
 tags: ["Liyue","Xiangling","Pyro","Backstory","Bintang 4","Wanmin Restaurant"]
 publishedAt: "2026-11-04"

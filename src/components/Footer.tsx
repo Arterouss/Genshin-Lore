@@ -33,7 +33,7 @@ export default function Footer() {
             <ul className="space-y-2 text-xs">
               <li>
                 <Link href="/katalog" className="hover:text-gold-200 transition-colors">
-                  Katalog Cerita &amp; Audio
+                  Katalog Cerita &amp; Biografi
                 </Link>
               </li>
               <li>

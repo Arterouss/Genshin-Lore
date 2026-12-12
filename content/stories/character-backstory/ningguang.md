@@ -5,8 +5,6 @@ region: "Liyue"
 element: "geo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang \"Tianquan\" dari \"Liyue Qixing\", kekayaannya tidak tertandingi di seluruh Teyvat."
 tags: ["Liyue", "Ningguang", "geo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

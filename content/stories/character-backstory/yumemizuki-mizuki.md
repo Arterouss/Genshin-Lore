@@ -5,8 +5,6 @@ region: "Inazuma"
 element: "anemo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Pemegang saham Aisa Bathhouse, psikolog klinis dari klan yumekui-baku yang berdedikasi untuk mengusir mimpi buruk dan membawa ketenangan batin bagi semua orang."
 tags: ["Inazuma", "Yumemizuki Mizuki", "anemo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

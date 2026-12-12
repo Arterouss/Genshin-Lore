@@ -4,8 +4,6 @@ region: "Snezhnaya"
 element: "cryo"
 category: "world-lore"
 readingTime: "14 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Eksplorasi mendalam bangsa Snezhnaya, kepemimpinan Sang Tsaritsa, takdir Eleven Fatui Harbingers, serta konspirasi pengumpulan ketujuh Gnosis untuk meruntuhkan tahta surgawi Celestia."
 tags: ["Snezhnaya", "Tsaritsa", "Cryo", "Fatui Harbingers", "Gnosis", "Zapolyarny Palace"]
 publishedAt: "2026-11-14"

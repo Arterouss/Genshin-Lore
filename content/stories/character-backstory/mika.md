@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "cryo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang kesatria muda yang terlahir di keluarga biasa. Di dalam kelompok pasukannya, dia bertugas sebagai \"petugas survei lapangan barisan depan\". Dia adalah orang yang rendah hati dan selalu berwaspada."
 tags: ["Mondstadt", "Mika", "cryo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

@@ -5,8 +5,6 @@ region: "Sumeru"
 element: "cryo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Siswa Darshan Rtawahist yang mengambil spesialisasi Teori Astrologi. Sering tidur berjalan, kadang kala terus terjaga sampai sekian lama. Intinya, dia bermasalah untuk urusan tidur dan istirahat."
 tags: ["Sumeru", "Layla", "cryo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

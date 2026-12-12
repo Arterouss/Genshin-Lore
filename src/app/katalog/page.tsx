@@ -7,7 +7,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Katalog Cerita & Karakter — Teyvat Lore",
   description:
-    "Jelajahi kumpulan naskah Archon Quest, Story Quest, World Lore, serta biografi dan rekaman suara karakter Genshin Impact bahasa Jepang.",
+    "Jelajahi kumpulan naskah Archon Quest, Story Quest, World Lore, serta biografi lengkap 126 karakter Genshin Impact dalam Bahasa Indonesia.",
 };
 
 export default function KatalogPage() {
@@ -41,8 +41,8 @@ export default function KatalogPage() {
 
         <p className="text-parchment-dim text-sm sm:text-base leading-relaxed">
           Arsip telah dipisahkan secara rapi: telusuri tab <strong className="text-gold-300">Alur Cerita &amp; Quest</strong> untuk
-          kronik perjalanan 7 bangsa, atau beralih ke tab <strong className="text-emerald-400">Biografi &amp; Suara JP</strong> untuk
-          mendengarkan rekaman suara resmi seiyuu dan membaca rahasia masa lalu tiap tokoh.
+          kronik perjalanan 7 bangsa, atau beralih ke tab <strong className="text-emerald-400">Biografi Karakter</strong> untuk
+          membaca kisah masa lalu dan latar belakang tiap tokoh secara mendalam.
         </p>
       </header>
 

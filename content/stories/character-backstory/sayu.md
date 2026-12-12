@@ -5,8 +5,6 @@ region: "Inazuma"
 element: "anemo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Ninja kecil anggota Shuumatsuban yang selalu terlihat kurang tidur."
 tags: ["Inazuma", "Sayu", "anemo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

@@ -5,8 +5,6 @@ region: "Teyvat"
 element: "none"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang pengembara yang berasal dari dunia lain, saudara satu-satunya yang ia miliki dirampas dari hadapannya oleh sesosok dewa, dan kini ia mengembara untuk mencari The Seven."
 tags: ["Teyvat", "Lumine", "none", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

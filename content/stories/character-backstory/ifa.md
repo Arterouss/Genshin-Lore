@@ -5,8 +5,6 @@ region: "Natlan"
 element: "anemo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Dokter hewan dari suku Bunga Bersayap, yang sangat menyukai kehidupan bersama manusia, hewan, dan makhluk hidup lainnya."
 tags: ["Natlan", "Ifa", "anemo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

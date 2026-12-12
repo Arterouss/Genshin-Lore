@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "hydro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Diakon Church of Favonius dan perwakilan Archon Anemo di Gereja."
 tags: ["Mondstadt", "Dahlia", "hydro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

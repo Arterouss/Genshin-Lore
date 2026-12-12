@@ -5,8 +5,6 @@ region: "Snezhnaya"
 element: "electro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang \"pemburu profesional\" yang mahir menjelajah hamparan salju Snezhnaya. Di balik sikapnya yang tenang, berkobar sebuah \"idealisme\" yang membara."
 tags: ["Snezhnaya", "Alyosha", "electro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

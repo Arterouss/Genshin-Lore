@@ -5,8 +5,6 @@ region: "Nod-Krai"
 element: "hydro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Gadis Bulan yang lahir di Nod-Krai, Bulan Hampa yang pulang ke kampung halamannya."
 tags: ["Nod-Krai", "Columbina", "hydro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

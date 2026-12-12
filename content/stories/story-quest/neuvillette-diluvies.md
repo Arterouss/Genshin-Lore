@@ -5,8 +5,6 @@ region: "Fontaine"
 element: "hydro"
 category: "story-quest"
 readingTime: "20 Menit"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/2/20/VO_JA_Neuvillette_Hello.ogg/revision/latest?cb=20231001191646"
-audioDuration: "Suara Karakter (JP)"
 summary: "Menyelidiki kembali tragedi 400 tahun silam yang merenggut nyawa Carole dari ras Melusine, mengungkap surat ancaman berdarah, dan menyaksikan bagaimana Sang Hakim Agung Fontaine belajar memahami hati manusia."
 tags: ["Fontaine","Neuvillette","Hydro Dragon","Melusine","Keadilan","Story Quest"]
 publishedAt: "2026-11-04"

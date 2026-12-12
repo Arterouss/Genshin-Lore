@@ -5,8 +5,6 @@ region: "Fontaine"
 element: "cryo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang reporter dari The Steambird yang selalu terlihat sangat bersemangat. Ia tidak pernah berhenti berlari ke sana kemari untuk mencari \"kebenaran\"."
 tags: ["Fontaine", "Charlotte", "cryo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

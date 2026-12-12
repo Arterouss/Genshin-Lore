@@ -5,8 +5,6 @@ region: "Natlan"
 element: "geo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Pejuang muda Nanatzcayan yang menyandang Marga Kuno \"Uthabiti\". Baik hati dan pantang menyerah, dia tumbuh lebih kuat acap kali berhasil melewati rintangan yang menghadang."
 tags: ["Natlan", "Kachina", "geo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

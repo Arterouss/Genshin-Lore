@@ -5,8 +5,6 @@ region: "Natlan"
 element: "cryo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Shaman Agung dari Penguasa Angin Malam, Nenek Itztli yang dihormati oleh orang dari semua suku."
 tags: ["Natlan", "Citlali", "cryo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

@@ -5,8 +5,6 @@ region: "Teyvat"
 element: "cryo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Dulunya dikucilkan oleh sukunya, kini menjadi pemburu dengan kemampuan tak tertandingi. Selalu siap membela yang benar dengan busurnya."
 tags: ["Teyvat", "Aloy", "cryo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

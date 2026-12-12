@@ -5,8 +5,6 @@ region: "Liyue"
 element: "pyro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang konsultan hukum yang terkenal di Liyue, di tubuh gadis muda ini juga mengalir darah Adeptus."
 tags: ["Liyue", "Yanfei", "pyro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

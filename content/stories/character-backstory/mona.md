@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "hydro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Seorang astrolog yang menyebut dirinya sendiri sebagai \"Mona si Astrolog Hebat\", dan memiliki kemampuan yang sesuai dengan julukannya. Kepandaiannya setara dengan keangkuhannya."
 tags: ["Mondstadt", "Mona", "hydro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

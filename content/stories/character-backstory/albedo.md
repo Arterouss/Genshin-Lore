@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "geo"
 category: "character-backstory"
 readingTime: "9 Menit"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/9/95/VO_JA_Albedo_Hello.ogg/revision/latest?cb=20210524005409"
-audioDuration: "Suara Karakter (JP)"
 summary: "Despite his great achievements in the field of alchemy, he does not speak of the nature of things too hastily."
 tags: ["Mondstadt", "Albedo", "Geo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

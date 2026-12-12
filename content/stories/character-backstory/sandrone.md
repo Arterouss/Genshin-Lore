@@ -5,8 +5,6 @@ region: "Snezhnaya"
 element: "cryo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Harbinger Fatui ke-7, \"Marionette\". Sosok yang menafsirkan segala fenomena melalui sudut pandang matematika, sekaligus seorang wanita elegan yang tak pernah absen dari pesta teh."
 tags: ["Snezhnaya", "Sandrone", "cryo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

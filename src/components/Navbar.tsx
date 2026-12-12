@@ -18,7 +18,6 @@ import {
   Shield,
   Compass,
   Scroll,
-  Headphones,
   UserCheck,
   ExternalLink,
   Search,
@@ -227,10 +226,10 @@ export default function Navbar() {
                         </div>
                         <div>
                           <p className="text-xs font-extrabold text-parchment">
-                            Katalog Lengkap Cerita &amp; Audio
+                            Katalog Lengkap Cerita &amp; Biografi
                           </p>
                           <p className="text-[11px] text-parchment-dim">
-                            Semua babak Archon, Story Quest &amp; Narator AI
+                            Semua babak Archon Quest, Story Quest &amp; World Lore
                           </p>
                         </div>
                       </div>
@@ -354,9 +353,9 @@ export default function Navbar() {
                       },
                       {
                         href: "/kategori/character-backstory",
-                        title: "Biografi & Suara JP",
-                        desc: "Rekaman seiyuu Jepang",
-                        icon: <Headphones size={15} className="text-purple-400" />,
+                        title: "Biografi Karakter",
+                        desc: "Kisah Character Story 1–5",
+                        icon: <BookOpen size={15} className="text-purple-400" />,
                       },
                       {
                         href: "/database?tab=materials",
@@ -657,7 +656,7 @@ export default function Navbar() {
                     {
                       href: "/katalog",
                       label: "Katalog Lore",
-                      sub: "Cerita & Audio",
+                      sub: "Cerita & Biografi",
                       icon: <BookOpen size={16} className="text-sky-400" />,
                     },
                     {
@@ -702,7 +701,7 @@ export default function Navbar() {
                   { href: "/kategori/archon-quest", label: "Archon Quest (7 Bangsa)", icon: <Scroll size={15} /> },
                   { href: "/kategori/story-quest", label: "Story Quest Karakter", icon: <Shield size={15} /> },
                   { href: "/kategori/world-lore", label: "World Lore & Khaenri'ah", icon: <Compass size={15} /> },
-                  { href: "/kategori/character-backstory", label: "Biografi & Suara Jepang (JP)", icon: <Headphones size={15} /> },
+                  { href: "/kategori/character-backstory", label: "Biografi & Masa Lalu Karakter", icon: <UserCheck size={15} /> },
                   { href: "/glosarium", label: "Faksi & Glosarium Istilah", icon: <BookMarked size={15} /> },
                   { href: "/perpustakaan", label: "Perpustakaan Kitab & 62 Boss", icon: <Skull size={15} /> },
                   { href: "/community", label: "Forum Teori Komunitas", icon: <Users size={15} /> },

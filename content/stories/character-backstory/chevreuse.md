@@ -5,8 +5,6 @@ region: "Fontaine"
 element: "pyro"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Kapten Pasukan Patroli Khusus, yang telah mengukirkan \"keadilan\" di dalam lubuk hatinya. Senjata di tangannya hanya akan ditodongkan kepada orang yang bersalah."
 tags: ["Fontaine", "Chevreuse", "pyro", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"

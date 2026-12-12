@@ -5,8 +5,6 @@ region: "Mondstadt"
 element: "cryo"
 category: "character-backstory"
 readingTime: "15 Menit"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/1/13/VO_JA_Eula_Hello.ogg/revision/latest?cb=20210526190529"
-audioDuration: "Suara Karakter (JP)"
 summary: "Kapten Reconnaissance Company Knights of Favonius (Spindrift Knight). Terlahir dari klan aristokrat zalim Lawrence, memikul stigma kebencian warga sembari melindungi kota dengan tarian pedang esnya."
 tags: ["Mondstadt","Eula","Lawrence Clan","Spindrift Knight","Cryo"]
 publishedAt: "2026-11-04"

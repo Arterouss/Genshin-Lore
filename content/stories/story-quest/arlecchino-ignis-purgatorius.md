@@ -5,8 +5,6 @@ region: "Fontaine"
 element: "pyro"
 category: "story-quest"
 readingTime: "23 Menit"
-audioUrl: "https://static.wikia.nocookie.net/gensin-impact/images/0/00/VO_JA_Arlecchino_Hello.ogg/revision/latest?cb=20240502210517"
-audioDuration: "Suara Karakter (JP)"
 summary: "Kisah kelam masa lalu Arlecchino sebagai Peruere yang harus membunuh sahabat masa kecilnya Clervie, menumbangkan \"Ibu\" Crucabena yang kejam, dan ujian darah demi melindungi anak-anak House of the Hearth dari kutukan api darah Crimson Moon."
 tags: ["Fontaine","Arlecchino","The Knave","Peruere","House of the Hearth","Story Quest"]
 publishedAt: "2026-11-04"

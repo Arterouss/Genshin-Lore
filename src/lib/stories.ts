@@ -102,8 +102,6 @@ export async function getStoryBySlug(slug: string): Promise<StoryFull | null> {
             element: char.element,
             category: "character-backstory",
             readingTime: "8 Menit",
-            audioUrl: "",
-            audioDuration: "Narasi AI",
             summary: char.summary,
             tags: [char.region, char.name, char.element, "Backstory", "Official Lore"],
             publishedAt: "2026-11-04",

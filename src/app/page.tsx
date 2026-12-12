@@ -6,7 +6,6 @@ import communityTheories from "@/data/community-theories.json";
 import {
   Sparkles,
   BookOpen,
-  Headphones,
   Globe,
   Database,
   Scroll,
@@ -134,10 +133,10 @@ export default function HomePage() {
     },
     {
       href: "/katalog",
-      badge: "Audio & Teks",
-      title: "Katalog Cerita & Suara JP",
-      desc: "Rangkuman Archon Quest, biografi karakter, rekaman seiyuu, & Narator AI.",
-      icon: <Headphones size={20} className="text-emerald-400" />,
+      badge: "Cerita & Biografi",
+      title: "Katalog Cerita & Karakter",
+      desc: "Rangkuman Archon Quest, Story Quest, World Lore, dan biografi lengkap 126 karakter.",
+      icon: <BookOpen size={20} className="text-emerald-400" />,
     },
     {
       href: "/timeline",

@@ -5,8 +5,6 @@ region: "Sumeru"
 element: "anemo"
 category: "character-backstory"
 readingTime: "8 Menit"
-audioUrl: ""
-audioDuration: "Narasi AI"
 summary: "Peneliti dari \"seratus tahun lalu\". Dia suka mengaku diri sebagai seniornya semua orang dan punya pengetahuan luas tentang berbagai naskah kuno dan segala jenis mesin."
 tags: ["Sumeru", "Faruzan", "anemo", "Backstory", "Official Lore"]
 publishedAt: "2026-11-04"
