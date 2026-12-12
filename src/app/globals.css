@@ -1,52 +1,169 @@
-@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cinzel+Decorative:wght@400;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap");
 @import "tailwindcss";
 
-/* ─── Teyvat Lore Design System: Celestia Clean Dark ────────────────────── */
+/* ─── Multi-Theme Runtime Variables ─────────────────────────────────────── */
+/* 1. DEFAULT BARU: Irminsul Astral Modern (Deep Slate + Luminous Teal/Cyan) */
+:root,
+[data-theme="irminsul"] {
+  --t-bg-950: #070E1A;
+  --t-bg-900: #0C1526;
+  --t-bg-850: #111E34;
+  --t-bg-800: #162642;
+  --t-bg-750: #1C3052;
+  --t-bg-700: #233B63;
+  --t-bg-600: #2E4C7D;
+  --t-bg-500: #3D629C;
+
+  --t-card-900: #0F1A2E;
+  --t-card-800: #13223A;
+  --t-card-700: #192C4B;
+  --t-card-600: #21385E;
+
+  /* Luminous Irminsul Teal / Astral Cyan Accent */
+  --t-accent-50:  #F0FDFA;
+  --t-accent-100: #CCFBF1;
+  --t-accent-200: #99F6E4;
+  --t-accent-300: #38E2C7;
+  --t-accent-400: #14B8A6;
+  --t-accent-500: #0D9488;
+
+  /* Crisp High-Contrast Typography */
+  --t-fg:       #F4F8FD;
+  --t-fg-dim:   #C8D6EA;
+  --t-fg-muted: #8FA3C0;
+
+  --t-prose-body:   #D5E1F2;
+  --t-prose-strong: #FFFFFF;
+  --t-prose-em:     #7CE8FF;
+  --t-card-shadow:  0 10px 28px -12px rgba(2, 8, 20, 0.7);
+  --t-glow-rgba:    rgba(56, 226, 199, 0.22);
+}
+
+/* 2. TEMA TERANG JERNIH: Fontaine Daylight Archive */
+[data-theme="daylight"] {
+  --t-bg-950: #EEF3FA;
+  --t-bg-900: #F6F9FD;
+  --t-bg-850: #FFFFFF;
+  --t-bg-800: #FFFFFF;
+  --t-bg-750: #E7EEF8;
+  --t-bg-700: #DCE6F4;
+  --t-bg-600: #C8D6EC;
+  --t-bg-500: #AEBFDC;
+
+  --t-card-900: #F1F5FB;
+  --t-card-800: #FFFFFF;
+  --t-card-700: #EEF3FA;
+  --t-card-600: #E2EAF5;
+
+  /* Royal Fontaine Sapphire-Teal Accent */
+  --t-accent-50:  #F0F9FF;
+  --t-accent-100: #075985;
+  --t-accent-200: #0369A1;
+  --t-accent-300: #0284C7;
+  --t-accent-400: #0284C7;
+  --t-accent-500: #0369A1;
+
+  /* High-Contrast Ink Foreground */
+  --t-fg:       #0F172A;
+  --t-fg-dim:   #334155;
+  --t-fg-muted: #5B6B82;
+
+  --t-prose-body:   #1E293B;
+  --t-prose-strong: #0F172A;
+  --t-prose-em:     #0369A1;
+  --t-card-shadow:  0 8px 24px -10px rgba(15, 23, 42, 0.09), 0 0 0 1px rgba(14, 116, 144, 0.1);
+  --t-glow-rgba:    rgba(2, 132, 199, 0.16);
+
+  /* Ensure pastel utility badges stay high-contrast on white surfaces */
+  --color-emerald-200: #065F46;
+  --color-emerald-300: #047857;
+  --color-cyan-200:    #155E75;
+  --color-cyan-300:    #0E7490;
+  --color-sky-200:     #075985;
+  --color-sky-300:     #0369A1;
+  --color-purple-200:  #5B21B6;
+  --color-purple-300:  #6D28D9;
+  --color-rose-200:    #9F1239;
+  --color-rose-300:    #BE123C;
+  --color-amber-200:   #92400E;
+  --color-amber-300:   #B45309;
+}
+
+/* 3. TEMA EMAS KLASIK: Celestia Gold */
+[data-theme="celestia"] {
+  --t-bg-950: #070A14;
+  --t-bg-900: #0D1221;
+  --t-bg-850: #12182B;
+  --t-bg-800: #161E35;
+  --t-bg-750: #1B2541;
+  --t-bg-700: #202C4C;
+  --t-bg-600: #28375E;
+  --t-bg-500: #334574;
+
+  --t-card-900: #111728;
+  --t-card-800: #161F36;
+  --t-card-700: #1C2844;
+  --t-card-600: #243356;
+
+  --t-accent-50:  #FFF9EA;
+  --t-accent-100: #FAEEC8;
+  --t-accent-200: #F5DA9A;
+  --t-accent-300: #EAC170;
+  --t-accent-400: #D89F42;
+  --t-accent-500: #BD8024;
+
+  --t-fg:       #F2F5FA;
+  --t-fg-dim:   #C5D0E3;
+  --t-fg-muted: #93A1BC;
+
+  --t-prose-body:   #D2DCEB;
+  --t-prose-strong: #FFFFFF;
+  --t-prose-em:     #B4EEFF;
+  --t-card-shadow:  0 10px 28px -12px rgba(0, 0, 0, 0.65);
+  --t-glow-rgba:    rgba(234, 193, 112, 0.22);
+}
+
+/* ─── Map Tailwind Tokens Dynamically to Active Theme ───────────────────── */
 @theme inline {
-  /* Background tones (complete scale so every shade compiles cleanly) */
-  --color-celestia-950:  #070A14;
-  --color-celestia-900:  #0D1221;
-  --color-celestia-850:  #12182B;
-  --color-celestia-800:  #161E35;
-  --color-celestia-750:  #1B2541;
-  --color-celestia-700:  #202C4C;
-  --color-celestia-600:  #28375E;
-  --color-celestia-500:  #334574;
+  --color-celestia-950: var(--t-bg-950);
+  --color-celestia-900: var(--t-bg-900);
+  --color-celestia-850: var(--t-bg-850);
+  --color-celestia-800: var(--t-bg-800);
+  --color-celestia-750: var(--t-bg-750);
+  --color-celestia-700: var(--t-bg-700);
+  --color-celestia-600: var(--t-bg-600);
+  --color-celestia-500: var(--t-bg-500);
 
-  /* Card / surface tones */
-  --color-scroll-900:    #111728;
-  --color-scroll-800:    #161F36;
-  --color-scroll-700:    #1C2844;
-  --color-scroll-600:    #243356;
+  --color-scroll-900:   var(--t-card-900);
+  --color-scroll-800:   var(--t-card-800);
+  --color-scroll-700:   var(--t-card-700);
+  --color-scroll-600:   var(--t-card-600);
 
-  /* Primogem Gold */
-  --color-gold-50:       #FFF9EA;
-  --color-gold-100:      #FAEEC8;
-  --color-gold-200:      #F5DA9A;
-  --color-gold-300:      #EAC170;
-  --color-gold-400:      #D89F42;
-  --color-gold-500:      #BD8024;
+  --color-gold-50:      var(--t-accent-50);
+  --color-gold-100:     var(--t-accent-100);
+  --color-gold-200:     var(--t-accent-200);
+  --color-gold-300:     var(--t-accent-300);
+  --color-gold-400:     var(--t-accent-400);
+  --color-gold-500:     var(--t-accent-500);
 
-  /* High-Contrast Readable Foreground */
-  --color-parchment:       #F2F5FA;
-  --color-parchment-dim:   #C5D0E3;
-  --color-parchment-muted: #93A1BC;
+  --color-parchment:       var(--t-fg);
+  --color-parchment-dim:   var(--t-fg-dim);
+  --color-parchment-muted: var(--t-fg-muted);
 
   /* 7 Elements */
-  --color-anemo:   #72E2C4;
-  --color-geo:     #ECC050;
-  --color-electro: #CE89F8;
-  --color-dendro:  #99E14F;
-  --color-hydro:   #55C8FC;
-  --color-pyro:    #F48454;
-  --color-cryo:    #A6ECFF;
+  --color-anemo:   #2DD4BF;
+  --color-geo:     #EAB308;
+  --color-electro: #C084FC;
+  --color-dendro:  #84CC16;
+  --color-hydro:   #38BDF8;
+  --color-pyro:    #FB7185;
+  --color-cryo:    #67E8F9;
 
   /* Typography */
-  --font-display: "Cinzel", "Georgia", serif;
-  --font-display-deco: "Cinzel Decorative", serif;
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-display-deco: "Cinzel", Georgia, serif;
   --font-body: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
 
-  /* Misc */
   --color-background: var(--color-celestia-900);
   --color-foreground: var(--color-parchment);
 }
@@ -60,21 +177,21 @@ html {
 }
 
 body {
-  background-color: #0D1221;
-  color: #F2F5FA;
+  background-color: var(--t-bg-900);
+  color: var(--t-fg);
   font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
   line-height: 1.6;
   overflow-x: clip;
+  transition: background-color 0.25s ease, color 0.25s ease;
   -webkit-font-smoothing: antialiased;
 }
 
-/* ─── Scrollbar Teyvat ──────────────────────────────── */
+/* ─── Scrollbar ─────────────────────────────────────── */
 ::-webkit-scrollbar { width: 6px; height: 6px; }
-::-webkit-scrollbar-track { background: #0D1221; }
-::-webkit-scrollbar-thumb { background: #C89B4B; border-radius: 9999px; }
-::-webkit-scrollbar-thumb:hover { background: #EAC170; }
+::-webkit-scrollbar-track { background: var(--t-bg-950); }
+::-webkit-scrollbar-thumb { background: var(--t-accent-400); border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: var(--t-accent-300); }
 
-/* Hide scrollbars cleanly on horizontal swipe containers */
 .no-scrollbar,
 .scrollbar-none {
   -ms-overflow-style: none;
@@ -85,37 +202,51 @@ body {
   display: none;
 }
 
-/* ─── Clean Card Accent (tanpa tumpang tindih dengan badge/teks) ────── */
+/* ─── Modern Card Surface ───────────────────────────── */
 .primogem-corner {
   position: relative;
-  box-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.55);
+  box-shadow: var(--t-card-shadow);
 }
 
-/* ─── Gold Divider ──────────────────────────────────── */
+[data-theme="daylight"] .star {
+  display: none;
+}
+
+/* ─── Accent Divider ────────────────────────────────── */
 .gold-divider {
   height: 1px;
-  background: linear-gradient(to right, transparent, rgba(234, 193, 112, 0.7), rgba(245, 218, 154, 0.9), rgba(234, 193, 112, 0.7), transparent);
-  opacity: 0.65;
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--t-accent-400),
+    var(--t-accent-300),
+    var(--t-accent-400),
+    transparent
+  );
+  opacity: 0.45;
 }
 
-/* ─── Glow effects (subtle & clean) ─────────────────── */
+/* ─── Glow effects ──────────────────────────────────── */
 .glow-gold {
-  box-shadow: 0 10px 30px -10px rgba(234, 193, 112, 0.22), 0 0 0 1px rgba(234, 193, 112, 0.2);
+  box-shadow: 0 12px 30px -10px var(--t-glow-rgba);
 }
 .glow-gold-text {
-  text-shadow: 0 2px 18px rgba(234, 193, 112, 0.25);
+  text-shadow: 0 2px 18px var(--t-glow-rgba);
+}
+[data-theme="daylight"] .glow-gold-text {
+  text-shadow: none;
 }
 
 /* ─── Animations ────────────────────────────────────── */
 @keyframes twinkle {
-  0%, 100% { opacity: 0.25; transform: scale(1); }
-  50%       { opacity: 0.85; transform: scale(1.25); }
+  0%, 100% { opacity: 0.2; transform: scale(1); }
+  50%       { opacity: 0.75; transform: scale(1.2); }
 }
 .star {
   position: absolute;
   width: 2px;
   height: 2px;
-  background: white;
+  background: var(--t-accent-200);
   border-radius: 50%;
   animation: twinkle var(--duration, 3s) var(--delay, 0s) ease-in-out infinite;
 }
@@ -128,6 +259,14 @@ body {
   animation: fadeIn 0.18s ease-out forwards;
 }
 
+@keyframes slideInRight {
+  from { transform: translateX(100%); }
+  to   { transform: translateX(0); }
+}
+.drawer-slide-in {
+  animation: slideInRight 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
 @keyframes slideUp {
   from { transform: translateY(100%); opacity: 0; }
   to   { transform: translateY(0);    opacity: 1; }
@@ -135,37 +274,46 @@ body {
 .audio-bar-enter { animation: slideUp 0.35s cubic-bezier(0.16,1,0.3,1) forwards; }
 
 /* ─── Element badges ────────────────────────────────── */
-.badge-anemo   { background: rgba(114,226,196,0.16); color: #8AEBD1; border-color: rgba(114,226,196,0.38); }
-.badge-geo     { background: rgba(236,192, 80,0.16); color: #F5CE6B; border-color: rgba(236,192, 80,0.38); }
-.badge-electro { background: rgba(206,137,248,0.16); color: #DCA8FF; border-color: rgba(206,137,248,0.38); }
-.badge-dendro  { background: rgba(153,225, 79,0.16); color: #B0EE6E; border-color: rgba(153,225, 79,0.38); }
-.badge-hydro   { background: rgba( 85,200,252,0.16); color: #7CD8FF; border-color: rgba( 85,200,252,0.38); }
-.badge-pyro    { background: rgba(244,132, 84,0.16); color: #FF9F77; border-color: rgba(244,132, 84,0.38); }
-.badge-cryo    { background: rgba(166,236,255,0.16); color: #BEF2FF; border-color: rgba(166,236,255,0.38); }
+.badge-anemo   { background: rgba(45,212,191,0.16); color: #2DD4BF; border-color: rgba(45,212,191,0.4); }
+.badge-geo     { background: rgba(234,179,  8,0.16); color: #FACC15; border-color: rgba(234,179,  8,0.4); }
+.badge-electro { background: rgba(192,132,252,0.16); color: #C084FC; border-color: rgba(192,132,252,0.4); }
+.badge-dendro  { background: rgba(132,204, 22,0.16); color: #A3E635; border-color: rgba(132,204, 22,0.4); }
+.badge-hydro   { background: rgba( 56,189,248,0.16); color: #38BDF8; border-color: rgba( 56,189,248,0.4); }
+.badge-pyro    { background: rgba(251,113,133,0.16); color: #FB7185; border-color: rgba(251,113,133,0.4); }
+.badge-cryo    { background: rgba(103,232,249,0.16); color: #67E8F9; border-color: rgba(103,232,249,0.4); }
 
-/* ─── Prose Teyvat (halaman baca lore — kontras tinggi & nyaman) ─────── */
+[data-theme="daylight"] .badge-anemo   { color: #0F766E; background: rgba(13,148,136,0.12); }
+[data-theme="daylight"] .badge-geo     { color: #A16207; background: rgba(202,138, 4,0.14); }
+[data-theme="daylight"] .badge-electro { color: #7E22CE; background: rgba(147, 51,234,0.12); }
+[data-theme="daylight"] .badge-dendro  { color: #3F6212; background: rgba(101,163, 13,0.14); }
+[data-theme="daylight"] .badge-hydro   { color: #0369A1; background: rgba(  2,132,199,0.12); }
+[data-theme="daylight"] .badge-pyro    { color: #BE123C; background: rgba(225, 29, 72,0.12); }
+[data-theme="daylight"] .badge-cryo    { color: #0E7490; background: rgba(  8,145,178,0.12); }
+
+/* ─── Prose Teyvat (halaman baca lore) ──────────────── */
 .prose-teyvat {
-  color: #D2DCEB;
+  color: var(--t-prose-body);
   line-height: 1.85;
   overflow-wrap: break-word;
 }
 
 .prose-teyvat h2 {
-  font-family: "Cinzel", Georgia, serif;
-  font-size: clamp(1.15rem, 2vw, 1.4rem);
-  font-weight: 700;
-  color: #F5DA9A;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  font-size: clamp(1.2rem, 2vw, 1.45rem);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--t-accent-200);
   margin-top: 2.25rem;
   margin-bottom: 0.9rem;
   padding-bottom: 0.5rem;
-  border-bottom: 1px solid rgba(234,193,112,0.25);
+  border-bottom: 1px solid color-mix(in srgb, var(--t-accent-300) 28%, transparent);
 }
 
 .prose-teyvat h3 {
-  font-family: "Cinzel", Georgia, serif;
-  font-size: clamp(1rem, 1.5vw, 1.15rem);
-  font-weight: 600;
-  color: #EAC170;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+  font-weight: 700;
+  color: var(--t-accent-300);
   margin-top: 1.75rem;
   margin-bottom: 0.65rem;
 }
@@ -175,22 +323,22 @@ body {
 }
 
 .prose-teyvat strong {
-  color: #FFFFFF;
-  font-weight: 600;
+  color: var(--t-prose-strong);
+  font-weight: 700;
 }
 
 .prose-teyvat em {
-  color: #B4EEFF;
+  color: var(--t-prose-em);
   font-style: italic;
 }
 
 .prose-teyvat blockquote {
-  border-left: 3px solid #EAC170;
-  background: rgba(234,193,112,0.08);
+  border-left: 3px solid var(--t-accent-400);
+  background: color-mix(in srgb, var(--t-accent-400) 9%, transparent);
   border-radius: 0 0.75rem 0.75rem 0;
   padding: 1rem 1.25rem;
   margin: 1.5rem 0;
-  color: #F2F5FA;
+  color: var(--t-fg);
   font-style: italic;
 }
 
@@ -214,10 +362,11 @@ body {
 }
 
 .prose-teyvat ul li::before {
-  content: "✦";
-  color: #EAC170;
-  font-size: 0.65rem;
-  margin-top: 0.45rem;
+  content: "•";
+  color: var(--t-accent-300);
+  font-weight: 800;
+  font-size: 1rem;
+  line-height: 1.5;
   flex-shrink: 0;
 }
 
@@ -242,11 +391,11 @@ body {
   content: counter(ol-counter);
   min-width: 1.5rem;
   height: 1.5rem;
-  background: rgba(234,193,112,0.18);
-  border: 1px solid rgba(234,193,112,0.4);
+  background: color-mix(in srgb, var(--t-accent-400) 16%, transparent);
+  border: 1px solid color-mix(in srgb, var(--t-accent-400) 38%, transparent);
   border-radius: 50%;
-  color: #F5DA9A;
-  font-size: 0.7rem;
+  color: var(--t-accent-300);
+  font-size: 0.72rem;
   font-weight: 700;
   display: flex;
   align-items: center;
@@ -255,13 +404,12 @@ body {
   margin-top: 0.15rem;
 }
 
-/* CN context callout */
 .prose-teyvat .cn-context {
-  background: rgba(85,200,252,0.09);
-  border: 1px solid rgba(85,200,252,0.28);
+  background: rgba(56,189,248,0.09);
+  border: 1px solid rgba(56,189,248,0.28);
   border-radius: 0.75rem;
   padding: 1rem 1.25rem;
   margin: 1.5rem 0;
   font-size: 0.92rem;
-  color: #C5D0E3;
+  color: var(--t-fg-dim);
 }

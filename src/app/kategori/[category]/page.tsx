@@ -74,7 +74,6 @@ export default async function CategoryPage({ params }: Props) {
         </div>
         <h1
           className="text-3xl sm:text-5xl font-bold text-gold-200 glow-gold-text mb-3"
-          style={{ fontFamily: "Cinzel, Georgia, serif" }}
         >
           {info.title}
         </h1>

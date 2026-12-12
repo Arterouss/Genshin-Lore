@@ -51,7 +51,7 @@ export default function StoryCard({ story }: { story: StoryMeta }) {
   const isCharacterStory = story.category === "character-backstory";
 
   return (
-    <article className="primogem-corner group relative flex flex-col bg-scroll-800 border border-gold-300/15 rounded-xl overflow-hidden hover:border-gold-300/40 transition-all duration-300 hover:glow-gold">
+    <article className="primogem-corner group relative flex flex-col bg-scroll-800 border border-gold-300/15 rounded-2xl overflow-hidden hover:border-gold-300/45 transition-all duration-300">
       {/* ── Visual Header: Karakter Photo vs. Quest Chronicle Header ── */}
       {story.coverImage ? (
         <div className="relative w-full aspect-[16/10] overflow-hidden bg-celestia-950/90 border-b border-gold-300/15">
@@ -136,10 +136,7 @@ export default function StoryCard({ story }: { story: StoryMeta }) {
         </div>
 
         {/* Title */}
-        <h3
-          className="text-parchment font-bold text-base leading-snug group-hover:text-gold-200 transition-colors"
-          style={{ fontFamily: "Cinzel, Georgia, serif" }}
-        >
+        <h3 className="text-parchment font-extrabold text-base leading-snug group-hover:text-gold-300 transition-colors">
           {story.title}
         </h3>
 
@@ -181,7 +178,7 @@ export default function StoryCard({ story }: { story: StoryMeta }) {
         <div className="flex gap-2 pt-1">
           <Link
             href={`/lore/${story.slug}`}
-            className="flex-1 flex items-center justify-center gap-1.5 bg-gold-300/10 hover:bg-gold-300/20 border border-gold-300/30 hover:border-gold-300/60 text-gold-300 hover:text-gold-200 text-xs font-semibold py-2 px-3 rounded-lg transition-all"
+            className="flex-1 flex items-center justify-center gap-1.5 bg-gold-400/12 hover:bg-gold-400/22 border border-gold-300/30 hover:border-gold-300/60 text-gold-300 text-xs font-bold py-2.5 px-3 rounded-xl transition-all"
           >
             <BookOpen size={13} />
             <span>{isCharacterStory ? "Baca Biografi" : "Baca Kisah"}</span>

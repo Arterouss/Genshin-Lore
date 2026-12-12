@@ -28,9 +28,20 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="id" className={`${cinzel.variable} h-full notranslate`} translate="no">
+    <html
+      lang="id"
+      data-theme="irminsul"
+      suppressHydrationWarning
+      className={`${cinzel.variable} h-full notranslate`}
+      translate="no"
+    >
       <head>
         <meta name="google" content="notranslate" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{var t=localStorage.getItem('teyvat_lore_theme_v2');if(t==='daylight'||t==='celestia'||t==='irminsul'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}`,
+          }}
+        />
       </head>
       <body className="min-h-full flex flex-col notranslate" translate="no">
         <AudioProvider>

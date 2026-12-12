@@ -110,7 +110,6 @@ export default function GlossaryPage() {
         </div>
         <h1
           className="text-3xl sm:text-5xl font-black text-parchment tracking-wide mb-3 glow-gold-text"
-          style={{ fontFamily: "Cinzel, Georgia, serif" }}
         >
           Faksi &amp; Glosarium Teyvat
         </h1>
@@ -224,7 +223,7 @@ export default function GlossaryPage() {
                     </div>
                     <h2
                       className="text-xl sm:text-2xl font-black text-gold-200 mb-1"
-                      style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                      
                     >
                       {faction.name}
                     </h2>
@@ -289,7 +288,7 @@ export default function GlossaryPage() {
                 </div>
                 <h2
                   className="text-lg sm:text-xl font-bold text-gold-200 mb-2"
-                  style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                  
                 >
                   {item.term}
                 </h2>

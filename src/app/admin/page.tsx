@@ -114,7 +114,7 @@ export default function AdminModerationPage() {
 
           <h1
             className="text-xl font-bold text-center text-parchment mb-1"
-            style={{ fontFamily: "Cinzel, Georgia, serif" }}
+            
           >
             Portal Moderasi Teyvat
           </h1>
@@ -178,7 +178,7 @@ export default function AdminModerationPage() {
           </div>
           <h1
             className="text-2xl sm:text-3xl font-bold text-parchment"
-            style={{ fontFamily: "Cinzel, Georgia, serif" }}
+            
           >
             Moderasi Konten Komunitas
           </h1>
@@ -300,7 +300,7 @@ export default function AdminModerationPage() {
                       </div>
                       <h3
                         className="text-lg font-bold text-parchment"
-                        style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                        
                       >
                         {item.title}
                       </h3>
@@ -385,7 +385,7 @@ export default function AdminModerationPage() {
                 </div>
                 <h3
                   className="text-base font-bold text-parchment"
-                  style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                  
                 >
                   {item.title}
                 </h3>

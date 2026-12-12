@@ -1,72 +1,70 @@
 "use client";
 
 import { useState, useRef, useEffect } from "react";
+import Link from "next/link";
 import {
   Play,
   Pause,
   Volume2,
   VolumeX,
   Sparkles,
+  Search,
+  Database,
+  BookOpen,
+  ArrowRight,
   Film,
-  ChevronLeft,
-  ChevronRight,
-  ChevronDown,
 } from "lucide-react";
 
 interface Scene {
   id: string;
+  shortName: string;
   tag: string;
   title: string;
   subtitle: string;
   videoSrc: string;
   poster: string;
-  region: string;
 }
 
 const SCENES: Scene[] = [
   {
     id: "scene-1",
-    tag: "Natlan & Fontaine",
-    region: "Perang & Keadilan",
-    title: "Saksikan Kobaran Api Suci & Rahasia Air Primordial",
-    subtitle:
-      "Dari arena pertarungan suci pahlawan Natlan hingga misteri nubuatan kuno pengadilan Fontaine, takdir Sang Pengelana terus terukir di bawah langit berbintang.",
+    shortName: "Natlan & Fontaine",
+    tag: "Perang & Keadilan",
+    title: "Kobaran Api Suci & Rahasia Samudera Primordial",
+    subtitle: "Perjuangan pahlawan Natlan di Night Kingdom dan pengorbanan 500 tahun Focalors di Fontaine.",
     videoSrc: "/media/teyvat-scene-1.webm",
     poster: "/media/teyvat-hero-poster.webp",
   },
   {
     id: "scene-2",
-    tag: "Liyue & Mondstadt",
-    region: "Kontrak & Kebebasan",
-    title: "Lentera Emas Pelabuhan Liyue & Angin Kebebasan",
-    subtitle:
-      "Ribuan lentera mengapung menghiasi malam Lantern Rite Liyue, sementara semilir angin Anemo Barbatos membimbing jiwa-jiwa pengembara menuju kebebasan sejati.",
+    shortName: "Liyue & Mondstadt",
+    tag: "Kontrak & Kebebasan",
+    title: "Lentera Pelabuhan Liyue & Nyanyian Angin",
+    subtitle: "Warisan ribuan tahun Rex Lapis dan semilir angin kebebasan Barbatos.",
     videoSrc: "/media/teyvat-scene-2.webm",
     poster: "/media/teyvat-hero-poster.webp",
   },
   {
     id: "scene-3",
-    tag: "Inazuma & Sumeru",
-    region: "Keabadian & Kebijaksanaan",
-    title: "Kilatan Petir Keabadian & Rahasia Pohon Irminsul",
-    subtitle:
-      "Menembus badai petir Tenshukaku Inazuma dan menjelajahi kedalaman gurun pasir King Deshret di Sumeru demi menyingkap tabir kebenaran tentang 'Langit Palsu'.",
+    shortName: "Inazuma & Sumeru",
+    tag: "Keabadian & Irminsul",
+    title: "Petir Tenshukaku & Akar Pohon Dunia Irminsul",
+    subtitle: "Dari isolasi keabadian Raiden Ei hingga terkuaknya rahasia Langit Palsu di Sumeru.",
     videoSrc: "/media/teyvat-scene-3.webm",
     poster: "/media/teyvat-hero-poster.webp",
   },
   {
     id: "scene-4",
-    tag: "Celestia & Pengelana",
-    region: "Takdir Dunia",
-    title: "Membuka Gerbang Takdir & Misteri Benua Teyvat",
-    subtitle:
-      "Dua pengelana melintasi lautan bintang dan terdampar di dunia Teyvat. Bersama Paimon, mulailah pengembaraan mencari saudara kembar yang hilang.",
+    shortName: "Celestia & Takdir",
+    tag: "Pengembara Bintang",
+    title: "Gerbang Langit Celestia & Jejak Sang Kembaran",
+    subtitle: "Awal mula perjalanan melintasi tujuh bangsa demi menemukan kebenaran dunia Teyvat.",
     videoSrc: "/media/teyvat-hero.webm",
     poster: "/media/teyvat-hero-poster.webp",
   },
 ];
 
-const AUTO_ROTATE_MS = 6000;
+const AUTO_ROTATE_MS = 6500;
 
 export default function HeroCinematicBanner() {
   const [currentSceneIdx, setCurrentSceneIdx] = useState(0);
@@ -89,7 +87,7 @@ export default function HeroCinematicBanner() {
 
   useEffect(() => {
     if (!isPlaying) return;
-    const intervalTime = 60;
+    const intervalTime = 65;
     const totalSteps = AUTO_ROTATE_MS / intervalTime;
     let step = 0;
 
@@ -122,182 +120,195 @@ export default function HeroCinematicBanner() {
     setIsMuted(!isMuted);
   };
 
-  const prevScene = () => {
-    setProgress(0);
-    setCurrentSceneIdx((prev) => (prev - 1 + SCENES.length) % SCENES.length);
-  };
-
-  const nextScene = () => {
-    setProgress(0);
-    setCurrentSceneIdx((prev) => (prev + 1) % SCENES.length);
-  };
-
-  const scrollToContent = () => {
-    const el = document.getElementById("arsip-konten");
-    if (el) {
-      el.scrollIntoView({ behavior: "smooth" });
+  const triggerGlobalSearch = () => {
+    if (typeof window !== "undefined") {
+      window.dispatchEvent(new Event("teyvat-open-search"));
     }
   };
 
   return (
-    <div className="relative w-full min-h-[68vh] sm:min-h-[80vh] lg:min-h-[88vh] flex flex-col justify-between overflow-hidden border-b border-gold-300/20 bg-celestia-950">
-      {/* ── Auto-Slide Gold Progress Bar ── */}
-      <div className="absolute top-0 left-0 right-0 h-1 bg-celestia-900/70 z-30 overflow-hidden">
-        <div
-          className="h-full bg-gradient-to-r from-gold-500 via-gold-300 to-amber-200 transition-all ease-linear"
-          style={{ width: `${progress}%` }}
-        />
-      </div>
+    <section className="relative overflow-hidden border-b border-gold-300/15 bg-gradient-to-b from-celestia-950 via-celestia-900 to-celestia-900">
+      {/* Subtle Modern Ambient Mesh Glow */}
+      <div className="absolute -top-28 -left-24 w-96 h-96 rounded-full bg-gold-400/10 blur-3xl pointer-events-none" />
+      <div className="absolute -bottom-28 right-0 w-96 h-96 rounded-full bg-sky-500/10 blur-3xl pointer-events-none" />
 
-      {/* ── Background Video Container ── */}
-      <div className="absolute inset-0 w-full h-full overflow-hidden">
-        <video
-          ref={videoRef}
-          src={scene.videoSrc}
-          poster={scene.poster}
-          autoPlay
-          loop
-          muted={isMuted}
-          playsInline
-          className="w-full h-full object-cover object-center filter brightness-75 contrast-[1.05] transition-opacity duration-700"
-        />
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 lg:py-16">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          {/* ── Left Column: Editorial Headline, Instant Search & Primary Actions ── */}
+          <div className="lg:col-span-6 space-y-5 text-left">
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-gold-400/12 border border-gold-300/30 text-gold-300 text-xs font-bold">
+              <Sparkles size={13} />
+              <span>Portal Ensiklopedia &amp; Arsip Genshin Impact Indonesia</span>
+            </div>
 
-        {/* High-Contrast Vignette Overlay so text is ALWAYS sharp & readable */}
-        <div className="absolute inset-0 bg-gradient-to-t from-celestia-950 via-celestia-950/55 to-celestia-950/65 pointer-events-none" />
-      </div>
+            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-parchment leading-[1.15]">
+              Jelajahi Sejarah,{" "}
+              <span className="text-gold-300">126 Karakter</span> &amp; Misteri Dunia Teyvat
+            </h1>
 
-      {/* ── Top Header Strip / Scene Badge ── */}
-      <div className="relative z-20 px-4 sm:px-8 pt-4 sm:pt-6 flex items-center justify-between gap-2 flex-wrap">
-        <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-celestia-950/85 backdrop-blur-md border border-gold-300/30 text-gold-200 text-xs font-semibold shadow-lg max-w-full">
-          <Film size={13} className="text-gold-300 shrink-0" />
-          <span className="tracking-wider uppercase text-[10px] sm:text-[11px] font-bold truncate">
-            {scene.tag}
-          </span>
-          <span className="text-parchment-muted hidden sm:inline">•</span>
-          <span className="text-parchment-dim text-[11px] hidden sm:inline">{scene.region}</span>
-        </div>
+            <p className="text-sm sm:text-base text-parchment-dim leading-relaxed max-w-xl">
+              Baca ringkasan kronologis Archon Quest, dengarkan suara karakter bahasa Jepang &amp; Narator AI,
+              atau telusuri database lengkap senjata, kuliner, set artefak, hingga 62 boss dalam satu tempat yang bersih dan cepat.
+            </p>
 
-        {/* Controls: Play & Sound Toggle */}
-        <div className="flex items-center gap-1 bg-celestia-950/85 backdrop-blur-md p-1 rounded-full border border-gold-300/25 shadow-lg">
-          <button
-            onClick={togglePlay}
-            className="flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-full hover:bg-celestia-800 text-parchment hover:text-gold-200 text-xs font-semibold transition-colors"
-            title={isPlaying ? "Jeda Video" : "Putar Video"}
-            aria-label={isPlaying ? "Jeda Video" : "Putar Video"}
-          >
-            {isPlaying ? (
-              <>
-                <Pause size={13} className="text-gold-300" />
-                <span className="hidden sm:inline">Jeda</span>
-              </>
-            ) : (
-              <>
-                <Play size={13} className="text-gold-300 fill-gold-300" />
-                <span className="hidden sm:inline">Putar</span>
-              </>
-            )}
-          </button>
+            {/* Instant Search Bar Trigger */}
+            <button
+              type="button"
+              onClick={triggerGlobalSearch}
+              className="w-full max-w-xl flex items-center justify-between gap-3 px-4 py-3.5 rounded-2xl bg-scroll-800 hover:bg-scroll-700 border border-gold-300/25 hover:border-gold-300/55 shadow-md transition-all text-left group"
+            >
+              <span className="flex items-center gap-3 text-xs sm:text-sm text-parchment-muted group-hover:text-parchment truncate">
+                <Search size={17} className="text-gold-300 shrink-0" />
+                <span className="truncate">
+                  Cari karakter, senjata, artefak, atau istilah lore...
+                </span>
+              </span>
+              <kbd className="hidden sm:inline-block shrink-0 text-[11px] font-mono font-bold px-2 py-0.5 rounded-lg bg-celestia-950 text-gold-300 border border-gold-300/20">
+                Ctrl + K
+              </kbd>
+            </button>
 
-          <button
-            onClick={toggleMute}
-            className="p-1.5 rounded-full hover:bg-celestia-800 text-parchment hover:text-gold-200 transition-colors"
-            title={isMuted ? "Buka Suara" : "Bisukan"}
-            aria-label={isMuted ? "Buka Suara" : "Bisukan"}
-          >
-            {isMuted ? (
-              <VolumeX size={15} className="text-parchment-dim" />
-            ) : (
-              <Volume2 size={15} className="text-emerald-300" />
-            )}
-          </button>
-        </div>
-      </div>
+            {/* Primary CTA Buttons */}
+            <div className="flex flex-col xs:flex-row flex-wrap items-stretch xs:items-center gap-3 pt-1">
+              <Link
+                href="/database"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-gold-400 to-gold-500 hover:from-gold-300 hover:to-gold-400 text-celestia-950 font-extrabold text-sm shadow-lg shadow-gold-400/20 transition-all"
+              >
+                <Database size={16} />
+                <span>Buka Database</span>
+                <ArrowRight size={15} />
+              </Link>
 
-      {/* ── Desktop Floating Arrows (hidden on narrow mobile to prevent text overlap) ── */}
-      <button
-        onClick={prevScene}
-        className="hidden md:flex absolute left-4 lg:left-6 top-1/2 -translate-y-1/2 z-20 p-2.5 rounded-full bg-celestia-950/75 hover:bg-celestia-800 text-parchment hover:text-gold-300 border border-gold-300/25 backdrop-blur-md transition-all shadow-xl"
-        aria-label="Scene Sebelumnya"
-        title="Scene Sebelumnya"
-      >
-        <ChevronLeft size={22} />
-      </button>
+              <Link
+                href="/katalog"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-scroll-800 hover:bg-scroll-700 text-parchment border border-gold-300/25 font-bold text-sm transition-all"
+              >
+                <BookOpen size={16} className="text-gold-300" />
+                <span>Katalog Cerita &amp; Audio</span>
+              </Link>
+            </div>
 
-      <button
-        onClick={nextScene}
-        className="hidden md:flex absolute right-4 lg:right-6 top-1/2 -translate-y-1/2 z-20 p-2.5 rounded-full bg-celestia-950/75 hover:bg-celestia-800 text-parchment hover:text-gold-300 border border-gold-300/25 backdrop-blur-md transition-all shadow-xl"
-        aria-label="Scene Berikutnya"
-        title="Scene Berikutnya"
-      >
-        <ChevronRight size={22} />
-      </button>
-
-      {/* ── Bottom Content: Clear High-Contrast Title, Subtitle, Controls ── */}
-      <div className="relative z-20 px-4 sm:px-10 pb-6 sm:pb-10 pt-10 max-w-4xl mx-auto text-center flex flex-col items-center">
-        <div className="flex items-center justify-center gap-2 mb-2.5">
-          <div className="gold-divider w-8 sm:w-12" />
-          <span className="text-gold-200 text-[10px] sm:text-xs tracking-[0.22em] sm:tracking-[0.28em] uppercase font-bold flex items-center gap-1.5">
-            <Sparkles size={12} className="text-gold-300" />
-            Benua Teyvat Terbuka
-          </span>
-          <div className="gold-divider w-8 sm:w-12" />
-        </div>
-
-        <h2
-          className="text-2xl sm:text-4xl lg:text-5xl font-black text-gold-100 mb-3 leading-snug drop-shadow-[0_2px_16px_rgba(0,0,0,0.85)]"
-          style={{ fontFamily: "Cinzel, Georgia, serif" }}
-        >
-          {scene.title}
-        </h2>
-
-        <p className="text-parchment text-xs sm:text-base max-w-2xl mx-auto leading-relaxed mb-5 drop-shadow-[0_1px_10px_rgba(0,0,0,0.9)]">
-          {scene.subtitle}
-        </p>
-
-        {/* Scene Switcher Bar (Mobile & Desktop accessible) */}
-        <div className="flex items-center gap-2 mb-5 bg-celestia-950/85 backdrop-blur-md px-3 py-1.5 rounded-full border border-gold-300/25 shadow-lg">
-          <button
-            onClick={prevScene}
-            className="md:hidden p-1 text-parchment-dim hover:text-gold-200"
-            aria-label="Scene Sebelumnya"
-          >
-            <ChevronLeft size={15} />
-          </button>
-
-          <div className="flex items-center gap-2 px-1">
-            {SCENES.map((s, idx) => (
-              <button
-                key={s.id}
-                onClick={() => setCurrentSceneIdx(idx)}
-                className={`transition-all rounded-full ${
-                  currentSceneIdx === idx
-                    ? "w-7 h-2 bg-gradient-to-r from-gold-400 to-gold-200"
-                    : "w-2 h-2 bg-celestia-600 hover:bg-gold-300/70"
-                }`}
-                title={`Pindah ke Scene ${idx + 1}: ${s.region}`}
-                aria-label={`Scene ${idx + 1}`}
-              />
-            ))}
+            {/* Compact Live Metrics */}
+            <div className="grid grid-cols-4 gap-2 sm:gap-3 pt-2 max-w-xl">
+              {[
+                { num: "126", label: "Karakter" },
+                { num: "256", label: "Senjata" },
+                { num: "63", label: "Set Artefak" },
+                { num: "62", label: "Boss" },
+              ].map((stat) => (
+                <div
+                  key={stat.label}
+                  className="p-2.5 sm:p-3 rounded-xl bg-scroll-800/80 border border-gold-300/15 text-center"
+                >
+                  <p className="text-base sm:text-xl font-extrabold text-gold-300 leading-none">
+                    {stat.num}
+                  </p>
+                  <p className="text-[10px] sm:text-xs text-parchment-muted font-medium mt-1">
+                    {stat.label}
+                  </p>
+                </div>
+              ))}
+            </div>
           </div>
 
-          <button
-            onClick={nextScene}
-            className="md:hidden p-1 text-parchment-dim hover:text-gold-200"
-            aria-label="Scene Berikutnya"
-          >
-            <ChevronRight size={15} />
-          </button>
-        </div>
+          {/* ── Right Column: Framed Cinematic Video Showcase Card ── */}
+          <div className="lg:col-span-6 space-y-3">
+            <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-gold-300/30 bg-[#070E1A] shadow-2xl aspect-[16/10]">
+              {/* Top Progress Bar */}
+              <div className="absolute top-0 left-0 right-0 h-1 bg-black/50 z-30">
+                <div
+                  className="h-full bg-gradient-to-r from-gold-400 to-gold-200 transition-all ease-linear"
+                  style={{ width: `${progress}%` }}
+                />
+              </div>
 
-        {/* Scroll Down Prompt */}
-        <button
-          onClick={scrollToContent}
-          className="group inline-flex items-center gap-2 px-4 py-2 rounded-full bg-celestia-900/90 hover:bg-celestia-800 border border-gold-300/35 text-gold-200 text-xs font-bold transition-all shadow-lg"
-        >
-          <span>Jelajahi Arsip di Bawah</span>
-          <ChevronDown size={15} className="group-hover:translate-y-0.5 transition-transform" />
-        </button>
+              {/* Video */}
+              <video
+                ref={videoRef}
+                src={scene.videoSrc}
+                poster={scene.poster}
+                autoPlay
+                loop
+                muted={isMuted}
+                playsInline
+                className="w-full h-full object-cover object-center"
+              />
+
+              {/* Dark Gradient Overlay inside Video Card (always dark regardless of light/dark page theme) */}
+              <div className="absolute inset-0 bg-gradient-to-t from-[#050A14] via-[#050A14]/35 to-black/35 pointer-events-none" />
+
+              {/* Top Controls inside Video Frame */}
+              <div className="absolute top-3 left-3 right-3 z-20 flex items-center justify-between gap-2">
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/65 backdrop-blur-md border border-white/15 text-[11px] font-bold text-teal-200">
+                  <Film size={12} />
+                  <span>{scene.tag}</span>
+                </span>
+
+                <div className="flex items-center gap-1 bg-black/65 backdrop-blur-md p-1 rounded-full border border-white/15">
+                  <button
+                    type="button"
+                    onClick={togglePlay}
+                    className="p-1.5 rounded-full text-white hover:bg-white/15 transition-colors"
+                    title={isPlaying ? "Jeda Video" : "Putar Video"}
+                    aria-label={isPlaying ? "Jeda Video" : "Putar Video"}
+                  >
+                    {isPlaying ? <Pause size={13} /> : <Play size={13} />}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={toggleMute}
+                    className="p-1.5 rounded-full text-white hover:bg-white/15 transition-colors"
+                    title={isMuted ? "Nyalakan Suara" : "Bisukan"}
+                    aria-label={isMuted ? "Nyalakan Suara" : "Bisukan"}
+                  >
+                    {isMuted ? (
+                      <VolumeX size={13} className="text-slate-300" />
+                    ) : (
+                      <Volume2 size={13} className="text-emerald-300" />
+                    )}
+                  </button>
+                </div>
+              </div>
+
+              {/* Bottom Caption inside Video Frame */}
+              <div className="absolute bottom-0 left-0 right-0 z-20 p-4 sm:p-6">
+                <h2 className="text-base sm:text-xl font-extrabold text-white leading-snug mb-1 drop-shadow">
+                  {scene.title}
+                </h2>
+                <p className="text-xs text-slate-200/90 line-clamp-2 leading-relaxed">
+                  {scene.subtitle}
+                </p>
+              </div>
+            </div>
+
+            {/* Scene Selector Pills Below Video Frame */}
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+              {SCENES.map((s, idx) => (
+                <button
+                  key={s.id}
+                  type="button"
+                  onClick={() => {
+                    setCurrentSceneIdx(idx);
+                    setProgress(0);
+                  }}
+                  className={`px-3 py-2 rounded-xl text-left border transition-all ${
+                    currentSceneIdx === idx
+                      ? "bg-gold-400/15 border-gold-300/50 text-gold-300 font-bold shadow-sm"
+                      : "bg-scroll-800 hover:bg-scroll-700 border-gold-300/15 text-parchment-dim"
+                  }`}
+                >
+                  <span className="block text-[10px] uppercase tracking-wider opacity-75">
+                    Scene 0{idx + 1}
+                  </span>
+                  <span className="block text-xs font-bold truncate text-parchment">
+                    {s.shortName}
+                  </span>
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
       </div>
-    </div>
+    </section>
   );
 }

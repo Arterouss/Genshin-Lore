@@ -18,7 +18,6 @@ export default function AboutPage() {
         </div>
         <h1
           className="text-3xl sm:text-5xl font-bold text-gold-200 glow-gold-text mb-4"
-          style={{ fontFamily: "Cinzel, Georgia, serif" }}
         >
           Teyvat Lore
         </h1>
@@ -34,7 +33,7 @@ export default function AboutPage() {
         <section className="bg-scroll-800 border border-gold-300/15 rounded-2xl p-6 sm:p-8 primogem-corner">
           <h2
             className="text-xl font-bold text-gold-200 mb-3"
-            style={{ fontFamily: "Cinzel, Georgia, serif" }}
+            
           >
             ✦ Mengapa Proyek Ini Lahir?
           </h2>
@@ -86,7 +85,7 @@ export default function AboutPage() {
         <section className="bg-celestia-800/60 border border-gold-300/15 rounded-2xl p-6 sm:p-8">
           <h2
             className="text-xl font-bold text-gold-200 mb-3"
-            style={{ fontFamily: "Cinzel, Georgia, serif" }}
+            
           >
             ✦ Kolaborasi Bersama Komunitas
           </h2>

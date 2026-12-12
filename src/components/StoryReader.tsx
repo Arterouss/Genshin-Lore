@@ -318,7 +318,7 @@ export default function StoryReader({ story }: { story: StoryFull }) {
 
           <h1
             className="text-2xl sm:text-4xl font-bold text-gold-200 leading-tight mb-4 glow-gold-text"
-            style={{ fontFamily: "Cinzel, Georgia, serif" }}
+            
           >
             {story.title}
           </h1>
@@ -512,7 +512,7 @@ export default function StoryReader({ story }: { story: StoryFull }) {
                 </span>
                 <h3
                   className="text-lg sm:text-xl font-bold text-gold-200"
-                  style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                  
                 >
                   Material Ascension &amp; Perlengkapan {linkedCharacter.name}
                 </h3>

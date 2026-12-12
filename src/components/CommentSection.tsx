@@ -215,7 +215,7 @@ export default function CommentSection({ storySlug, storyTitle }: CommentSection
             <MessageSquare className="text-gold-300" size={20} />
             <h2
               className="text-xl sm:text-2xl font-bold text-gold-200"
-              style={{ fontFamily: "Cinzel, Georgia, serif" }}
+              
             >
               Ruang Diskusi & Teori Pengelana
             </h2>

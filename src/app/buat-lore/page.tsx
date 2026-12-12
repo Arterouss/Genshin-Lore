@@ -188,7 +188,7 @@ export default function BuatLorePage() {
         </div>
         <h1
           className="text-2xl sm:text-3xl font-bold text-parchment tracking-wide mb-2"
-          style={{ fontFamily: "Cinzel, Georgia, serif" }}
+          
         >
           Tulis & Bagikan Lore Komunitas
         </h1>
@@ -207,7 +207,7 @@ export default function BuatLorePage() {
           </div>
           <h2
             className="text-2xl sm:text-3xl font-bold text-parchment mb-2"
-            style={{ fontFamily: "Cinzel, Georgia, serif" }}
+            
           >
             Naskah Berhasil Diterbitkan!
           </h2>
@@ -538,7 +538,7 @@ export default function BuatLorePage() {
                 </span>
                 <h1
                   className="text-2xl sm:text-3xl font-bold text-parchment mb-2"
-                  style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                  
                 >
                   {title || "Judul Naskah Belum Diisi"}
                 </h1>

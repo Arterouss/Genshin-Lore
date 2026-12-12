@@ -75,7 +75,7 @@ export function renderFormattedContent(content: string) {
         <h3
           key={`h3-${idx}`}
           className="text-xl sm:text-2xl font-bold text-gold-300 mt-10 mb-4 pb-2 border-b border-gold-300/20 flex items-center gap-2"
-          style={{ fontFamily: "Cinzel, Georgia, serif" }}
+          
         >
           <span className="w-1.5 h-6 bg-gold-400 rounded-full" />
           {trimmed.replace(/^###\s+/, "")}
@@ -87,7 +87,7 @@ export function renderFormattedContent(content: string) {
         <h2
           key={`h2-${idx}`}
           className="text-2xl sm:text-3xl font-bold text-gold-200 mt-12 mb-5 glow-gold-text"
-          style={{ fontFamily: "Cinzel, Georgia, serif" }}
+          
         >
           {trimmed.replace(/^##\s+/, "")}
         </h2>
@@ -218,7 +218,7 @@ export default function CommunityLoreReader({ slug, initialLore }: CommunityLore
       <div className="max-w-2xl mx-auto px-4 py-20 text-center space-y-4">
         <h1
           className="text-2xl font-bold text-parchment"
-          style={{ fontFamily: "Cinzel, Georgia, serif" }}
+          
         >
           Naskah Tidak Ditemukan
         </h1>
@@ -264,7 +264,7 @@ export default function CommunityLoreReader({ slug, initialLore }: CommunityLore
 
         <h1
           className="text-2xl sm:text-4xl font-bold text-parchment tracking-wide leading-tight glow-gold-text"
-          style={{ fontFamily: "Cinzel, Georgia, serif" }}
+          
         >
           {lore.title}
         </h1>
@@ -380,7 +380,7 @@ export default function CommunityLoreReader({ slug, initialLore }: CommunityLore
         <Sparkles className="mx-auto text-gold-300" size={24} />
         <h3
           className="text-xl font-bold text-parchment"
-          style={{ fontFamily: "Cinzel, Georgia, serif" }}
+          
         >
           Punya Bukti atau Teori Tambahan?
         </h3>

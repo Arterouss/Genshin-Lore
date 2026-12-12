@@ -343,7 +343,6 @@ export default function DatabasePage() {
         </div>
         <h1
           className="text-3xl sm:text-5xl font-extrabold text-parchment tracking-wide mb-3"
-          style={{ fontFamily: "Cinzel, Georgia, serif" }}
         >
           Database &amp; Inventaris Teyvat
         </h1>
@@ -743,7 +742,7 @@ export default function DatabasePage() {
               <div className="p-3 sm:p-5 flex flex-col gap-1.5 sm:gap-2.5 flex-1">
                 <h3
                   className="text-parchment font-bold text-sm sm:text-lg group-hover:text-gold-200 transition-colors line-clamp-1"
-                  style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                  
                 >
                   {c.name}
                 </h3>
@@ -824,7 +823,7 @@ export default function DatabasePage() {
                   </div>
                   <h3
                     className="text-parchment font-bold text-base group-hover:text-gold-200 transition-colors line-clamp-1"
-                    style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                    
                   >
                     {w.name}
                   </h3>
@@ -904,7 +903,7 @@ export default function DatabasePage() {
                   </div>
                   <h3
                     className="text-parchment font-bold text-base group-hover:text-gold-200 transition-colors line-clamp-1"
-                    style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                    
                   >
                     {art.name}
                   </h3>
@@ -994,7 +993,7 @@ export default function DatabasePage() {
 
                   <h3
                     className="text-parchment font-bold text-base group-hover:text-gold-200 transition-colors line-clamp-1"
-                    style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                    
                   >
                     {food.name}
                   </h3>
@@ -1071,7 +1070,7 @@ export default function DatabasePage() {
 
                   <h3
                     className="text-parchment font-bold text-base group-hover:text-gold-200 transition-colors line-clamp-1"
-                    style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                    
                   >
                     {item.name}
                   </h3>
@@ -1147,7 +1146,7 @@ export default function DatabasePage() {
 
                   <h3
                     className="text-parchment font-bold text-base group-hover:text-gold-200 transition-colors line-clamp-1"
-                    style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                    
                   >
                     {m.name}
                   </h3>
@@ -1207,7 +1206,7 @@ export default function DatabasePage() {
 
                   <h3
                     className="text-gold-200 font-bold text-xl group-hover:text-gold-100 transition-colors"
-                    style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                    
                   >
                     {q.name}
                   </h3>
@@ -1339,7 +1338,7 @@ export default function DatabasePage() {
 
                       <h2
                         className="text-2xl sm:text-3xl font-black text-gold-200 mb-1"
-                        style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                        
                       >
                         {c.name}
                       </h2>
@@ -1473,7 +1472,7 @@ export default function DatabasePage() {
 
                       <h2
                         className="text-2xl sm:text-3xl font-black text-gold-200"
-                        style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                        
                       >
                         {w.name}
                       </h2>
@@ -1559,7 +1558,7 @@ export default function DatabasePage() {
                       </span>
                       <h2
                         className="text-2xl sm:text-3xl font-black text-gold-200 mb-0.5"
-                        style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                        
                       >
                         {art.name}
                       </h2>
@@ -1625,7 +1624,7 @@ export default function DatabasePage() {
                             </span>
                             <h3
                               className="text-lg font-bold text-parchment"
-                              style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                              
                             >
                               {currentPiece.name}
                             </h3>
@@ -1692,7 +1691,7 @@ export default function DatabasePage() {
 
                       <h2
                         className="text-2xl sm:text-3xl font-black text-gold-200 mb-0.5"
-                        style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                        
                       >
                         {f.name}
                       </h2>
@@ -1815,7 +1814,7 @@ export default function DatabasePage() {
 
                       <h2
                         className="text-2xl sm:text-3xl font-black text-gold-200 mb-0.5"
-                        style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                        
                       >
                         {item.name}
                       </h2>
@@ -1884,7 +1883,7 @@ export default function DatabasePage() {
 
                       <h2
                         className="text-2xl font-bold text-gold-200"
-                        style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                        
                       >
                         {q.name}
                       </h2>

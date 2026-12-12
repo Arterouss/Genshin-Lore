@@ -11,14 +11,11 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
           {/* Brand */}
           <div className="sm:col-span-2 lg:col-span-1 space-y-3">
-            <Link href="/" className="inline-flex items-center gap-2 group">
-              <div className="w-8 h-8 rounded-lg bg-gold-400/15 border border-gold-300/35 flex items-center justify-center">
-                <Sparkles size={16} className="text-gold-300" />
+            <Link href="/" className="inline-flex items-center gap-2.5 group">
+              <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-gold-400 to-gold-500 flex items-center justify-center text-celestia-950 shadow-sm">
+                <Sparkles size={16} />
               </div>
-              <span
-                className="text-lg font-black tracking-wider text-gold-200"
-                style={{ fontFamily: "Cinzel, Georgia, serif" }}
-              >
+              <span className="text-lg font-extrabold tracking-tight text-parchment">
                 Teyvat Lore
               </span>
             </Link>

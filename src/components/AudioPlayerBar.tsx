@@ -222,7 +222,7 @@ export default function AudioPlayerBar() {
               </div>
               <p
                 className="text-gold-200 text-sm font-semibold truncate"
-                style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                
               >
                 {track.title}
               </p>

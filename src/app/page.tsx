@@ -1,6 +1,5 @@
 import { getAllStories } from "@/lib/stories";
 import StoryCard from "@/components/StoryCard";
-import Starfield from "@/components/Starfield";
 import HeroCinematicBanner from "@/components/HeroCinematicBanner";
 import ContinueReadingWidget from "@/components/ContinueReadingWidget";
 import communityTheories from "@/data/community-theories.json";
@@ -11,7 +10,6 @@ import {
   Globe,
   Database,
   Scroll,
-  Shield,
   MessageSquare,
   ArrowRight,
   Flame,
@@ -26,7 +24,6 @@ import {
   Compass,
   Users,
   ChevronRight,
-  FileText,
   BookMarked,
   Skull,
   Crown,
@@ -36,556 +33,314 @@ import Link from "next/link";
 export default function HomePage() {
   const allStories = getAllStories();
 
-  // Ambil 4 cerita unggulan utama (Archon Quest dan kisah epik), BUKAN menumpuk seluruh katalog karakter di beranda
   const featuredStories = allStories
     .filter((s) => s.category === "archon-quest")
     .slice(0, 4);
 
-  // Jika archon quest kurang dari 4, fallback ke cerita pertama
-  const displayStories = featuredStories.length >= 4 ? featuredStories : allStories.slice(0, 4);
+  const displayStories =
+    featuredStories.length >= 4 ? featuredStories : allStories.slice(0, 4);
 
-  // Ambil 3 teori komunitas teratas
   const featuredTheories = communityTheories.slice(0, 3);
 
-  // Daftar 7 Bangsa Teyvat
   const nations = [
     {
       name: "Mondstadt",
       archon: "Barbatos (Venti)",
       element: "Anemo",
-      color: "text-anemo border-anemo/30 bg-anemo/5 hover:border-anemo/60",
-      icon: <Wind size={20} className="text-anemo" />,
-      tagline: "Kota Kebebasan dan Nyanyian Angin",
-      desc: "Negeri padang rumput hijau yang dilindungi oleh Empat Angin di bawah bimbingan Sang Dewa Kebebasan.",
+      accent: "border-teal-400/30 hover:border-teal-400/60",
+      icon: <Wind size={18} className="text-anemo" />,
+      tagline: "Kota Kebebasan & Nyanyian Angin",
+      desc: "Negeri padang rumput yang dilindungi Empat Angin di bawah bimbingan Sang Dewa Kebebasan.",
     },
     {
       name: "Liyue",
       archon: "Morax (Zhongli)",
       element: "Geo",
-      color: "text-geo border-geo/30 bg-geo/5 hover:border-geo/60",
-      icon: <Mountain size={20} className="text-geo" />,
-      tagline: "Pelabuhan Kontrak & Kemakmuran Batu",
-      desc: "Pusat perdagangan terkaya di Teyvat tempat perjanjian suci diukir dalam keabadian bebatuan purba.",
+      accent: "border-amber-400/30 hover:border-amber-400/60",
+      icon: <Mountain size={18} className="text-geo" />,
+      tagline: "Pelabuhan Kontrak & Batu Abadi",
+      desc: "Pusat perdagangan terkaya di Teyvat tempat perjanjian suci diukir sejak era Guili Assembly.",
     },
     {
       name: "Inazuma",
       archon: "Beelzebul (Raiden Ei)",
       element: "Electro",
-      color: "text-electro border-electro/30 bg-electro/5 hover:border-electro/60",
-      icon: <Zap size={20} className="text-electro" />,
-      tagline: "Negeri Badai & Keabadian Transenden",
-      desc: "Kepulauan terisolasi yang diselimuti petir abadi demi mengejar ketenangan abadi tanpa perubahan.",
+      accent: "border-purple-400/30 hover:border-purple-400/60",
+      icon: <Zap size={18} className="text-electro" />,
+      tagline: "Kepulauan Petir & Keabadian",
+      desc: "Negeri kepulauan di balik badai petir yang mengejar ketenangan abadi melampaui waktu.",
     },
     {
       name: "Sumeru",
       archon: "Buer (Nahida)",
       element: "Dendro",
-      color: "text-dendro border-dendro/30 bg-dendro/5 hover:border-dendro/60",
-      icon: <Leaf size={20} className="text-dendro" />,
-      tagline: "Pusat Kebijaksanaan & Hutan Irminsul",
-      desc: "Hutan hujan lebat dan padang pasir misterius tempat kebijaksanaan suci dijaga oleh Sang Dewi Kerdil.",
+      accent: "border-lime-400/30 hover:border-lime-400/60",
+      icon: <Leaf size={18} className="text-dendro" />,
+      tagline: "Hutan Kebijaksanaan & Irminsul",
+      desc: "Pusat ilmu pengetahuan Akademiya dan padang pasir Raja Deshret tempat akar pohon dunia tumbuh.",
     },
     {
       name: "Fontaine",
       archon: "Focalors / Neuvillette",
       element: "Hydro",
-      color: "text-hydro border-hydro/30 bg-hydro/5 hover:border-hydro/60",
-      icon: <Droplets size={20} className="text-hydro" />,
-      tagline: "Panggung Keadilan & Pengadilan Air Mata",
-      desc: "Pusat peradaban teknologi dan hukum di mana drama keadilan berlangsung di bawah opera megah.",
+      accent: "border-sky-400/30 hover:border-sky-400/60",
+      icon: <Droplets size={18} className="text-hydro" />,
+      tagline: "Pengadilan Air & Opera Keadilan",
+      desc: "Bangsa teknologi dan hukum tempat ramalan kuno dipatahkan lewat kembalinya Otoritas Naga Hydro.",
     },
     {
       name: "Natlan",
-      archon: "Habrotept (Mavuika)",
+      archon: "Haborym (Mavuika)",
       element: "Pyro",
-      color: "text-pyro border-pyro/30 bg-pyro/5 hover:border-pyro/60",
-      icon: <Flame size={20} className="text-pyro" />,
-      tagline: "Negeri Perang & Semangat Bara Kuno",
-      desc: "Tanah vulkanik tempat enam suku pejuang hidup berdampingan dengan para Saurian purba.",
+      accent: "border-rose-400/30 hover:border-rose-400/60",
+      icon: <Flame size={18} className="text-pyro" />,
+      tagline: "Enam Suku Pejuang & Api Suci",
+      desc: "Tanah vulkanik tempat manusia dan Saurian bertempur bersama menahan invasi jurang Abyss.",
     },
     {
       name: "Snezhnaya",
       archon: "Tsaritsa (Archon Cryo)",
       element: "Cryo",
-      color: "text-cyan-300 border-cyan-400/30 bg-cyan-950/20 hover:border-cyan-400/60",
-      icon: <Snowflake size={20} className="text-cyan-300" />,
-      tagline: "Negeri Musim Dingin & Takdir Zapolyarny",
-      desc: "Negeri badai salju abadi di bawah naungan Sang Tsaritsa dan Eleven Fatui Harbingers dalam konspirasi merebut ketujuh Gnosis menantang Celestia.",
+      accent: "border-cyan-400/30 hover:border-cyan-400/60",
+      icon: <Snowflake size={18} className="text-cryo" />,
+      tagline: "Istana Zapolyarny & Ambisi Fatui",
+      desc: "Negeri musim dingin abadi di bawah Tsaritsa dan sebelas Fatui Harbingers yang mengumpulkan Gnosis.",
     },
     {
       name: "Khaenri'ah",
-      archon: "Bangsa Tanpa Dewa (Eclipse Dynasty)",
+      archon: "Bangsa Tanpa Dewa",
       element: "Abyss",
-      color: "text-purple-300 border-purple-500/30 bg-purple-950/20 hover:border-purple-500/60",
-      icon: <Compass size={20} className="text-purple-300" />,
-      tagline: "Puncak Peradaban Manusia & Cataclysm",
-      desc: "Peradaban alkimia Khemia bawah tanah yang dihancurkan oleh kutukan surga 500 tahun lalu, melahirkan misteri Ordo Abyss.",
+      accent: "border-indigo-400/30 hover:border-indigo-400/60",
+      icon: <Compass size={18} className="text-purple-400" />,
+      tagline: "Peradaban Khemia & Cataclysm",
+      desc: "Kerajaan manusia bawah tanah yang runtuh dihantam kutukan surga 500 tahun silam.",
+    },
+  ];
+
+  const bentoPortals = [
+    {
+      href: "/database",
+      badge: "1.700+ Data",
+      title: "Database Karakter & Item",
+      desc: "126 karakter, 256 senjata, 409 makanan, batu alam, dan 591 material.",
+      icon: <Database size={20} className="text-gold-300" />,
+    },
+    {
+      href: "/database?tab=artifacts",
+      badge: "63 Set Artefak",
+      title: "Arsip Lore 5 Bagian Artefak",
+      desc: "Kisah tersembunyi di setiap Flower, Plume, Sands, Goblet, dan Circlet.",
+      icon: <Crown size={20} className="text-amber-400" />,
+    },
+    {
+      href: "/katalog",
+      badge: "Audio & Teks",
+      title: "Katalog Cerita & Suara JP",
+      desc: "Rangkuman Archon Quest, biografi karakter, rekaman seiyuu, & Narator AI.",
+      icon: <Headphones size={20} className="text-emerald-400" />,
+    },
+    {
+      href: "/timeline",
+      badge: "Kronologi",
+      title: "Timeline Sejarah Teyvat",
+      desc: "Urutan peristiwa dari Era Tujuh Naga Purba, Cataclysm, hingga Snezhnaya.",
+      icon: <Clock size={20} className="text-sky-400" />,
+    },
+    {
+      href: "/glosarium",
+      badge: "Faksi & Istilah",
+      title: "Fatui, Hexenzirkel & Kamus",
+      desc: "Struktur 11 Fatui Harbingers, Five Sinners, Descender, Gnosis, & Irminsul.",
+      icon: <BookMarked size={20} className="text-purple-400" />,
+    },
+    {
+      href: "/perpustakaan",
+      badge: "Kitab & 62 Boss",
+      title: "Perpustakaan & Weekly Boss",
+      desc: "Bedah kitab Before Sun and Moon serta profil asal-usul 62 Boss Teyvat.",
+      icon: <Skull size={20} className="text-rose-400" />,
     },
   ];
 
   return (
     <>
-      {/* ── 1. Full-Screen Cinematic Rotating Video Banner (Full Selayar) ── */}
+      {/* 1. Modern Split Editorial Hero + Cinematic Video Stage */}
       <HeroCinematicBanner />
 
-      {/* ── 2. Hero Content Section & Pintu Masuk Fitur (Beranda Utama) ── */}
-      <section id="arsip-konten" className="relative overflow-hidden py-16 sm:py-20 flex flex-col items-center justify-center">
-        {/* Starfield background */}
-        <div className="absolute inset-0 bg-gradient-to-b from-celestia-950 via-celestia-900 to-celestia-950" />
-        {/* Decorative radial glow */}
-        <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-          <div className="w-[800px] h-[800px] rounded-full bg-gold-300/5 blur-3xl" />
-        </div>
-        <Starfield />
-
-        <div className="relative z-10 text-center px-4 max-w-5xl mx-auto w-full">
-          {/* Eyebrow */}
-          <div className="flex items-center justify-center gap-2 mb-4">
-            <div className="gold-divider w-16" />
-            <span className="text-gold-300 text-xs tracking-[0.35em] uppercase font-semibold flex items-center gap-1.5">
-              <Sparkles size={13} />
-              The Grand Compendium & Archive of Teyvat
-            </span>
-            <div className="gold-divider w-16" />
-          </div>
-
-          {/* Title */}
-          <h1
-            className="text-4xl sm:text-6xl lg:text-7xl font-black text-gold-100 mb-5 glow-gold-text"
-            style={{ fontFamily: "Cinzel Decorative, Cinzel, Georgia, serif" }}
-          >
-            Teyvat Lore
-          </h1>
-
-          {/* Subtitle */}
-          <p className="text-parchment-dim text-sm sm:text-lg max-w-2xl mx-auto leading-relaxed mb-8">
-            Pusat ensiklopedia dan arsip naskah sejarah dunia{" "}
-            <span className="text-gold-300 font-semibold">Genshin Impact</span>: telusuri rahasia kejatuhan Khaenri&apos;ah,
-            kronik Archon Quest, biografi &amp; suara karakter Jepang, hingga database 1.700+ item dan artefak.
-          </p>
-
-          {/* CTA Actions Utama */}
-          <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4 mb-12 max-w-md sm:max-w-none mx-auto">
-            <Link
-              href="/database"
-              className="inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-gold-400 to-gold-300 hover:from-gold-300 hover:to-gold-200 text-celestia-950 font-bold text-sm sm:text-base px-7 py-3.5 rounded-full transition-all shadow-lg shadow-gold-500/15 group"
-            >
-              <Database size={18} className="group-hover:rotate-6 transition-transform" />
-              Buka Database (126 Karakter)
-            </Link>
-
-            <Link
-              href="/katalog"
-              className="inline-flex items-center justify-center gap-2.5 bg-celestia-800 hover:bg-celestia-750 text-gold-200 border border-gold-300/35 font-bold text-sm sm:text-base px-7 py-3.5 rounded-full transition-all shadow-lg group"
-            >
-              <BookOpen size={18} className="group-hover:scale-110 transition-transform" />
-              Jelajahi Cerita &amp; Quest
-            </Link>
-          </div>
-
-          {/* ── 3. Pintu Masuk Eksplorasi (Feature Hub Grid - 4 Portal Utama) ── */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 text-left mb-12">
-            {/* Card 1: Database Ensiklopedia */}
-            <Link
-              href="/database"
-              className="group relative bg-celestia-900/80 hover:bg-celestia-850 border border-gold-300/20 hover:border-gold-300/50 p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 shadow-lg flex flex-col justify-between"
-            >
-              <div>
-                <div className="w-12 h-12 rounded-xl bg-gold-400/10 border border-gold-300/30 flex items-center justify-center text-gold-300 mb-4 group-hover:scale-110 group-hover:border-gold-300 transition-all">
-                  <Database size={22} />
-                </div>
-                <div className="flex items-center gap-2 mb-2">
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-gold-300 px-2 py-0.5 rounded-full bg-gold-400/10 border border-gold-300/20">
-                    126 Char &amp; 256 Senjata
-                  </span>
-                </div>
-                <h3 className="text-lg font-bold text-parchment group-hover:text-gold-200 transition-colors mb-2">
-                  Ensiklopedia Database
-                </h3>
-                <p className="text-xs text-parchment-dim leading-relaxed">
-                  Daftar lengkap 126 karakter playable 5★ &amp; 4★, 256 senjata lengkap dengan naskah lore dan statistik, material asensi, dan artefak peninggalan kuno Teyvat.
-                </p>
-              </div>
-              <div className="mt-5 pt-4 border-t border-gold-300/10 flex items-center justify-between text-xs font-semibold text-gold-300 group-hover:text-gold-200">
-                <span>Eksplorasi Data</span>
-                <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
-              </div>
-            </Link>
-
-            {/* Card 2: Archon Quests */}
-            <Link
-              href="/kategori/archon-quest"
-              className="group relative bg-celestia-900/80 hover:bg-celestia-850 border border-gold-300/20 hover:border-gold-300/50 p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 shadow-lg flex flex-col justify-between"
-            >
-              <div>
-                <div className="w-12 h-12 rounded-xl bg-cyan-400/10 border border-cyan-400/30 flex items-center justify-center text-cyan-300 mb-4 group-hover:scale-110 group-hover:border-cyan-300 transition-all">
-                  <Scroll size={22} />
-                </div>
-                <div className="flex items-center gap-2 mb-2">
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-cyan-300 px-2 py-0.5 rounded-full bg-cyan-400/10 border border-cyan-400/20">
-                    Kisah Utama
-                  </span>
-                </div>
-                <h3 className="text-lg font-bold text-parchment group-hover:text-gold-200 transition-colors mb-2">
-                  Kronik Archon Quest
-                </h3>
-                <p className="text-xs text-parchment-dim leading-relaxed">
-                  Transkrip dan kronik perjalanan Sang Pengelana mengungkap rahasia tatanan ilahi para Archon dari Mondstadt sampai Natlan.
-                </p>
-              </div>
-              <div className="mt-5 pt-4 border-t border-gold-300/10 flex items-center justify-between text-xs font-semibold text-cyan-300 group-hover:text-cyan-200">
-                <span>Baca Kronik</span>
-                <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
-              </div>
-            </Link>
-
-            {/* Card 3: Backstory & Japanese Audio */}
-            <Link
-              href="/kategori/character-backstory"
-              className="group relative bg-celestia-900/80 hover:bg-celestia-850 border border-gold-300/20 hover:border-gold-300/50 p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 shadow-lg flex flex-col justify-between"
-            >
-              <div>
-                <div className="w-12 h-12 rounded-xl bg-emerald-400/10 border border-emerald-400/30 flex items-center justify-center text-emerald-300 mb-4 group-hover:scale-110 group-hover:border-emerald-300 transition-all">
-                  <Headphones size={22} />
-                </div>
-                <div className="flex items-center gap-2 mb-2">
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-300 px-2 py-0.5 rounded-full bg-emerald-400/10 border border-emerald-400/20">
-                    Audio Suara JP
-                  </span>
-                </div>
-                <h3 className="text-lg font-bold text-parchment group-hover:text-gold-200 transition-colors mb-2">
-                  Kisah &amp; Audio Karakter
-                </h3>
-                <p className="text-xs text-parchment-dim leading-relaxed">
-                  Putar rekaman suara resmi pengisi suara (CV) Jepang dan dengarkan narasi otomatis tentang masa lalu tiap karakter.
-                </p>
-              </div>
-              <div className="mt-5 pt-4 border-t border-gold-300/10 flex items-center justify-between text-xs font-semibold text-emerald-300 group-hover:text-emerald-200">
-                <span>Dengar Audio</span>
-                <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
-              </div>
-            </Link>
-
-            {/* Card 4: Community & Theories */}
-            <Link
-              href="/community"
-              className="group relative bg-celestia-900/80 hover:bg-celestia-850 border border-gold-300/20 hover:border-gold-300/50 p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 shadow-lg flex flex-col justify-between"
-            >
-              <div>
-                <div className="w-12 h-12 rounded-xl bg-purple-400/10 border border-purple-400/30 flex items-center justify-center text-purple-300 mb-4 group-hover:scale-110 group-hover:border-purple-300 transition-all">
-                  <Globe size={22} />
-                </div>
-                <div className="flex items-center gap-2 mb-2">
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-purple-300 px-2 py-0.5 rounded-full bg-purple-400/10 border border-purple-400/20">
-                    Forum Pengelana
-                  </span>
-                </div>
-                <h3 className="text-lg font-bold text-parchment group-hover:text-gold-200 transition-colors mb-2">
-                  Teori &amp; Komunitas
-                </h3>
-                <p className="text-xs text-parchment-dim leading-relaxed">
-                  Diskusi mendalam mengenai misteri Langit Palsu Celestia, Tujuh Naga Penguasa, serta para Pendosa Khaenri&apos;ah.
-                </p>
-              </div>
-              <div className="mt-5 pt-4 border-t border-gold-300/10 flex items-center justify-between text-xs font-semibold text-purple-300 group-hover:text-purple-200">
-                <span>Buka Forum</span>
-                <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
-              </div>
-            </Link>
-          </div>
-
-          {/* ── 4. Statistik Ringkas Arsip Teyvat ── */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 p-6 rounded-2xl bg-celestia-950/70 border border-gold-300/15 backdrop-blur-md">
-            <div className="text-center">
-              <p className="text-2xl sm:text-4xl font-black text-gold-300 font-display">126</p>
-              <p className="text-xs text-parchment-dim mt-1 font-medium">Karakter Playable (5★ &amp; 4★)</p>
-            </div>
-            <div className="text-center">
-              <p className="text-2xl sm:text-4xl font-black text-amber-300 font-display">256</p>
-              <p className="text-xs text-parchment-dim mt-1 font-medium">Senjata &amp; 63 Set Artefak</p>
-            </div>
-            <div className="text-center">
-              <p className="text-2xl sm:text-4xl font-black text-cyan-300 font-display">62</p>
-              <p className="text-xs text-parchment-dim mt-1 font-medium">Boss Mingguan &amp; World Boss</p>
-            </div>
-            <div className="text-center">
-              <p className="text-2xl sm:text-4xl font-black text-emerald-300 font-display">1.700+</p>
-              <p className="text-xs text-parchment-dim mt-1 font-medium">Item, Kuliner &amp; Naskah Lore</p>
-            </div>
-          </div>
-
-          {/* ── 4B. Pintasan Ensiklopedia Mendalam (Timeline, Glosarium, Perpustakaan, Artefak) ── */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-6 text-left">
-            <Link
-              href="/timeline"
-              className="group p-4 rounded-xl bg-celestia-950/75 hover:bg-celestia-900 border border-gold-300/15 hover:border-amber-400/50 transition-all flex items-center gap-3.5"
-            >
-              <div className="w-10 h-10 rounded-xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-amber-300 shrink-0 group-hover:scale-110 transition-transform">
-                <Clock size={18} />
-              </div>
-              <div className="min-w-0">
-                <h4 className="text-sm font-bold text-parchment group-hover:text-gold-200 truncate">
-                  Timeline Sejarah
-                </h4>
-                <p className="text-[11px] text-parchment-muted truncate">
-                  Era Purba s.d. Snezhnaya
-                </p>
-              </div>
-            </Link>
-
-            <Link
-              href="/glosarium"
-              className="group p-4 rounded-xl bg-celestia-950/75 hover:bg-celestia-900 border border-gold-300/15 hover:border-sky-400/50 transition-all flex items-center gap-3.5"
-            >
-              <div className="w-10 h-10 rounded-xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-300 shrink-0 group-hover:scale-110 transition-transform">
-                <BookMarked size={18} />
-              </div>
-              <div className="min-w-0">
-                <h4 className="text-sm font-bold text-parchment group-hover:text-gold-200 truncate">
-                  Faksi &amp; Glosarium
-                </h4>
-                <p className="text-[11px] text-parchment-muted truncate">
-                  Fatui, Hexenzirkel &amp; Istilah
-                </p>
-              </div>
-            </Link>
-
-            <Link
-              href="/perpustakaan"
-              className="group p-4 rounded-xl bg-celestia-950/75 hover:bg-celestia-900 border border-gold-300/15 hover:border-rose-400/50 transition-all flex items-center gap-3.5"
-            >
-              <div className="w-10 h-10 rounded-xl bg-rose-500/15 border border-rose-400/30 flex items-center justify-center text-rose-300 shrink-0 group-hover:scale-110 transition-transform">
-                <Skull size={18} />
-              </div>
-              <div className="min-w-0">
-                <h4 className="text-sm font-bold text-parchment group-hover:text-gold-200 truncate">
-                  Perpustakaan &amp; Boss
-                </h4>
-                <p className="text-[11px] text-parchment-muted truncate">
-                  Kitab Terlarang &amp; 62 Boss
-                </p>
-              </div>
-            </Link>
-
-            <Link
-              href="/database?tab=artifacts"
-              className="group p-4 rounded-xl bg-celestia-950/75 hover:bg-celestia-900 border border-gold-300/15 hover:border-purple-400/50 transition-all flex items-center gap-3.5"
-            >
-              <div className="w-10 h-10 rounded-xl bg-purple-500/15 border border-purple-400/30 flex items-center justify-center text-purple-300 shrink-0 group-hover:scale-110 transition-transform">
-                <Crown size={18} />
-              </div>
-              <div className="min-w-0">
-                <h4 className="text-sm font-bold text-parchment group-hover:text-gold-200 truncate">
-                  63 Set Artefak
-                </h4>
-                <p className="text-[11px] text-parchment-muted truncate">
-                  Lore 5 Bagian &amp; Bonus Set
-                </p>
-              </div>
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* Widget Lanjut Baca & Bookmark (hanya tampil jika user punya riwayat/bookmark) */}
+      {/* 2. Widget Lanjut Baca & Bookmark (otomatis muncul jika ada riwayat) */}
       <ContinueReadingWidget />
 
-      {/* Gold Divider */}
-      <div className="gold-divider" />
-
-      {/* ── 5. Jelajahi 8 Bangsa Teyvat (The Eight Nations Showcase) ── */}
-      <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-        <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="flex items-center justify-center gap-2 mb-3">
-            <Compass size={14} className="text-gold-300" />
-            <span className="text-gold-300 text-xs tracking-widest uppercase font-semibold">
-              Eksplorasi Wilayah Teyvat
+      {/* 3. Bento Portal Hub (Navigasi Fitur Utama yang Jelas & Modern) */}
+      <section id="arsip-konten" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-8">
+          <div>
+            <span className="text-xs font-bold uppercase tracking-wider text-gold-300">
+              Menu Eksplorasi Cepat
             </span>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-parchment mt-1">
+              Pusat Ensiklopedia Teyvat
+            </h2>
           </div>
-          <h2
-            className="text-3xl sm:text-4xl font-bold text-transparent bg-clip-text mb-3"
-            style={{
-              fontFamily: "Cinzel, Georgia, serif",
-              backgroundImage: "linear-gradient(135deg, #FFF1CE 0%, #E5BA69 50%, #C48E2E 100%)",
-            }}
-          >
-            Delapan Bangsa &amp; Wilayah di Bawah Langit Teyvat
-          </h2>
-          <p className="text-parchment-dim text-sm sm:text-base">
-            Setiap bangsa dipandu oleh filosofi ketuhanan yang berbeda, menyimpan naskah sejarah peradaban, peninggalan kuno, hingga ambisi menantang tahta ilahi.
+          <p className="text-xs sm:text-sm text-parchment-muted max-w-md">
+            Pilih kategori arsip yang ingin kamu telusuri—mulai dari data item in-game hingga sejarah kosmologi kuno.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {nations.map((nation) => (
-            <div
-              key={nation.name}
-              className={`p-6 rounded-2xl border transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between ${nation.color}`}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+          {bentoPortals.map((portal) => (
+            <Link
+              key={portal.href}
+              href={portal.href}
+              className="primogem-corner group p-5 sm:p-6 rounded-2xl bg-scroll-800 hover:bg-scroll-700 border border-gold-300/15 hover:border-gold-300/45 transition-all flex flex-col justify-between gap-4"
             >
               <div>
-                <div className="flex items-center justify-between mb-4">
-                  <div className="flex items-center gap-2.5">
-                    <div className="p-2 rounded-xl bg-celestia-900/60 border border-current/20">
-                      {nation.icon}
-                    </div>
-                    <div>
-                      <h3 className="text-xl font-bold text-parchment">{nation.name}</h3>
-                      <p className="text-[11px] font-semibold text-gold-300/90">{nation.archon}</p>
-                    </div>
+                <div className="flex items-center justify-between gap-2 mb-3.5">
+                  <div className="w-10 h-10 rounded-xl bg-celestia-950 border border-gold-300/20 flex items-center justify-center group-hover:scale-105 transition-transform">
+                    {portal.icon}
                   </div>
-                  <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-celestia-900/80 border border-current/30">
-                    {nation.element}
+                  <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-gold-400/12 text-gold-300 border border-gold-300/25">
+                    {portal.badge}
                   </span>
                 </div>
-                <p className="text-xs font-semibold text-parchment mb-2 italic">&ldquo;{nation.tagline}&rdquo;</p>
-                <p className="text-xs text-parchment-dim leading-relaxed">{nation.desc}</p>
+                <h3 className="text-base sm:text-lg font-extrabold text-parchment group-hover:text-gold-300 transition-colors mb-1.5">
+                  {portal.title}
+                </h3>
+                <p className="text-xs sm:text-sm text-parchment-dim leading-relaxed">
+                  {portal.desc}
+                </p>
               </div>
 
-              <div className="mt-5 pt-4 border-t border-current/10 flex items-center justify-between text-xs font-semibold">
-                <Link
-                  href="/kategori/archon-quest"
-                  className="inline-flex items-center gap-1.5 hover:underline"
-                >
-                  <span>Lihat Naskah {nation.name}</span>
-                  <ChevronRight size={13} />
-                </Link>
+              <div className="pt-3 border-t border-gold-300/10 flex items-center justify-between text-xs font-bold text-gold-300">
+                <span>Buka Halaman</span>
+                <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
               </div>
-            </div>
+            </Link>
           ))}
         </div>
       </section>
 
-      {/* Gold Divider */}
-      <div className="gold-divider" />
-
-      {/* ── 6. Sorotan Kisah Pilihan Editor (Hanya 4 Kisah, Bukan Seluruh Roster) ── */}
-      <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+      {/* 4. Sorotan Archon Quest Pilihan */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 border-t border-gold-300/15">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
           <div>
-            <div className="flex items-center gap-2 mb-2">
-              <Scroll size={14} className="text-gold-300" />
-              <span className="text-gold-300 text-xs tracking-widest uppercase font-semibold">
-                Kurasi Cerita Unggulan
-              </span>
-            </div>
-            <h2
-              className="text-2xl sm:text-3xl font-bold text-gold-200 glow-gold-text"
-              style={{ fontFamily: "Cinzel, Georgia, serif" }}
-            >
-              Sorotan Archon Quest &amp; Kronik Utama
+            <span className="text-xs font-bold uppercase tracking-wider text-gold-300 flex items-center gap-1.5">
+              <Scroll size={13} /> Alur Cerita Utama
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-parchment mt-1">
+              Sorotan Kronik Archon Quest
             </h2>
-            <p className="text-parchment-dim text-xs sm:text-sm mt-1">
-              Pilihan babak paling menentukan yang mengubah takdir sejarah benua Teyvat.
-            </p>
           </div>
 
           <Link
             href="/katalog"
-            className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-gold-300 hover:text-gold-200 transition-colors py-2 px-4 rounded-xl bg-celestia-800/80 hover:bg-celestia-750 border border-gold-300/30 group self-start sm:self-auto"
+            className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-gold-300 hover:text-gold-200 py-2 px-4 rounded-xl bg-scroll-800 hover:bg-scroll-700 border border-gold-300/25 transition-colors self-start sm:self-auto"
           >
-            <span>Buka Semua Katalog (60+ Kisah)</span>
-            <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
+            <span>Lihat Semua Katalog</span>
+            <ArrowRight size={14} />
           </Link>
         </div>
 
-        {/* 4 Featured Story Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {displayStories.map((story) => (
             <StoryCard key={story.slug} story={story} />
           ))}
         </div>
+      </section>
 
-        {/* Prominent CTA Box to Explore Full Catalog */}
-        <div className="mt-12 p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-celestia-900 via-celestia-850 to-celestia-900 border border-gold-300/30 flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
-          <div className="flex items-center gap-4 text-center md:text-left">
-            <div className="hidden sm:flex w-14 h-14 rounded-2xl bg-gold-400/10 border border-gold-300/40 items-center justify-center text-gold-300 shrink-0">
-              <FileText size={28} />
-            </div>
-            <div>
-              <h3 className="text-lg font-bold text-parchment mb-1">
-                Kisah Story &amp; Karakter Kini Terpisah Rapi
-              </h3>
-              <p className="text-xs text-parchment-dim">
-                Anda dapat menjelajahi babak alur cerita quest tanpa tercampur kartu karakter, atau membuka biografi dan suara resmi Jepang para karakter di menu khusus karakter.
-              </p>
-            </div>
-          </div>
+      {/* 5. Delapan Wilayah Bangsa Teyvat */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 border-t border-gold-300/15">
+        <div className="mb-8">
+          <span className="text-xs font-bold uppercase tracking-wider text-gold-300 flex items-center gap-1.5">
+            <Globe size={13} /> Geografi &amp; Kekuasaan
+          </span>
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-parchment mt-1">
+            Delapan Bangsa &amp; Peradaban Teyvat
+          </h2>
+        </div>
 
-          <div className="shrink-0 flex flex-wrap items-center gap-3">
-            <Link
-              href="/katalog"
-              className="inline-flex items-center gap-2 bg-gradient-to-r from-gold-500 to-gold-300 hover:from-gold-400 hover:to-gold-200 text-celestia-900 font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full transition-all hover:scale-105 active:scale-95 shadow-md"
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          {nations.map((nation) => (
+            <div
+              key={nation.name}
+              className={`primogem-corner rounded-2xl p-5 bg-scroll-800 border transition-all flex flex-col justify-between ${nation.accent}`}
             >
-              <BookOpen size={15} />
-              <span>Buka Cerita &amp; Quest →</span>
-            </Link>
-            <Link
-              href="/database"
-              className="inline-flex items-center gap-2 bg-celestia-800 hover:bg-celestia-750 text-gold-300 border border-gold-300/30 font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full transition-all hover:scale-105 active:scale-95 shadow-md"
-            >
-              <Database size={15} />
-              <span>Database Karakter →</span>
-            </Link>
-          </div>
+              <div>
+                <div className="flex items-center justify-between mb-3">
+                  <div className="w-9 h-9 rounded-xl bg-celestia-950 border border-gold-300/15 flex items-center justify-center">
+                    {nation.icon}
+                  </div>
+                  <span className="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-celestia-950 text-parchment-dim border border-gold-300/15">
+                    {nation.element}
+                  </span>
+                </div>
+
+                <h3 className="text-lg font-extrabold text-parchment mb-0.5">
+                  {nation.name}
+                </h3>
+                <p className="text-[11px] font-semibold text-gold-300 mb-2">
+                  {nation.archon}
+                </p>
+                <p className="text-xs text-parchment-dim leading-relaxed mb-4">
+                  {nation.desc}
+                </p>
+              </div>
+
+              <Link
+                href={`/database?tab=characters&q=${encodeURIComponent(nation.name)}`}
+                className="pt-3 border-t border-gold-300/10 inline-flex items-center justify-between text-xs font-bold text-gold-300 hover:underline"
+              >
+                <span>Karakter {nation.name}</span>
+                <ChevronRight size={14} />
+              </Link>
+            </div>
+          ))}
         </div>
       </section>
 
-      {/* Gold Divider */}
-      <div className="gold-divider" />
-
-      {/* ── 7. Sorotan Teori Komunitas Terpanas ── */}
-      <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+      {/* 6. Sorotan Teori Komunitas */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 border-t border-gold-300/15">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
           <div>
-            <div className="flex items-center gap-2 mb-2">
-              <MessageSquare size={14} className="text-purple-300" />
-              <span className="text-purple-300 text-xs tracking-widest uppercase font-semibold">
-                Ruang Teori &amp; Diskusi Pengelana
-              </span>
-            </div>
-            <h2
-              className="text-2xl sm:text-3xl font-bold text-gold-200 glow-gold-text"
-              style={{ fontFamily: "Cinzel, Georgia, serif" }}
-            >
-              Teori Terpopuler Komunitas
+            <span className="text-xs font-bold uppercase tracking-wider text-gold-300 flex items-center gap-1.5">
+              <MessageSquare size={13} /> Diskusi Pengelana
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-parchment mt-1">
+              Teori Populer Komunitas
             </h2>
-            <p className="text-parchment-dim text-xs sm:text-sm mt-1">
-              Analisis konspirasi mendalam yang sedang hangat diperdebatkan oleh para teoretikus Teyvat.
-            </p>
           </div>
 
           <Link
             href="/community"
-            className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-purple-300 hover:text-purple-200 transition-colors py-2 px-4 rounded-xl bg-celestia-800/80 hover:bg-celestia-750 border border-purple-400/30 group self-start sm:self-auto"
+            className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-gold-300 py-2 px-4 rounded-xl bg-scroll-800 hover:bg-scroll-700 border border-gold-300/25 transition-colors self-start sm:self-auto"
           >
-            <span>Masuk Forum Komunitas</span>
-            <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
+            <span>Buka Forum Komunitas</span>
+            <ArrowRight size={14} />
           </Link>
         </div>
 
-        {/* 3 Featured Theories */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
           {featuredTheories.map((theory) => (
             <Link
               key={theory.id}
-              href={`/community`}
-              className="group bg-celestia-900/90 hover:bg-celestia-850 border border-gold-300/15 hover:border-gold-300/40 rounded-2xl overflow-hidden transition-all duration-300 hover:-translate-y-1 shadow-lg flex flex-col justify-between"
+              href={`/community/${theory.slug}`}
+              className="primogem-corner group bg-scroll-800 hover:bg-scroll-700 border border-gold-300/15 hover:border-gold-300/45 rounded-2xl overflow-hidden transition-all flex flex-col justify-between"
             >
               <div>
                 <div className="relative aspect-[16/9] overflow-hidden bg-celestia-950">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={theory.coverImageUrl}
                     alt={theory.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />
-                  <div className="absolute top-3 left-3 bg-celestia-950/80 backdrop-blur-md border border-gold-300/30 px-2.5 py-0.5 rounded-full text-[10px] font-bold text-gold-300">
+                  <div className="absolute top-3 left-3 bg-black/75 backdrop-blur-md border border-white/15 px-2.5 py-0.5 rounded-full text-[10px] font-bold text-teal-200">
                     {theory.topic}
                   </div>
                 </div>
 
                 <div className="p-5">
-                  <div className="flex items-center gap-3 text-[11px] text-parchment-muted mb-2.5">
+                  <div className="flex items-center gap-2.5 text-[11px] text-parchment-muted mb-2">
                     <span>Oleh {theory.authorName}</span>
                     <span>•</span>
                     <span className="flex items-center gap-1">
@@ -594,7 +349,7 @@ export default function HomePage() {
                     </span>
                   </div>
 
-                  <h3 className="font-bold text-sm sm:text-base text-parchment group-hover:text-gold-200 transition-colors line-clamp-2 mb-2 leading-snug">
+                  <h3 className="font-extrabold text-base text-parchment group-hover:text-gold-300 transition-colors line-clamp-2 mb-2 leading-snug">
                     {theory.title}
                   </h3>
 
@@ -604,19 +359,19 @@ export default function HomePage() {
                 </div>
               </div>
 
-              <div className="px-5 pb-5 pt-3 border-t border-gold-300/10 flex items-center justify-between text-xs text-parchment-muted">
+              <div className="px-5 pb-4 pt-3 border-t border-gold-300/10 flex items-center justify-between text-xs text-parchment-muted">
                 <div className="flex items-center gap-3">
-                  <span className="flex items-center gap-1 text-gold-300/80">
+                  <span className="flex items-center gap-1 text-gold-300 font-semibold">
                     <Heart size={12} />
                     {theory.likesCount}
                   </span>
-                  <span className="flex items-center gap-1 text-parchment-muted">
+                  <span className="flex items-center gap-1">
                     <MessageSquare size={12} />
                     {theory.commentsCount}
                   </span>
                 </div>
-                <span className="text-gold-300 font-semibold group-hover:underline flex items-center gap-1">
-                  Baca Teori →
+                <span className="text-gold-300 font-bold group-hover:underline">
+                  Baca →
                 </span>
               </div>
             </Link>
@@ -624,65 +379,42 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Gold Divider */}
-      <div className="gold-divider" />
-
-      {/* ── 8. Banner Kontribusi & Dukungan Komunitas ── */}
-      <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-        <div className="relative rounded-3xl overflow-hidden p-8 sm:p-12 border border-gold-300/25 bg-gradient-to-br from-celestia-900 via-celestia-850 to-celestia-950 shadow-2xl">
-          <div className="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-gold-400/5 blur-3xl pointer-events-none" />
-
-          <div className="relative z-10 max-w-2xl">
-            <div className="flex items-center gap-2 mb-3">
-              <Sparkles size={16} className="text-gold-300" />
-              <span className="text-gold-300 text-xs tracking-widest uppercase font-semibold">
-                Kontribusi Terbuka
-              </span>
-            </div>
-
-            <h2
-              className="text-2xl sm:text-4xl font-bold text-gold-100 mb-4 glow-gold-text"
-              style={{ fontFamily: "Cinzel, Georgia, serif" }}
-            >
+      {/* 7. CTA Kontribusi & Dukungan */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-8">
+        <div className="primogem-corner rounded-3xl p-6 sm:p-10 border border-gold-300/25 bg-scroll-800 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+          <div className="max-w-2xl space-y-2">
+            <span className="text-xs font-bold uppercase tracking-wider text-gold-300 flex items-center gap-1.5">
+              <Users size={14} /> Kolaborasi Terbuka
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-parchment">
               Punya Analisis atau Teori Lore Sendiri?
             </h2>
-
-            <p className="text-parchment-dim text-sm sm:text-base leading-relaxed mb-8">
-              Teyvat Lore adalah arsip yang tumbuh bersama komunitas pecinta Genshin Impact Indonesia.
-              Kirimkan catatan riset, teori konspirasi, atau analisis mendalam Anda untuk ditampilkan di portal ini.
+            <p className="text-xs sm:text-sm text-parchment-dim leading-relaxed">
+              Kirimkan catatan riset, teori konspirasi, atau analisis mendalam kamu untuk dipublikasikan di portal komunitas Teyvat Lore.
             </p>
+          </div>
 
-            <div className="flex flex-wrap items-center gap-4">
-              <Link
-                href="/buat-lore"
-                className="inline-flex items-center gap-2 bg-gradient-to-r from-gold-500 to-gold-300 hover:from-gold-400 hover:to-gold-200 text-celestia-900 font-bold text-sm px-6 py-3 rounded-full transition-all hover:scale-105 active:scale-95 shadow-lg"
-              >
-                <Sparkles size={15} />
-                + Tulis Teori Baru
-              </Link>
+          <div className="flex flex-wrap items-center gap-3 shrink-0">
+            <Link
+              href="/buat-lore"
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-gold-400 to-gold-500 hover:from-gold-300 hover:to-gold-400 text-celestia-950 font-extrabold text-xs sm:text-sm shadow-md transition-all"
+            >
+              <Sparkles size={15} />
+              <span>Tulis Teori Baru</span>
+            </Link>
 
-              <a
-                href="https://sociabuzz.com/yulverynth76"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 border border-rose-500/50 bg-rose-500/15 hover:bg-rose-500/25 text-rose-300 font-bold text-sm px-6 py-3 rounded-full transition-all hover:scale-105 active:scale-95 shadow-lg"
-              >
-                <Heart size={15} className="fill-rose-400 text-rose-400" />
-                <span>☕ Donasi / Dukung Server</span>
-              </a>
-
-              <Link
-                href="/tentang"
-                className="inline-flex items-center gap-2 bg-celestia-800 hover:bg-celestia-750 text-gold-300 border border-gold-300/30 font-bold text-sm px-6 py-3 rounded-full transition-all hover:scale-105 active:scale-95"
-              >
-                <Users size={15} />
-                Tentang Teyvat Lore
-              </Link>
-            </div>
+            <a
+              href="https://sociabuzz.com/yulverynth76"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-rose-500/35 bg-rose-500/10 hover:bg-rose-500/20 text-rose-400 font-bold text-xs sm:text-sm transition-all"
+            >
+              <Heart size={15} className="fill-rose-400" />
+              <span>Dukung Server</span>
+            </a>
           </div>
         </div>
       </section>
-
     </>
   );
 }

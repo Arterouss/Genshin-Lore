@@ -219,7 +219,7 @@ export default function CommunityPage() {
           </div>
           <h1
             className="text-3xl sm:text-4xl font-bold text-parchment tracking-wide"
-            style={{ fontFamily: "Cinzel, Georgia, serif" }}
+            
           >
             Arsip Teori & Komunitas Teyvat
           </h1>
@@ -340,7 +340,7 @@ export default function CommunityPage() {
                   <div className="space-y-2">
                     <h2
                       className="text-base font-bold text-parchment group-hover:text-gold-200 transition-colors line-clamp-2 leading-snug"
-                      style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                      
                     >
                       {theory.title}
                     </h2>
@@ -454,7 +454,7 @@ export default function CommunityPage() {
                       <div className="space-y-2">
                         <h2
                           className="text-base font-bold text-parchment group-hover:text-gold-200 transition-colors line-clamp-2 leading-snug"
-                          style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                          
                         >
                           {item.title}
                         </h2>
@@ -534,7 +534,7 @@ export default function CommunityPage() {
 
               <h1
                 className="text-2xl sm:text-3xl font-bold text-parchment tracking-wide leading-tight glow-gold-text"
-                style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                
               >
                 {selectedLore.title}
               </h1>

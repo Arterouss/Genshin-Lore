@@ -35,19 +35,13 @@ export default function KatalogPage() {
           <div className="gold-divider w-12" />
         </div>
 
-        <h1
-          className="text-3xl sm:text-4xl lg:text-5xl font-black text-transparent bg-clip-text mb-4"
-          style={{
-            fontFamily: "Cinzel Decorative, Cinzel, Georgia, serif",
-            backgroundImage: "linear-gradient(135deg, #FFF1CE 0%, #E5BA69 50%, #C48E2E 100%)",
-          }}
-        >
+        <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-parchment mb-3">
           Katalog Arsip Cerita &amp; Karakter
         </h1>
 
         <p className="text-parchment-dim text-sm sm:text-base leading-relaxed">
-          Arsip telah dipisahkan secara rapi: telusuri tab <strong className="text-gold-200">Alur Cerita &amp; Quest</strong> untuk
-          kronik perjalanan 7 bangsa, atau beralih ke tab <strong className="text-emerald-300">Biografi &amp; Suara Karakter JP</strong> untuk
+          Arsip telah dipisahkan secara rapi: telusuri tab <strong className="text-gold-300">Alur Cerita &amp; Quest</strong> untuk
+          kronik perjalanan 7 bangsa, atau beralih ke tab <strong className="text-emerald-400">Biografi &amp; Suara JP</strong> untuk
           mendengarkan rekaman suara resmi seiyuu dan membaca rahasia masa lalu tiap tokoh.
         </p>
       </header>

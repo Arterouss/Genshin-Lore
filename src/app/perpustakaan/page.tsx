@@ -87,7 +87,6 @@ export default function PerpustakaanPage() {
         </div>
         <h1
           className="text-3xl sm:text-5xl font-black text-parchment tracking-wide mb-3 glow-gold-text"
-          style={{ fontFamily: "Cinzel, Georgia, serif" }}
         >
           Perpustakaan &amp; Arsip Boss
         </h1>
@@ -194,7 +193,7 @@ export default function PerpustakaanPage() {
 
                 <h2
                   className="text-xl font-bold text-gold-200 group-hover:text-gold-100 transition-colors mb-1.5"
-                  style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                  
                 >
                   {book.title}
                 </h2>
@@ -262,7 +261,7 @@ export default function PerpustakaanPage() {
                     </span>
                     <h3
                       className="text-sm sm:text-base font-bold text-parchment group-hover:text-gold-200 transition-colors line-clamp-2 leading-snug"
-                      style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                      
                     >
                       {boss.name}
                     </h3>
@@ -311,7 +310,7 @@ export default function PerpustakaanPage() {
 
             <h2
               className="text-2xl sm:text-3xl font-black text-gold-200 mb-1 pr-8"
-              style={{ fontFamily: "Cinzel, Georgia, serif" }}
+              
             >
               {selectedBook.title}
             </h2>
@@ -400,7 +399,7 @@ export default function PerpustakaanPage() {
                 </div>
                 <h2
                   className="text-2xl font-black text-gold-200"
-                  style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                  
                 >
                   {selectedBoss.name}
                 </h2>

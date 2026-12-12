@@ -56,7 +56,6 @@ export default function TimelinePage() {
         </div>
         <h1
           className="text-3xl sm:text-5xl font-black text-parchment tracking-wide mb-3 glow-gold-text"
-          style={{ fontFamily: "Cinzel, Georgia, serif" }}
         >
           Timeline Sejarah Teyvat
         </h1>
@@ -157,7 +156,7 @@ export default function TimelinePage() {
 
                     <h2
                       className="text-lg sm:text-2xl font-bold text-gold-100 mb-2 leading-snug"
-                      style={{ fontFamily: "Cinzel, Georgia, serif" }}
+                      
                     >
                       {ev.title}
                     </h2>
